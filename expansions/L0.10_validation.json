@@ -1,0 +1,242 @@
+[
+  {
+    "word_count": 581,
+    "word_count_pass": true,
+    "connectives": 41,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 1
+  },
+  {
+    "word_count": 529,
+    "word_count_pass": true,
+    "connectives": 37,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 2
+  },
+  {
+    "word_count": 571,
+    "word_count_pass": true,
+    "connectives": 40,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 3
+  },
+  {
+    "word_count": 547,
+    "word_count_pass": true,
+    "connectives": 40,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 4
+  },
+  {
+    "word_count": 563,
+    "word_count_pass": true,
+    "connectives": 41,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 5
+  },
+  {
+    "word_count": 527,
+    "word_count_pass": true,
+    "connectives": 38,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass",
+      "entropy"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 6
+  },
+  {
+    "word_count": 544,
+    "word_count_pass": true,
+    "connectives": 40,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 7
+  },
+  {
+    "word_count": 530,
+    "word_count_pass": true,
+    "connectives": 39,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 8
+  },
+  {
+    "word_count": 528,
+    "word_count_pass": true,
+    "connectives": 39,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 9
+  },
+  {
+    "word_count": 537,
+    "word_count_pass": true,
+    "connectives": 39,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 10
+  },
+  {
+    "word_count": 541,
+    "word_count_pass": true,
+    "connectives": 40,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 11
+  },
+  {
+    "word_count": 527,
+    "word_count_pass": true,
+    "connectives": 38,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 12
+  },
+  {
+    "word_count": 524,
+    "word_count_pass": true,
+    "connectives": 40,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": true,
+    "variant_number": 13
+  },
+  {
+    "word_count": 516,
+    "word_count_pass": true,
+    "connectives": 39,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 14
+  },
+  {
+    "word_count": 540,
+    "word_count_pass": true,
+    "connectives": 39,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "mass",
+      "entropy"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 15
+  }
+]

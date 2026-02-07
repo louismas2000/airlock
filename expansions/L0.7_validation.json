@@ -1,0 +1,226 @@
+[
+  {
+    "word_count": 667,
+    "word_count_pass": true,
+    "connectives": 31,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": true,
+    "variant_number": 1
+  },
+  {
+    "word_count": 626,
+    "word_count_pass": true,
+    "connectives": 31,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 2
+  },
+  {
+    "word_count": 644,
+    "word_count_pass": true,
+    "connectives": 28,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": true,
+    "variant_number": 3
+  },
+  {
+    "word_count": 619,
+    "word_count_pass": false,
+    "connectives": 35,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 4
+  },
+  {
+    "word_count": 610,
+    "word_count_pass": false,
+    "connectives": 30,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 5
+  },
+  {
+    "word_count": 609,
+    "word_count_pass": false,
+    "connectives": 27,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 6
+  },
+  {
+    "word_count": 613,
+    "word_count_pass": false,
+    "connectives": 29,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 7
+  },
+  {
+    "word_count": 612,
+    "word_count_pass": false,
+    "connectives": 27,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 8
+  },
+  {
+    "word_count": 622,
+    "word_count_pass": false,
+    "connectives": 26,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 9
+  },
+  {
+    "word_count": 612,
+    "word_count_pass": false,
+    "connectives": 30,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 10
+  },
+  {
+    "word_count": 610,
+    "word_count_pass": false,
+    "connectives": 26,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 11
+  },
+  {
+    "word_count": 619,
+    "word_count_pass": false,
+    "connectives": 27,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 12
+  },
+  {
+    "word_count": 633,
+    "word_count_pass": true,
+    "connectives": 26,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": true,
+    "variant_number": 13
+  },
+  {
+    "word_count": 626,
+    "word_count_pass": true,
+    "connectives": 30,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [
+      "force"
+    ],
+    "banned_pass": false,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": false,
+    "variant_number": 14
+  },
+  {
+    "word_count": 624,
+    "word_count_pass": true,
+    "connectives": 26,
+    "connectives_pass": true,
+    "missing_sections": [],
+    "sections_pass": true,
+    "banned_hits": [],
+    "banned_pass": true,
+    "teleology_hits": [],
+    "teleology_pass": true,
+    "all_pass": true,
+    "variant_number": 15
+  }
+]

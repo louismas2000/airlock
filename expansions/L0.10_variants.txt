@@ -1,0 +1,299 @@
+===== VARIANT_01 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability quantifies likelihood as P(A) = favorable cases / total cases. This ratio remains between 0 and 1 because divisions of parts by wholes cannot exceed unity, therefore P represents a normalized measure. A probability distribution maps all possible outcomes to their likelihoods, and these values must sum to 1 because exactly one outcome occurs per trial, consequently the total probability mass equals certainty. Since outcomes partition the sample space, increasing one probability necessitates decreasing others, which causes conservation of total probability. For independent events, P(A and B) = P(A) × P(B) because independence implies no influence between events, therefore the joint occurrence follows multiplication. Given that each fraction is less than 1, multiplying them produces smaller values, which causes compound events to be rarer than individual events. It follows that combinations of multiple independent conditions become progressively less likely as the number of conditions increases.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions generate equal frequencies across outcomes because each outcome has identical probability, therefore no systematic bias appears in observed data. Peaked distributions concentrate frequency mass because one or few outcomes dominate the probability assignment, consequently those outcomes appear disproportionately often in samples. As sample size grows, observed relative frequencies approach theoretical probabilities because random fluctuations average out, which causes the law of large numbers to manifest. Therefore, small samples show high variance in frequencies, while large samples stabilize. Given that rare events have low probability, they appear infrequently in finite samples, which leads to sparse observations of tail events. It follows that distributions with broad support require larger samples to map accurately, since many outcomes must be observed.
+
+INTERVENTION TEST: Modify a fair system with P(Heads) = 0.5 to a biased system with P(Heads) = 0.7 by altering the generating mechanism. Observe that frequency shifts upward because the underlying probability changed, therefore interventions on mechanism propagate to observations. Change one component probability in a compound event: if P(A) increases from 0.4 to 0.6 while P(B) = 0.5 remains constant, then P(A and B) increases from 0.2 to 0.3 because the product reflects both inputs, consequently manipulating factors in multiplication changes the result.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5 for each side), standard die (P = 1/6 per face), weighted three-option system (0.2, 0.5, 0.3), two independent coin flips with P(Both Heads) = 0.25 because 0.5 × 0.5 = 0.25, lottery with 1000 outcomes where P(Win) = 0.001 because 1/1000, five-outcome peaked distribution (0.05, 0.1, 0.7, 0.1, 0.05) where center dominates.
+
+COUNTERFACTUAL: If probabilities summed to 0.8 instead of 1, then certainty would not be captured because 20% of logical space remains unaccounted, which contradicts the axiom that something must happen. If compound probabilities used addition instead of multiplication, then P(A and B) = P(A) + P(B) would produce values exceeding 1 when both probabilities are high, consequently violating the upper bound. Given that two events with P = 0.6 each would yield P(Both) = 1.2, certainty would be exceeded, which leads to logical contradiction. Therefore, multiplication is necessitated by coherence constraints.
+
+CONNECTIONS UPWARD: Higher-level concepts require probabilistic reasoning because real systems exhibit variation and incomplete knowledge, therefore deterministic models alone are insufficient. Without probability, modeling randomness becomes impossible, which causes predictive frameworks to fail in noisy environments. Given that distributions characterize uncertainty, they enable statistical inference, consequently supporting data-driven conclusions. It follows that probability foundations are prerequisite for expectation, variance, hypothesis testing, and decision theory under uncertainty.
+
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability P assigns a number to each outcome based on long-run frequency, and this assignment must satisfy P(A) ∈ [0,1] because fractions of occurrences range from never to always, therefore the scale is bounded. A distribution D enumerates all outcomes with their probabilities, and Σ P(all outcomes) = 1 because exhaustive outcomes cover all possibilities, consequently leaving no probability unallocated. Since the sample space is partitioned, raising one outcome's probability necessitates lowering another, which produces a zero-sum constraint on probability mass. For statistically independent events, the multiplication rule P(A ∩ B) = P(A) · P(B) holds because A's occurrence does not affect B's likelihood, therefore joint probability factors into marginals. Given that multiplication of values below 1 yields smaller values, compound events become less probable, which causes combinations to be scarcer than individual events.
+
+OBSERVABLE CONSEQUENCE: Flat distributions produce uniform frequency histograms because every outcome is equiprobable, therefore bins fill equally on average. Skewed distributions create asymmetric histograms because probability mass concentrates on one side, consequently one tail is heavier than the other. As observation count increases, empirical frequencies converge to true probabilities because averaging reduces noise, which leads to the frequentist interpretation of probability. Therefore, infinite sampling would reveal exact probabilities, while finite samples approximate them. Given that low-probability events occur rarely, they may not appear in small datasets, which causes sampling bias in limited data. It follows that distribution shape becomes clearer with more data points.
+
+INTERVENTION TEST: Alter a balanced spinner with P(Red) = 0.25 to an unbalanced spinner with P(Red) = 0.4 by modifying the sector size. Measure frequency change because the generating process shifted, therefore outcomes reflect new probabilities. Manipulate independence: introduce correlation between two events such that P(A and B) ≠ P(A) × P(B), and observe that joint probability deviates from the product because dependence creates interaction effects, consequently violating the multiplication rule.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Balanced four-option wheel (P = 0.25 each), biased coin (P(Heads) = 0.6, P(Tails) = 0.4), seven-category distribution (all P = 1/7 ≈ 0.143), independent dice rolls where P(Both show 6) = 1/36 because 1/6 × 1/6 = 1/36, exponential-like decay (0.5, 0.25, 0.125, 0.0625, 0.0625) where each outcome is roughly half the previous, Bernoulli trial with P(Success) = 0.3 and P(Failure) = 0.7.
+
+COUNTERFACTUAL: If probability allowed negative values, then frequency interpretation breaks because negative occurrences are meaningless, which causes conceptual incoherence. If distributions summed to 2 instead of 1, then total certainty would double, consequently implying two outcomes occur simultaneously when only one does, which contradicts observation. Given that addition would create P(A and B) = 1.4 from P(A) = 0.7 and P(B) = 0.7, impossibility thresholds would be exceeded, which leads to absurdity. Therefore, multiplication is necessitated by consistency.
+
+CONNECTIONS UPWARD: Advanced topics depend on probability because uncertainty quantification is fundamental to inference, therefore statistical learning requires distributional models. Without probability, confidence intervals cannot be constructed, which causes uncertainty estimation to fail. Given that distributions parameterize variability, they enable Bayesian updating, consequently supporting rational belief revision. It follows that probability serves as the foundation for regression, classification, sampling theory, and stochastic processes.
+
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability measures the propensity of outcomes through P(E) = |E| / |S| where |E| is outcome count and |S| is sample space size, and this ratio is normalized to [0,1] because it represents a fraction, therefore it cannot be negative or exceed unity. A probability distribution assigns weights to every possible event such that all weights sum to 1 because completeness requires total allocation, consequently redistributing weight among outcomes maintains the sum. Since the total is conserved, increasing P(A) necessitates decreasing P(B) for some other outcome B, which causes a trade-off in probability mass. For independent events A and B, the joint probability is P(A and B) = P(A) × P(B) because neither influences the other, therefore their co-occurrence scales by both likelihoods. Given that multiplying fractions produces smaller fractions, conjunctions are less likely than disjuncts, which leads to sparser compound events. It follows that chains of independent conditions rapidly decrease in overall probability.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions yield flat empirical frequency distributions because all outcomes are equally weighted, therefore histograms show no peaks. Concentrated distributions produce sharp peaks in frequency plots because high-probability outcomes dominate samples, consequently modal values appear most often. As the number of trials increases, sample proportions approach theoretical probabilities because the law of large numbers operates, which causes convergence of estimates. Therefore, small samples are noisy while large samples are stable. Given that extreme outcomes in heavy-tailed distributions are rare, they appear infrequently in typical samples, which leads to underestimation of tail risk. It follows that accurate distribution estimation requires sufficiently large datasets.
+
+INTERVENTION TEST: Transform a uniform die (P = 1/6 per face) to a loaded die (P(6) = 0.4, others = 0.12 each) by changing internal structure. Observe frequency shift upward for face 6 because its probability increased, therefore manipulation of mechanism propagates to outcomes. Modify one factor in a product: if P(A) changes from 0.5 to 0.8 while P(B) = 0.4 stays fixed, then P(A and B) changes from 0.2 to 0.32 because the product reflects both terms, consequently altering inputs changes outputs.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair binary choice (P = 0.5, 0.5), uniform eight-option system (P = 0.125 each), peaked three-outcome case (0.1, 0.8, 0.1), two independent events with P(A) = 0.6 and P(B) = 0.7 giving P(Both) = 0.42 because 0.6 × 0.7 = 0.42, ten-outcome uniform (P = 0.1 each), heavily skewed distribution (0.7, 0.15, 0.1, 0.05) where first outcome dominates.
+
+COUNTERFACTUAL: If probabilities could exceed 1, then frequencies would surpass 100%, which causes the ratio to become meaningless because more occurrences than trials is impossible, therefore upper bounds are necessary. If distributions summed to 0.5, then half the outcome space would remain unprobabilized, consequently some events would lack quantified likelihood, which contradicts completeness. Given that addition of independent probabilities would make P(A and B) = 1.3 from P(A) = 0.8 and P(B) = 0.5, logical bounds would be violated, which leads to incoherence. Therefore, multiplication is necessitated by mathematical consistency.
+
+CONNECTIONS UPWARD: Subsequent layers require probability because stochastic modeling is essential for real-world systems, therefore without distributions, uncertainty cannot be formalized. Lacking probability, expectation values cannot be computed, which causes decision theory to fail. Given that distributions encode variability, they support inferential statistics, consequently enabling hypothesis testing and parameter estimation. It follows that probability is prerequisite for correlation analysis, machine learning, time series, and risk assessment.
+
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability quantifies outcome likelihood as P(X) = count(X) / count(total), and this value lies in [0,1] because it is a normalized ratio, therefore it represents a proportion. A probability distribution specifies P for every outcome in the sample space, and these values must sum to 1 because the union of all outcomes equals certainty, consequently total probability is conserved. Since outcomes are mutually exclusive and exhaustive, increasing one probability necessitates decreasing others, which produces a constraint that probabilities compete for fixed total mass. For independent events, joint probability follows P(X and Y) = P(X) · P(Y) because X's occurrence does not influence Y's likelihood, therefore co-occurrence probability factors into marginal probabilities. Given that products of fractions are smaller than either factor, compound events have lower probability, which causes simultaneous conditions to be rarer. It follows that as more independent conditions are required, overall likelihood decreases exponentially.
+
+OBSERVABLE CONSEQUENCE: Symmetric distributions generate balanced frequency patterns because probability is evenly allocated around the center, therefore left and right sides mirror each other. Asymmetric distributions create imbalanced histograms because one tail is heavier, consequently skewness appears in the data. As sample size grows, observed frequencies converge to true probabilities because random deviations cancel out, which leads to stable long-run proportions. Therefore, small samples exhibit high variance while large samples have low variance. Given that unlikely outcomes have small P values, they rarely appear in finite samples, which causes sparse representation of tails. It follows that full distribution characterization requires extensive sampling.
+
+INTERVENTION TEST: Change a fair three-option system (P = 1/3 each) to a biased system (0.6, 0.3, 0.1) by adjusting the generating mechanism. Observe that the first outcome now appears more frequently because its probability increased, therefore mechanism changes propagate to observables. Manipulate independence by introducing correlation: if events become dependent such that P(A and B) > P(A) × P(B), the multiplication rule fails because dependence creates positive association, consequently joint probability exceeds the independent baseline.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Uniform binary (P = 0.5, 0.5), uniform five-option (P = 0.2 each), non-uniform triple (0.5, 0.3, 0.2), independent coin flips where P(Two Heads) = 0.25 because 0.5 × 0.5 = 0.25, raffle with 500 tickets where P(Win) = 0.002 because 1/500, geometric-like progression (0.4, 0.3, 0.2, 0.1) where each step decreases.
+
+COUNTERFACTUAL: If probabilities were unbounded above, then P could equal 5, which causes the frequency interpretation to break because 500% occurrence in 100 trials is impossible, therefore upper bounds are required. If distributions summed to 1.5, then total certainty would be overstated, consequently implying 150% of outcomes occur when only 100% can, which contradicts logic. Given that adding independent probabilities would yield P(A and B) = 1.6 from P(A) = 0.9 and P(B) = 0.7, coherence would be violated, which leads to mathematical impossibility. Therefore, multiplication is necessitated by consistency constraints.
+
+CONNECTIONS UPWARD: Higher-level concepts depend on probability because uncertainty is ubiquitous in real systems, therefore deterministic models are insufficient. Without probability, variance and standard deviation cannot be defined, which causes spread quantification to fail. Given that distributions characterize randomness, they enable Monte Carlo methods, consequently supporting computational inference. It follows that probability foundations are prerequisite for random variables, expectation operators, confidence intervals, and likelihood functions.
+
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability assigns a measure P to events where P(A) = favorable outcomes / total outcomes, and this ratio is constrained to [0,1] because it represents a part-whole relationship, therefore it cannot be negative or exceed the whole. A distribution D maps every possible outcome to its probability, and the sum Σ P(x) = 1 because the sample space is exhaustive, consequently all probability mass is allocated. Since outcomes partition the space, raising one probability necessitates lowering another, which causes a zero-sum trade-off among outcomes. For independent events A and B, the joint probability is P(A ∩ B) = P(A) × P(B) because neither event affects the other's occurrence, therefore the joint scales by both individual likelihoods. Given that multiplying values less than 1 produces smaller values, compound events are less probable than single events, which leads to rarity of simultaneous occurrences. It follows that meeting multiple conditions simultaneously becomes progressively less likely as conditions accumulate.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions produce equal-frequency histograms because every outcome has the same probability, therefore no outcome is favored over others. Peaked distributions generate histograms with prominent modes because certain outcomes have high probability, consequently those values appear most often in data. As the number of samples increases, empirical frequencies approach true probabilities because averaging eliminates random fluctuations, which causes convergence in the limit. Therefore, estimates improve with more data. Given that rare events have low probability, they appear seldom in typical samples, which leads to sparse observation of extremes. It follows that characterizing distribution tails requires large sample sizes.
+
+INTERVENTION TEST: Modify a balanced ternary system (P = 1/3, 1/3, 1/3) to an unbalanced system (0.5, 0.4, 0.1) by changing the underlying process. Observe that frequency of the third outcome decreases because its probability dropped, therefore changes in mechanism cause changes in observations. Alter one component in a product: if P(A) increases from 0.3 to 0.5 while P(B) = 0.6 remains constant, then P(A and B) increases from 0.18 to 0.3 because the product incorporates both factors, consequently input changes propagate to outputs.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin toss (P = 0.5 for each side), standard six-sided die (P = 1/6 per face), skewed four-option (0.4, 0.3, 0.2, 0.1), two independent coin flips with P(Both Tails) = 0.25 because 0.5 × 0.5 = 0.25, lottery with 200 outcomes where P(Jackpot) = 0.005 because 1/200, double-peaked distribution (0.3, 0.05, 0.05, 0.3, 0.3) with three modes.
+
+COUNTERFACTUAL: If probabilities could be negative, then P(A) = -0.3 would occur, which causes the frequency interpretation to fail because negative occurrence counts are meaningless, therefore non-negativity is required. If distributions summed to 0.7, then 30% of outcome space would remain uncovered, consequently some events would lack probability assignments, which contradicts exhaustiveness. Given that addition for independent events would make P(A and B) = 1.1 from P(A) = 0.6 and P(B) = 0.5, bounds would be exceeded, which leads to impossibility. Therefore, multiplication is necessitated by coherence.
+
+CONNECTIONS UPWARD: Advanced topics require probability because modeling uncertainty is essential, therefore without distributional tools, statistical inference becomes impossible. Lacking probability, conditional expectations cannot be defined, which causes prediction under uncertainty to fail. Given that distributions encode variation patterns, they enable regression analysis, consequently supporting predictive modeling. It follows that probability is foundational for Bayesian inference, likelihood estimation, sampling distributions, and decision theory.
+
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability P(E) quantifies event likelihood as the ratio of favorable cases to total cases, and this ratio is bounded by [0,1] because it is a normalized fraction, therefore P represents a relative frequency. A probability distribution assigns values to all outcomes such that the sum equals 1 because outcomes are mutually exclusive and collectively exhaustive, consequently total probability mass is fixed. Since the total is constant, increasing one outcome's probability necessitates decreasing another, which produces conservation of probability across outcomes. For independent events, the multiplication rule P(A and B) = P(A) × P(B) applies because independence means no interaction, therefore joint probability is the product of marginals. Given that fractions multiply to smaller fractions, compound events have lower probability than individual events, which causes combinations to be rarer. It follows that chains of independent requirements exponentially decrease overall likelihood.
+
+OBSERVABLE CONSEQUENCE: Flat distributions yield uniform frequency plots because all outcomes are equiprobable, therefore bins fill at equal rates. Concentrated distributions create frequency plots with sharp peaks because certain outcomes dominate the probability assignment, consequently those outcomes appear disproportionately. As sample size increases, sample proportions converge to theoretical probabilities because the law of large numbers operates, which leads to accurate long-run estimates. Therefore, infinite trials would reveal exact probabilities. Given that low-probability events occur infrequently, they may be absent from small samples, which causes undersampling of tails. It follows that distribution shape emerges clearly only with sufficient data.
+
+INTERVENTION TEST: Transform a fair quaternary system (P = 0.25 each) to a biased system (0.4, 0.3, 0.2, 0.1) by altering the mechanism. Observe that the first outcome becomes more frequent because its probability rose, therefore mechanism interventions propagate to frequency patterns. Change independence structure: introduce dependence such that P(A and B) ≠ P(A) × P(B), and observe that the multiplication rule fails because interaction effects emerge, consequently joint probability deviates from the product.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Uniform binary (P = 0.5, 0.5), uniform twelve-option (P ≈ 0.083 each), peaked five-option (0.1, 0.15, 0.5, 0.15, 0.1), independent events with P(A) = 0.4 and P(B) = 0.5 yielding P(Both) = 0.2 because 0.4 × 0.5 = 0.2, hundred-outcome uniform (P = 0.01 each), exponential decay (0.5, 0.25, 0.125, 0.125) where probabilities halve.
+
+COUNTERFACTUAL: If probabilities could exceed 1, then P(A) = 2.5 would occur, which causes frequencies to exceed 100%, therefore upper bounds are necessary for coherence. If distributions summed to 1.3, then total certainty would be inflated, consequently implying 130% of outcomes occur when only 100% can, which contradicts reality. Given that addition would create P(A and B) = 1.7 from P(A) = 0.9 and P(B) = 0.8, logical impossibilities would arise, which leads to inconsistency. Therefore, multiplication is necessitated by mathematical constraints.
+
+CONNECTIONS UPWARD: Subsequent layers require probability because stochastic phenomena dominate real systems, therefore deterministic frameworks alone are inadequate. Without probability, entropy and information theory cannot be developed, which causes uncertainty quantification to fail. Given that distributions parameterize randomness, they enable hypothesis testing, consequently supporting scientific inference. It follows that probability foundations are prerequisite for random variables, moment generating functions, limit theorems, and stochastic calculus.
+
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability quantifies how often an outcome occurs as P(X) = occurrences(X) / total trials, and this ratio is normalized to [0,1] because it is a proportion of a whole, therefore it cannot be negative or greater than one. A probability distribution assigns P to each possible outcome such that Σ P = 1 because the sample space is complete, consequently all probability mass is distributed. Since the sum is fixed, increasing one probability necessitates decreasing another, which causes a trade-off among outcome likelihoods. For statistically independent events, P(A and B) = P(A) · P(B) because A's occurrence does not change B's likelihood, therefore joint probability factors into components. Given that products of fractions below 1 are smaller than either factor, compound events are less likely, which leads to sparsity of joint occurrences. It follows that multiple simultaneous conditions rapidly reduce overall probability.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions generate histograms with equal bar heights because each outcome is equally likely, therefore no systematic pattern emerges. Skewed distributions produce asymmetric histograms because probability mass is unevenly allocated, consequently one side dominates. As observation count grows, empirical proportions approach true probabilities because random noise averages out, which causes the frequentist limit to be reached. Therefore, small samples are unreliable while large samples are accurate. Given that extreme events have small probabilities, they rarely appear in finite datasets, which leads to sparse representation of outliers. It follows that estimating full distributions requires substantial data collection.
+
+INTERVENTION TEST: Change a fair five-option system (P = 0.2 each) to a biased system (0.4, 0.25, 0.2, 0.1, 0.05) by modifying the underlying generator. Observe that the first outcome increases in frequency because its probability rose, therefore causal interventions on mechanisms produce observable effects. Manipulate one term in a product: if P(A) changes from 0.4 to 0.7 while P(B) = 0.3 stays fixed, then P(A and B) changes from 0.12 to 0.21 because the product updates with the input, consequently changes propagate through multiplication.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair binary flip (P = 0.5, 0.5), balanced die (P = 1/6 per face), weighted triple (0.6, 0.3, 0.1), two independent events with P(A) = 0.8 and P(B) = 0.4 giving P(Both) = 0.32 because 0.8 × 0.4 = 0.32, twenty-outcome uniform (P = 0.05 each), U-shaped distribution (0.3, 0.1, 0.1, 0.1, 0.3, 0.1) with peaks at extremes.
+
+COUNTERFACTUAL: If probabilities were unconstrained, then P could equal -0.5 or 3.2, which causes interpretation to break because negative or super-certain frequencies are impossible, therefore bounds are necessary. If distributions summed to 0.6, then 40% of outcome space would lack probability, consequently some events would be unmeasurable, which contradicts completeness. Given that addition for independent events would yield P(A and B) = 1.4 from P(A) = 0.7 and P(B) = 0.7, coherence would fail, which leads to absurdity. Therefore, multiplication is necessitated by logical consistency.
+
+CONNECTIONS UPWARD: Higher-level concepts depend on probability because uncertainty pervades real phenomena, therefore probabilistic reasoning is essential. Without probability, sampling distributions cannot be characterized, which causes inferential statistics to fail. Given that distributions quantify variability, they enable confidence interval construction, consequently supporting uncertainty estimation. It follows that probability is foundational for maximum likelihood estimation, Bayesian updating, p-values, and risk analysis.
+
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability assigns a numerical measure P to outcomes where P(E) = |E| / |Ω| with |Ω| being the sample space size, and this value lies in [0,1] because it is a normalized count ratio, therefore P represents relative likelihood. A distribution D specifies P for every outcome in Ω, and these values must sum to 1 because Ω is exhaustive, consequently total probability equals certainty. Since outcomes are disjoint and cover all possibilities, raising one probability necessitates lowering another, which produces a conservation law for probability mass. For independent events A and B, the joint probability is P(A ∩ B) = P(A) × P(B) because neither affects the other, therefore co-occurrence probability is the product of individual probabilities. Given that multiplying fractions yields smaller fractions, compound events are less probable, which causes simultaneous satisfaction of conditions to be rare. It follows that combining many independent requirements exponentially decreases likelihood.
+
+OBSERVABLE CONSEQUENCE: Symmetric uniform distributions produce flat frequency distributions because all outcomes are equally weighted, therefore histograms show no variation across bins. Unimodal peaked distributions create histograms with a single prominent peak because one outcome has maximum probability, consequently that value dominates samples. As the number of trials increases, observed frequencies converge to theoretical probabilities because the law of large numbers operates, which leads to stable estimates. Therefore, small samples fluctuate while large samples stabilize. Given that tail events have low probability, they appear rarely in typical samples, which causes incomplete representation of extremes. It follows that accurate distribution recovery requires large datasets.
+
+INTERVENTION TEST: Alter a balanced binary system (P = 0.5, 0.5) to an unbalanced system (P = 0.7, 0.3) by changing the generator. Observe that the first outcome frequency rises because its probability increased, therefore mechanism changes cause outcome changes. Modify independence: introduce positive correlation such that P(A and B) > P(A) × P(B), and observe that the multiplication rule breaks because dependence creates association, consequently joint probability exceeds the independent baseline.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5, 0.5), standard die (P = 1/6 per face), biased triple (0.5, 0.35, 0.15), independent flips where P(Three Heads) = 0.125 because 0.5³ = 0.125, uniform fifteen-option (P ≈ 0.067 each), linear decline (0.4, 0.3, 0.2, 0.1) where each step decreases by 0.1.
+
+COUNTERFACTUAL: If probabilities could be negative, then P(A) = -0.4 would occur, which causes frequency interpretation to fail because negative counts are meaningless, therefore non-negativity is required. If distributions summed to 2, then total certainty would double, consequently implying 200% of outcomes occur when only 100% can, which contradicts observation. Given that addition for independent events would create P(A and B) = 1.5 from P(A) = 0.8 and P(B) = 0.7, bounds would be violated, which leads to incoherence. Therefore, multiplication is necessitated by consistency.
+
+CONNECTIONS UPWARD: Advanced layers require probability because real systems are stochastic, therefore deterministic models are insufficient. Without probability, Markov chains cannot be defined, which causes sequential stochastic modeling to fail. Given that distributions characterize uncertainty, they enable Bayesian networks, consequently supporting probabilistic graphical models. It follows that probability is prerequisite for expectation, variance, covariance, correlation, and likelihood functions.
+
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability measures outcome propensity as P(A) = count(A) / count(total), and this ratio is constrained to [0,1] because it represents a normalized fraction, therefore P is bounded. A probability distribution maps all sample space elements to probabilities such that the sum equals 1 because the space is complete, consequently all likelihood is allocated. Since the total is conserved, increasing one outcome's probability necessitates decreasing others, which causes probability mass to shift among outcomes. For independent events, the joint probability is P(X and Y) = P(X) × P(Y) because X does not influence Y's occurrence, therefore joint likelihood is the product of marginals. Given that products of fractions are smaller, compound events are rarer than single events, which leads to decreasing probability with multiple conditions. It follows that chains of independent events become exponentially less likely.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions yield equal-height frequency bars because every outcome has identical probability, therefore no preference exists. Multimodal distributions create histograms with multiple peaks because several outcomes have elevated probabilities, consequently those values appear frequently. As sample size increases, empirical frequencies approach true probabilities because random variation diminishes, which causes convergence to population values. Therefore, estimates become precise with more data. Given that rare outcomes have small P values, they seldom appear in limited samples, which leads to underrepresentation of tails. It follows that characterizing distribution extremes requires extensive sampling.
+
+INTERVENTION TEST: Transform a uniform ternary system (P = 1/3 each) to a skewed system (0.6, 0.25, 0.15) by manipulating the mechanism. Observe that the first outcome dominates because its probability increased, therefore causal changes in mechanism propagate to frequencies. Change one factor in a product: if P(A) increases from 0.5 to 0.9 while P(B) = 0.6 remains constant, then P(A and B) increases from 0.3 to 0.54 because the product reflects both inputs, consequently modifications to factors alter the result.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair binary (P = 0.5, 0.5), balanced octagonal die (P = 0.125 per face), peaked quadruple (0.5, 0.25, 0.15, 0.1), two independent events with P(A) = 0.7 and P(B) = 0.5 giving P(Both) = 0.35 because 0.7 × 0.5 = 0.35, fifty-outcome uniform (P = 0.02 each), triangular-like distribution (0.1, 0.2, 0.3, 0.2, 0.1, 0.1) peaking in middle.
+
+COUNTERFACTUAL: If probabilities exceeded 1, then P(A) = 1.8 would occur, which causes frequencies to surpass 100%, therefore upper bounds are necessary for coherence. If distributions summed to 0.8, then 20% of outcome space would be unprobabilized, consequently some events would lack quantification, which contradicts exhaustiveness. Given that addition for independent events would make P(A and B) = 1.6 from P(A) = 0.9 and P(B) = 0.7, impossibility thresholds would be exceeded, which leads to contradiction. Therefore, multiplication is necessitated by mathematical consistency.
+
+CONNECTIONS UPWARD: Subsequent concepts require probability because uncertainty is fundamental to real systems, therefore probabilistic frameworks are essential. Without probability, Monte Carlo simulation cannot be performed, which causes computational stochastic modeling to fail. Given that distributions encode randomness, they enable bootstrapping, consequently supporting resampling inference. It follows that probability foundations are prerequisite for random variables, probability density functions, cumulative distribution functions, and quantile functions.
+
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability quantifies the likelihood of outcomes as P(E) = favorable cases / total cases, and this ratio is bounded by [0,1] because it is a part-whole relationship, therefore P cannot be negative or exceed unity. A probability distribution assigns values to all outcomes such that they sum to 1 because the sample space is exhaustive, consequently all probability mass is distributed. Since outcomes partition the space, increasing one probability necessitates decreasing another, which produces a zero-sum constraint on probability allocation. For independent events A and B, the multiplication rule P(A ∩ B) = P(A) · P(B) holds because neither event affects the other, therefore joint probability factors into marginal probabilities. Given that multiplying fractions below 1 produces smaller values, compound events have lower probability, which causes simultaneous occurrences to be rarer. It follows that satisfying multiple independent conditions becomes progressively less likely.
+
+OBSERVABLE CONSEQUENCE: Flat distributions generate uniform frequency patterns because all outcomes are equiprobable, therefore no outcome is systematically favored. Heavily skewed distributions create frequency patterns with long tails because probability mass is concentrated on one side, consequently extreme values appear on the favored side. As the number of observations increases, sample frequencies converge to population probabilities because averaging eliminates noise, which leads to the law of large numbers manifesting. Therefore, infinite sampling would reveal exact probabilities. Given that low-probability events occur infrequently, they may be absent from small datasets, which causes sampling bias in limited data. It follows that full distributional characterization requires large sample sizes.
+
+INTERVENTION TEST: Modify a fair quaternary die (P = 0.25 each) to a loaded die (0.5, 0.25, 0.15, 0.1) by altering its structure. Observe that the first face appears more often because its probability rose, therefore interventions on generating mechanisms propagate to observables. Change independence: introduce negative correlation such that P(A and B) < P(A) × P(B), and observe that joint probability falls below the product because dependence creates avoidance, consequently the multiplication rule fails.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5, 0.5), regular die (P = 1/6 per face), biased quintuple (0.4, 0.25, 0.2, 0.1, 0.05), three independent events with P(All occur) = 0.125 because 0.5³ = 0.125, uniform hundred-option (P = 0.01 each), geometric progression (0.5, 0.25, 0.125, 0.0625, 0.0625) where each halves.
+
+COUNTERFACTUAL: If probabilities could be negative, then P(A) = -0.3 would occur, which causes the frequency interpretation to break because negative counts are impossible, therefore non-negativity is required. If distributions summed to 1.4, then total certainty would exceed 100%, consequently implying 140% of outcomes occur when only 100% can, which contradicts logic. Given that addition for independent events would yield P(A and B) = 1.3 from P(A) = 0.8 and P(B) = 0.5, bounds would be violated, which leads to impossibility. Therefore, multiplication is necessitated by coherence constraints.
+
+CONNECTIONS UPWARD: Higher-level topics depend on probability because stochastic processes pervade nature, therefore probabilistic modeling is indispensable. Without probability, expected utility theory cannot be formulated, which causes rational decision-making under uncertainty to fail. Given that distributions parameterize variability, they enable regression models, consequently supporting predictive analytics. It follows that probability is foundational for statistical tests, confidence intervals, Bayesian inference, and information theory.
+
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability assigns a measure P to events where P(A) = |A| / |Ω|, and this ratio is normalized to [0,1] because it represents a fraction of the whole, therefore P is bounded above and below. A distribution specifies P for every outcome such that Σ P = 1 because outcomes are mutually exclusive and collectively exhaustive, consequently the total probability mass equals certainty. Since the sum is fixed, raising one probability necessitates lowering another, which causes a trade-off in probability allocation. For independent events, the joint probability is P(A and B) = P(A) × P(B) because A's occurrence does not affect B's likelihood, therefore joint probability is the product of individual probabilities. Given that products of fractions are smaller than either factor, compound events are less probable, which leads to rarity of simultaneous satisfaction. It follows that combining multiple independent conditions exponentially decreases overall likelihood.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions produce equal-frequency histograms because every outcome has the same probability, therefore no systematic bias appears. Exponential-like distributions create histograms with rapid decay because probability decreases systematically, consequently frequencies decline across bins. As sample size grows, observed proportions approach true probabilities because the law of large numbers operates, which causes estimation accuracy to improve. Therefore, small samples are noisy estimates while large samples are precise. Given that tail events have small probabilities, they appear rarely in finite samples, which leads to incomplete tail characterization. It follows that estimating distribution shape requires substantial data.
+
+INTERVENTION TEST: Change a balanced six-option system (P = 1/6 each) to an unbalanced system (0.3, 0.25, 0.2, 0.15, 0.07, 0.03) by modifying the generator. Observe that frequencies shift toward higher-probability outcomes because the mechanism changed, therefore causal interventions propagate to observations. Alter one component in a product: if P(A) changes from 0.6 to 0.4 while P(B) = 0.5 stays fixed, then P(A and B) changes from 0.3 to 0.2 because the product updates with inputs, consequently changes in factors change results.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5, 0.5), standard die (P = 1/6 per face), weighted quadruple (0.4, 0.3, 0.2, 0.1), two independent events with P(A) = 0.9 and P(B) = 0.8 giving P(Both) = 0.72 because 0.9 × 0.8 = 0.72, uniform thirty-option (P ≈ 0.033 each), bimodal distribution (0.35, 0.1, 0.1, 0.35, 0.1) with two peaks.
+
+COUNTERFACTUAL: If probabilities were unbounded, then P could equal 5 or -2, which causes the ratio interpretation to fail because such frequencies are impossible, therefore bounds are necessary. If distributions summed to 0.5, then half the outcome space would lack probability, consequently some events would be unmeasurable, which contradicts completeness. Given that addition for independent events would create P(A and B) = 1.7 from P(A) = 0.9 and P(B) = 0.8, logical impossibilities would arise, which leads to incoherence. Therefore, multiplication is necessitated by consistency.
+
+CONNECTIONS UPWARD: Advanced concepts require probability because uncertainty is inherent in empirical systems, therefore probabilistic reasoning is essential. Without probability, likelihood functions cannot be constructed, which causes maximum likelihood estimation to fail. Given that distributions characterize variability, they enable analysis of variance, consequently supporting experimental design. It follows that probability is prerequisite for hypothesis testing, power analysis, effect sizes, and meta-analysis.
+
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability measures outcome frequency as P(X) = occurrences(X) / total trials, and this ratio is constrained to [0,1] because it is a normalized proportion, therefore P represents relative likelihood. A probability distribution assigns P to each outcome such that the sum equals 1 because the sample space is complete, consequently all probability is allocated. Since the total is conserved, increasing one probability necessitates decreasing others, which produces conservation of probability mass. For statistically independent events, P(A and B) = P(A) · P(B) because A does not influence B's occurrence, therefore joint probability factors into components. Given that multiplying fractions yields smaller fractions, compound events are rarer, which causes simultaneous conditions to be less likely. It follows that chains of independent requirements rapidly decrease in probability.
+
+OBSERVABLE CONSEQUENCE: Discrete uniform distributions generate histograms with equal bar heights because all outcomes are equally likely, therefore no preference exists. Right-skewed distributions create histograms with long right tails because low-probability outcomes extend in that direction, consequently the mass is left-concentrated but the range is right-extended. As observation count increases, empirical frequencies converge to theoretical probabilities because random fluctuations average out, which leads to accurate long-run estimates. Therefore, small samples are unreliable while large samples are trustworthy. Given that extreme outcomes have small probabilities, they rarely appear in typical samples, which causes sparse representation of outliers. It follows that mapping full distributions requires extensive data collection.
+
+INTERVENTION TEST: Transform a fair binary system (P = 0.5, 0.5) to a biased system (P = 0.8, 0.2) by changing the underlying mechanism. Observe that the first outcome frequency increases because its probability rose, therefore mechanism changes cause observable changes. Manipulate one factor in a product: if P(A) increases from 0.3 to 0.6 while P(B) = 0.7 remains constant, then P(A and B) increases from 0.21 to 0.42 because the product incorporates both terms, consequently input changes propagate to outputs.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5, 0.5), balanced die (P = 1/6 per face), skewed triple (0.7, 0.2, 0.1), two independent events with P(A) = 0.6 and P(B) = 0.6 giving P(Both) = 0.36 because 0.6² = 0.36, uniform nine-option (P ≈ 0.111 each), stepped distribution (0.4, 0.3, 0.2, 0.1) with linear decrease.
+
+COUNTERFACTUAL: If probabilities could exceed 1, then P(A) = 2.1 would occur, which causes frequencies to surpass 100%, therefore upper bounds are required for coherence. If distributions summed to 1.2, then total certainty would be inflated, consequently implying 120% of outcomes occur when only 100% can, which contradicts reality. Given that addition for independent events would yield P(A and B) = 1.8 from P(A) = 0.9 and P(B) = 0.9, coherence would fail, which leads to impossibility. Therefore, multiplication is necessitated by mathematical constraints.
+
+CONNECTIONS UPWARD: Subsequent layers require probability because randomness is ubiquitous, therefore probabilistic frameworks are necessary. Without probability, stochastic differential equations cannot be formulated, which causes continuous-time stochastic modeling to fail. Given that distributions encode uncertainty, they enable Kalman filtering, consequently supporting state estimation in noisy systems. It follows that probability is foundational for time series analysis, signal processing, queueing theory, and reliability engineering.
+
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability quantifies how likely an event is as P(E) = count(E) / count(total), and this value lies in [0,1] because it is a normalized ratio, therefore P cannot be negative or greater than one. A probability distribution assigns P to every outcome in the sample space such that all values sum to 1 because the space is exhaustive, consequently total probability equals certainty. Since outcomes are disjoint and complete, increasing one probability necessitates decreasing another, which causes a zero-sum trade-off. For independent events A and B, the joint probability is P(A ∩ B) = P(A) × P(B) because neither affects the other, therefore co-occurrence likelihood is the product of individual likelihoods. Given that products of values below 1 are smaller, compound events have lower probability, which leads to rarity of simultaneous satisfaction. It follows that multiple independent conditions exponentially reduce overall likelihood.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions yield flat frequency histograms because every outcome is equiprobable, therefore no systematic pattern emerges. Concentrated distributions create histograms with dominant peaks because certain outcomes have high probability, consequently those values appear most frequently in data. As the number of trials increases, sample proportions approach population probabilities because the law of large numbers operates, which causes convergence in the limit. Therefore, estimates stabilize with more data. Given that rare events have low probability, they seldom appear in finite samples, which leads to incomplete representation of tails. It follows that accurate distribution estimation requires large datasets.
+
+INTERVENTION TEST: Alter a uniform quintuple system (P = 0.2 each) to a peaked system (0.5, 0.2, 0.15, 0.1, 0.05) by modifying the generator. Observe that the first outcome dominates because its probability increased, therefore causal changes propagate to frequencies. Change independence structure: introduce correlation such that P(A and B) ≠ P(A) × P(B), and observe that the multiplication rule fails because dependence creates interaction, consequently joint probability deviates from the independent baseline.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair binary (P = 0.5, 0.5), regular die (P = 1/6 per face), heavily biased triple (0.8, 0.15, 0.05), three independent coin flips with P(All Heads) = 0.125 because 0.5³ = 0.125, uniform twenty-option (P = 0.05 each), linear increase (0.1, 0.2, 0.3, 0.4) where each step rises.
+
+COUNTERFACTUAL: If probabilities could be negative, then P(A) = -0.5 would occur, which causes the frequency interpretation to break because negative counts are meaningless, therefore non-negativity is required. If distributions summed to 0.9, then 10% of outcome space would be unprobabilized, consequently some events would lack quantification, which contradicts exhaustiveness. Given that addition for independent events would make P(A and B) = 1.5 from P(A) = 0.8 and P(B) = 0.7, bounds would be violated, which leads to incoherence. Therefore, multiplication is necessitated by consistency constraints.
+
+CONNECTIONS UPWARD: Higher-level concepts depend on probability because stochastic behavior is fundamental, therefore probabilistic tools are essential. Without probability, generalized linear models cannot be formulated, which causes regression for non-normal data to fail. Given that distributions parameterize randomness, they enable survival analysis, consequently supporting time-to-event modeling. It follows that probability is prerequisite for hazard functions, censoring, competing risks, and reliability analysis.
+
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability assigns a numerical value P(A) = favorable outcomes / total outcomes, and this ratio is bounded by [0,1] because it represents a fraction, therefore P is constrained. A probability distribution maps every sample space element to its probability such that the sum equals 1 because outcomes are mutually exclusive and collectively exhaustive, consequently all likelihood is allocated. Since the total is fixed, raising one probability necessitates lowering another, which produces conservation of probability mass. For independent events, the multiplication rule P(X and Y) = P(X) × P(Y) applies because X does not affect Y's occurrence, therefore joint probability is the product of marginals. Given that multiplying fractions produces smaller values, compound events are less likely, which causes simultaneous satisfaction to be rare. It follows that combining multiple conditions exponentially decreases probability.
+
+OBSERVABLE CONSEQUENCE: Symmetric distributions generate balanced frequency plots because probability is evenly distributed, therefore left and right sides mirror each other. Asymmetric distributions create imbalanced frequency plots because one tail is heavier, consequently skewness appears in samples. As sample size increases, observed frequencies converge to true probabilities because random deviations cancel out, which leads to stable long-run proportions. Therefore, infinite sampling would reveal exact probabilities. Given that low-probability events occur infrequently, they may be absent from small samples, which causes undersampling of extremes. It follows that characterizing distribution tails requires extensive sampling.
+
+INTERVENTION TEST: Modify a balanced ternary system (P = 1/3 each) to an unbalanced system (0.5, 0.35, 0.15) by changing the mechanism. Observe that the first outcome increases in frequency because its probability rose, therefore interventions propagate to observables. Alter one component in a product: if P(A) changes from 0.5 to 0.8 while P(B) = 0.5 remains constant, then P(A and B) changes from 0.25 to 0.4 because the product updates, consequently modifications to inputs alter outputs.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair coin (P = 0.5, 0.5), standard die (P = 1/6 per face), peaked quadruple (0.4, 0.3, 0.2, 0.1), two independent events with P(A) = 0.5 and P(B) = 0.4 giving P(Both) = 0.2 because 0.5 × 0.4 = 0.2, uniform forty-option (P = 0.025 each), double-peaked quintuple (0.3, 0.1, 0.2, 0.1, 0.3) with two modes.
+
+COUNTERFACTUAL: If probabilities were unbounded, then P could equal 10, which causes the frequency interpretation to fail because 1000% occurrence is impossible, therefore bounds are necessary. If distributions summed to 1.6, then total certainty would exceed 100%, consequently implying 160% of outcomes occur when only 100% can, which contradicts observation. Given that addition for independent events would create P(A and B) = 1.4 from P(A) = 0.7 and P(B) = 0.7, impossibilities would arise, which leads to incoherence. Therefore, multiplication is necessitated by coherence.
+
+CONNECTIONS UPWARD: Advanced topics require probability because uncertainty quantification is fundamental, therefore probabilistic reasoning is indispensable. Without probability, Bayesian networks cannot be constructed, which causes probabilistic graphical modeling to fail. Given that distributions encode variability, they enable causal inference, consequently supporting counterfactual reasoning. It follows that probability is foundational for potential outcomes, treatment effects, propensity scores, and instrumental variables.
+
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Probability measures event likelihood as P(E) = |E| / |S| where |S| is sample space cardinality, and this ratio is normalized to [0,1] because it represents a part of the whole, therefore P is bounded. A probability distribution assigns P to each outcome such that Σ P = 1 because the sample space is complete, consequently all probability mass is distributed. Since the sum is conserved, increasing one probability necessitates decreasing others, which causes a trade-off among outcome likelihoods. For independent events A and B, the joint probability is P(A and B) = P(A) · P(B) because A's occurrence does not influence B's likelihood, therefore joint probability factors into marginals. Given that products of fractions below 1 are smaller, compound events have lower probability, which leads to sparsity of simultaneous occurrences. It follows that chains of independent conditions rapidly decrease overall likelihood.
+
+OBSERVABLE CONSEQUENCE: Uniform distributions produce histograms with equal bar heights because all outcomes are equally probable, therefore no outcome is systematically favored. Multimodal distributions create histograms with multiple peaks because several outcomes have elevated probabilities, consequently those values appear frequently. As observation count grows, empirical proportions approach theoretical probabilities because the law of large numbers operates, which causes convergence to true values. Therefore, small samples fluctuate while large samples stabilize. Given that tail events have small probabilities, they rarely appear in typical samples, which leads to incomplete tail representation. It follows that full distributional recovery requires substantial sampling.
+
+INTERVENTION TEST: Transform a fair quaternary system (P = 0.25 each) to a skewed system (0.5, 0.3, 0.15, 0.05) by altering the underlying process. Observe that the first outcome becomes more frequent because its probability increased, therefore mechanism changes cause frequency changes. Manipulate one factor in a product: if P(A) increases from 0.4 to 0.7 while P(B) = 0.6 stays fixed, then P(A and B) increases from 0.24 to 0.42 because the product incorporates both inputs, consequently changes propagate through multiplication.
+
+THIS IS CALLED: Probability and distributions
+
+WORKED EXAMPLES: Fair binary (P = 0.5, 0.5), balanced die (P = 1/6 per face), weighted quintuple (0.3, 0.25, 0.2, 0.15, 0.1), two independent events with P(A) = 0.7 and P(B) = 0.7 giving P(Both) = 0.49 because 0.7² = 0.49, uniform ten-option (P = 0.1 each), exponential-like decay (0.4, 0.3, 0.2, 0.1) where probabilities decrease systematically.
+
+COUNTERFACTUAL: If probabilities could exceed 1, then P(A) = 1.5 would occur, which causes frequencies to surpass 100%, therefore upper bounds are necessary for coherence. If distributions summed to 0.75, then 25% of outcome space would lack probability, consequently some events would be unmeasurable, which contradicts completeness. Given that addition for independent events would yield P(A and B) = 1.2 from P(A) = 0.6 and P(B) = 0.6, logical bounds would be violated, which leads to impossibility. Therefore, multiplication is necessitated by mathematical consistency.
+
+CONNECTIONS UPWARD: Subsequent concepts require probability because stochastic modeling is essential for real systems, therefore probabilistic frameworks are fundamental. Without probability, information theory cannot be developed, which causes entropy and mutual information to be undefined. Given that distributions characterize randomness, they enable compression algorithms, consequently supporting efficient data encoding. It follows that probability is prerequisite for Shannon entropy, cross-entropy, Kullback-Leibler divergence, and channel capacity.
+
+===== END VARIANT_15 =====

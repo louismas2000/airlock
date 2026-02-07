@@ -1,0 +1,599 @@
+===== VARIANT_01 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Symbols in a formal system partition into three scopes distinguished by mutability. A Constant represents a value that remains identical across all possible configurations and all time steps, because it defines universal structure rather than contingent facts. A Parameter represents a value that stays fixed within one system instance but varies across different instances, therefore parameters characterize which specific system is being examined. A Variable represents a value that evolves during execution, because the system's transition rules modify it at each step.
+
+This produces a three-layer hierarchy: Constants anchor the mathematical universe itself, Parameters specify the configuration space of a particular system type, and Variables track moment-to-moment state. Consequently, transition functions read Variables and output new Variable values, using Parameters as fixed coefficients, because only Variables possess temporal dynamics within a single run.
+
+OBSERVABLE CONSEQUENCE:
+During one execution trace, Variables exhibit fluctuation while Parameters and Constants remain unchanged. When comparing multiple system instances of the same class, Variables follow structurally identical evolution rules, but their actual trajectories diverge because underlying Parameters differ. Constants manifest as numerical values that appear identically in every system and every time step. Therefore, this tripartite classification enables distinguishing between state evolution (Variable change) versus system reconfiguration (Parameter change) versus universe redefinition (Constant change, which is impossible).
+
+INTERVENTION TEST:
+Intervention example 1: Consider the rule Z = A × W + C. Here Z and W are Variables, while A and C are Parameters. Fix A = 3 and C = 5. When W transitions from 0 to 1, Z transitions from 5 to 8. This exemplifies Variable dynamics — state changes within a fixed system. Now intervene to modify Parameter A to 4 (keeping W = 1). Z becomes 9. This represents system reconfiguration, because the identical input now produces different output due to altered Parameters.
+
+Intervention example 2: The value 1 (multiplicative identity) functions as a Constant in arithmetic. Attempting to "redefine 1 as 1.5" is incoherent because Constants are definitional. If a symbol permits modification through intervention, it cannot be a Constant by definition, therefore susceptibility to intervention distinguishes Parameters from Constants.
+
+Intervention example 3: A counter system increments: N_next = N_current + S, where S is a step size. If S = 2, the counter advances by 2 each cycle. If S = -1, the counter decreases. Modifying S changes the system's character (Parameter intervention), while modifying N changes the system's state (Variable intervention), consequently the two types of change have fundamentally different semantic meanings.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Exponential growth rule: Q_next = Q_current × K. Q is the Variable because it changes each iteration. K is the Parameter. When K = 2, Q doubles each step. When K = 0.5, Q halves. The rule structure remains identical, but behavior qualitatively differs because the Parameter differs, therefore Parameter values determine system identity while Variable values determine system state.
+
+Example 2: Geometric formula: A = pi × d × d / 4. Here d and A are Variables (they depend on which circle). The values pi, 4, and division are Constants because they define the mathematical relationship itself rather than properties of any particular circle.
+
+Example 3: Linear transformation: Y = M × X + B. Given observations of (X, Y) pairs, one determines M and B (Parameters) that satisfy the constraint. Once M and B are established for a particular instance, the system's behavior across different runs manifests through X and Y (Variables), because Parameters remain locked within that instance.
+
+Example 4: Discrete register update: R_new = (R_old + K) modulo N, where N = 256. R is the Variable (changes each cycle), K is a Parameter (fixed per system instance), and 256 is a Constant (defines the register width universally across all such systems), consequently each layer operates at a different scope of generality.
+
+COUNTERFACTUAL:
+Without distinguishing Variables from Parameters, one could not express general patterns. Each specific configuration would require an entirely separate rule statement. Rather than writing "The rule is X_next = P × X_current, where system Alpha has P = 1.2 and system Beta has P = 0.8," one would need completely distinct rule definitions for each system. Shared structure across instances would be invisible because nothing could serve as fixed context against which varying elements are defined, therefore abstraction and generalization would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent concepts require this classification to separate universal laws from initial conditions and configuration choices. Without it, one cannot distinguish a general principle from a specific instantiation, consequently theory and observation would collapse into an undifferentiated mass of particular facts.
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When formalizing a system, each symbol receives a mutability classification. Constants are symbols whose values never change under any circumstance within the formal universe, because they represent definitional truths. Parameters are symbols whose values remain fixed during a single system run but differ between runs or between system instances, therefore they encode the system's configuration. Variables are symbols whose values evolve during system execution, because update rules modify them based on computational state.
+
+The hierarchy operates as follows: Constants provide universal scaffolding, Parameters configure a specific system within that universe, and Variables describe instantaneous state within that configured system. As a result, update functions take Variables as input and produce Variables as output, treating Parameters as fixed modifiers, because only Variables are mutable during execution.
+
+OBSERVABLE CONSEQUENCE:
+Observing a single execution reveals Variables changing while Parameters and Constants stay frozen. Observing multiple executions of identically-configured systems shows Variables potentially following different paths (if initial states differ), but Parameters remaining identical because they define system identity. Observing different system configurations shows Parameters varying but Constants remaining universal. Consequently, this three-way split enables distinguishing state (Variable), configuration (Parameter), and universe (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: System rule: T = D × S + F. Variables are T and S; Parameters are D and F. Set D = 5, F = 10. When S = 2, T = 20. When S = 3, T = 25. This is Variable evolution. Now change Parameter D from 5 to 6 (with S = 3). T becomes 28. This is configuration change, because the system itself transforms, therefore its response to the same input differs.
+
+Intervention example 2: The number 0 (additive identity) is a Constant. One cannot "set 0 to 1" as an intervention because 0 is definitionally fixed. If a symbol permits external modification, it is a Parameter or Variable, not a Constant, consequently the ability to intervene classifies symbol type.
+
+Intervention example 3: Register system: V = (V + I) % M. Here V is a Variable (updated each cycle), I is a Parameter (increment amount per instance), and M is a Parameter (modulus defining wrap-around). Changing I alters how the system behaves; changing V alters where the system currently is, therefore the semantic content of these interventions differs categorically.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Iteration rule: X_next = X_current + R × (1 - X_current). X is the Variable. R is the Parameter. When R = 2, the system exhibits certain dynamics. When R = 3.5, qualitatively different behavior emerges. The functional form is identical, but outcomes diverge because Parameter values differ, therefore Parameters determine which specific system is instantiated.
+
+Example 2: Perimeter calculation: P = 2 × (L + W). L, W, and P are Variables (specific to each instance). The values 2 and the addition/multiplication operations are Constants, because they define the perimeter formula universally.
+
+Example 3: Scaling transformation: Output = Factor × Input. Given desired Input-Output correspondences, one solves for Factor (a Parameter). Once Factor is determined for a specific system instance, variation across uses occurs through Input and Output (Variables), because Factor remains locked for that instance.
+
+Example 4: Accumulator: Sum_next = Sum_current + Increment. Sum is a Variable (accumulates over time). Increment is a Parameter (defines accumulation rate per instance). If Increment = 3, Sum grows by 3 each step. If Increment = -2, Sum decreases by 2 each step, consequently the Parameter defines system character while the Variable tracks state evolution.
+
+Example 5: Bounded counter: N_next = minimum(N_current + 1, Ceiling). N is the Variable, Ceiling is the Parameter, and 1 is a Constant (the increment amount). Different values of Ceiling produce different system behaviors, therefore Parameters partition the space of possible systems.
+
+COUNTERFACTUAL:
+If Variables and Parameters were indistinguishable, abstract rules would be impossible. One could not write "The general form is Y = A × X + B" and then specify different (A, B) pairs for different instances. Instead, every parameter configuration would require a completely separate rule. Pattern recognition across instances would fail because shared structure could not be represented, consequently scientific abstraction and mathematical generalization would be impossible.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning requires this distinction to separate invariant principles from contingent configurations and transient states. Without it, laws and instances cannot be distinguished, therefore theoretical frameworks cannot be constructed.
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Formal symbols divide into three categories based on scope of variation. A Variable is a symbol that changes value during system execution, because transition rules update it at each computational step. A Parameter is a symbol that remains constant within one execution but can take different values in different system instances, therefore it determines which specific configuration is active. A Constant is a symbol with a value that cannot vary under any circumstances, because it is part of the definitional structure of the formal universe itself.
+
+This creates nested scopes: Constants define the broadest universe, Parameters select a specific system within that universe, and Variables track state within that specific system. As a result, computational updates operate exclusively on Variables, using Parameters and Constants as immutable coefficients, because only Variables have temporal extent.
+
+OBSERVABLE CONSEQUENCE:
+Within a single run, Variables fluctuate but Parameters and Constants do not. Across multiple runs of the same configured system, Variables may trace different paths (depending on initial conditions), but Parameters remain unchanged because they define what system is running. Across different system configurations, Parameters vary but Constants do not, consequently this taxonomy enables separating "what state is it in" (Variable) from "what system is it" (Parameter) from "what universe are we in" (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: H = G × J + K. J and H are Variables; G and K are Parameters. Set G = 4, K = 7. When J = 1, H = 11. When J = 2, H = 15. This exemplifies Variable state change. Now intervene on Parameter G, changing it from 4 to 5 (keeping J = 2). H becomes 17. This is system reconfiguration, because the functional relationship itself has changed, therefore output differs for identical input.
+
+Intervention example 2: Consider the successor function: next(n) = n + 1. The structure of succession is a Constant — one cannot "redefine succession" within the system. If modification is possible, the symbol is a Parameter or Variable, not a Constant, consequently interventability distinguishes symbol types.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Decay rule: Q_next = Q_current × D. Q is a Variable (evolves each step). D is a Parameter. When D = 0.9, Q decreases by 10% per step. When D = 1.1, Q increases by 10% per step. Identical rule structure yields opposite behaviors because Parameter values differ, therefore Parameters determine system type.
+
+Example 2: Area formula: A = L × W. L, W, A are Variables (instance-specific). Multiplication is a Constant (universal operation), consequently the formula applies regardless of specific L and W values.
+
+Example 3: Affine map: Y = S × X + O. Given constraints on (X, Y) relationships, one determines S and O (Parameters) satisfying the constraints. Once established, system behavior manifests through X and Y (Variables), because S and O are frozen for that configuration.
+
+Example 4: Counter with reset: If N < Threshold then N_next = N + 1 else N_next = 0. N is a Variable (current count). Threshold is a Parameter (defines when reset occurs). The value 1 is a Constant (increment amount), consequently different Thresholds produce different counting patterns.
+
+Example 5: Weighted sum: Total = C_1 × V_1 + C_2 × V_2 + C_3 × V_3. The V_i are Variables (inputs that change). The C_i are Parameters (weights defining the combination), therefore changing C_i changes how inputs are combined, while changing V_i changes what is being combined.
+
+Example 6: Exponential with offset: R_next = Base × R_current + Offset. R is a Variable. Base and Offset are Parameters. When Base = 2 and Offset = 0, we have doubling. When Base = 1 and Offset = 5, we have constant increment by 5, consequently Parameter choices fundamentally alter system behavior.
+
+COUNTERFACTUAL:
+Without separating Variables from Parameters, one could not formulate general rules. Every specific configuration would appear as a unique, incomparable system. Rather than saying "This family of systems follows the rule X_next = P × X_current, with different P values for different instances," one would need completely distinct rule statements for each P value. Abstraction would be impossible because no symbolic element could represent varying quantities while others remain fixed, therefore pattern recognition across instances would fail.
+
+CONNECTIONS UPWARD:
+Subsequent reasoning layers depend on this classification to distinguish general laws from specific configurations and initial states. Without it, universals and particulars cannot be separated, consequently theoretical knowledge cannot be distinguished from observational reports.
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A formal system assigns each symbol to one of three mutability classes. Constants are symbols with universally fixed values that never change, because they define the structural foundation of the mathematical universe. Parameters are symbols with values fixed within a single system instance but variable across instances, therefore they specify which particular system configuration is active. Variables are symbols whose values change during execution, because update rules modify them as the system evolves.
+
+The classification is hierarchical in scope: Constants provide the invariant universe, Parameters select a point in configuration space, and Variables track temporal evolution at that point. Consequently, transition functions map Variable values to new Variable values, treating Parameters and Constants as static coefficients, because only Variables undergo change within an execution.
+
+OBSERVABLE CONSEQUENCE:
+During one system execution, only Variables change while Parameters and Constants remain static. When observing multiple executions of the same system (same Parameter values), Variables may differ due to different initial conditions, but Parameters stay identical because they define system identity. When observing different system configurations, Parameters differ but Constants remain universal across all configurations. Therefore, this tripartite division enables distinguishing current state (Variable level), system identity (Parameter level), and universe structure (Constant level).
+
+INTERVENTION TEST:
+Intervention example 1: System: W = P × Z + Q. Z and W are Variables; P and Q are Parameters. With P = 3, Q = 1, when Z = 2, W = 7. Changing Z to 3 yields W = 10. This is state evolution. Now change Parameter P from 3 to 4 (keeping Z = 3), yielding W = 13. This is configuration change, because the rule itself has been altered, therefore the system responds differently.
+
+Intervention example 2: The empty collection (cardinality 0) is a Constant. Attempting to "modify the empty collection to have size 1" is semantically invalid because the empty collection is definitional. If intervention is possible, the symbol is not a Constant, consequently interventability serves as a classification test.
+
+Intervention example 3: Register update: B_next = (B_current × M) % N. B is a Variable (state). M is a Parameter (multiplier). N is a Parameter (modulus). Changing M alters system dynamics; changing B alters current position, therefore these interventions have different semantic meanings despite both affecting the next value of B.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Recursive relation: A_next = A_current × R + S. A is the Variable. R and S are Parameters. When R = 1.1, S = 0, the system grows exponentially. When R = 1, S = 5, the system increments linearly. The formula structure is identical, but behavior differs fundamentally because Parameters differ, therefore Parameters determine which system is instantiated from the rule family.
+
+Example 2: Ratio formula: Ratio = Numerator / Denominator. Numerator, Denominator, and Ratio are Variables (specific to each calculation). Division is a Constant operation (universal), consequently the formula applies to any specific values.
+
+Example 3: Calibration: Output = Gain × (Input - Bias). Given training data, one determines Gain and Bias (Parameters) that satisfy constraints. Once determined, system operation involves Input and Output (Variables), because Gain and Bias are locked for that calibrated instance.
+
+Example 4: Conditional update: If X > Boundary then X_next = X - Decrement else X_next = X + Increment. X is a Variable (evolving state). Boundary, Decrement, and Increment are Parameters (define system behavior). Different Parameter sets produce qualitatively different dynamics, consequently Parameters partition the behavior space.
+
+Example 5: Polynomial evaluation: Y = A × X × X + B × X + C. X and Y are Variables (inputs and outputs). A, B, C are Parameters (coefficients defining which polynomial). Changing A, B, C changes which function is computed; changing X changes which point is evaluated, therefore the distinction between Variables and Parameters maps to the distinction between "which function" and "which input."
+
+COUNTERFACTUAL:
+If Variables and Parameters were conflated, general rules would be inexpressible. Every configuration would require a separate rule. Instead of writing "The rule family is F(x) = a × x + b, with different (a, b) for different instances," one would need distinct rule definitions for each (a, b) pair. Shared patterns across configurations would be invisible because no mechanism could represent "fixed for this instance, varying across instances," therefore abstraction and generalization would collapse.
+
+CONNECTIONS UPWARD:
+Higher-level concepts depend on this classification to separate universal principles from configuration choices and from transient states. Without it, laws cannot be distinguished from examples, consequently theoretical reasoning becomes impossible.
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Symbols partition into three mutability categories based on temporal and configurational scope. A Constant has a value that remains identical in all configurations and at all times, because it defines fundamental structure. A Variable has a value that changes during execution, because computational steps update it. A Parameter has a value that remains fixed during one execution but differs across executions or configurations, therefore it characterizes which specific system instance is running.
+
+This produces a scope hierarchy: Constants span all possible systems, Parameters span one system instance, and Variables span one computational moment. As a result, update rules read and write Variables exclusively, referencing Parameters and Constants as immutable context, because only Variables have temporal dynamics.
+
+OBSERVABLE CONSEQUENCE:
+Observing a single execution reveals Variable fluctuation with Parameter and Constant stability. Observing multiple executions of the same configuration shows Variables potentially diverging (due to initial condition sensitivity) while Parameters remain identical because configuration is fixed. Observing multiple configurations shows Parameter variation with Constant invariance. Consequently, this taxonomy enables distinguishing instantaneous state (Variable), system identity (Parameter), and universe definition (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: U = F × V + E. V and U are Variables; F and E are Parameters. Set F = 2, E = 3. When V = 5, U = 13. When V = 6, U = 15. This is Variable dynamics. Now change Parameter F from 2 to 3 (keeping V = 6), yielding U = 21. This is system reconfiguration, because identical Variable input produces different output, therefore the system itself has changed.
+
+Intervention example 2: Unity (multiplicative identity, value 1) is a Constant. One cannot "intervene to set unity to 2" because unity is definitional. If a symbol admits intervention, it is a Variable or Parameter, not a Constant, consequently interventability tests symbol class.
+
+Intervention example 3: Accumulation: S_next = S_current + Delta. S is a Variable (accumulated total). Delta is a Parameter (increment per step). Modifying Delta changes accumulation rate (system-level change); modifying S changes current total (state-level change), therefore these interventions operate at different semantic levels.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Growth with limit: P_next = P_current + Rate × (Capacity - P_current). P is the Variable (current value). Rate and Capacity are Parameters. Different (Rate, Capacity) pairs produce different growth curves, but all share the same functional form, consequently Parameters specify which curve within the family.
+
+Example 2: Circle circumference: C = 2 × pi × r. r and C are Variables (instance-dependent). The values 2 and pi are Constants (universal), therefore the formula applies uniformly.
+
+Example 3: Linear rescaling: New = Scale × Old + Shift. Given desired input-output pairs, one solves for Scale and Shift (Parameters). Once determined for an instance, system use involves Old and New (Variables), because Scale and Shift are frozen.
+
+Example 4: Threshold detector: If Input > Threshold then Output = 1 else Output = 0. Input and Output are Variables (change with each evaluation). Threshold is a Parameter (defines detection sensitivity). Different Thresholds yield different detector behaviors, consequently Parameters configure the system.
+
+Example 5: Polynomial: Y = C_0 + C_1 × X + C_2 × X × X. X and Y are Variables. The C_i are Parameters (coefficients). Altering coefficients alters which polynomial is computed; altering X alters which point is evaluated, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Modular arithmetic: Result = (A + B) % Modulus. A and B are Variables (operands). Modulus is a Parameter (defines wrap-around). The same A and B values produce different Results for different Modulus values, consequently the Parameter shapes system behavior.
+
+COUNTERFACTUAL:
+Without distinguishing Variables from Parameters, one could not express rule families. Each configuration would require a completely separate rule definition. Rather than "The family is defined by X_next = a × X_current, where different systems have different a values," one would write unrelated rules for each a. Common structure would be invisible because no representational mechanism could express "fixed within instance, variable across instances," therefore generalization would fail.
+
+CONNECTIONS UPWARD:
+Subsequent layers require this distinction to separate general laws from specific configurations and states. Without it, principles and examples cannot be distinguished, consequently abstract reasoning is impossible.
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+In system description, symbols receive mutability labels. A Variable changes during execution, because update rules modify it at each step. A Constant never changes under any circumstances, because it is definitional to the formal universe. A Parameter remains fixed within one system instance but varies across instances, therefore it determines which specific configuration is active.
+
+The scopes nest: Constants define the broadest mathematical context, Parameters specify a system type within that context, and Variables track moment-to-moment state within that system. Consequently, computational transitions consume Variable values and produce Variable values, treating Parameters and Constants as fixed scaffolding, because only Variables possess intra-execution dynamics.
+
+OBSERVABLE CONSEQUENCE:
+Within one execution trace, Variables change while Parameters and Constants do not. Across executions of identically configured systems, Variables may follow different paths (depending on initialization), but Parameters remain constant because they define system identity. Across different configurations, Parameters change while Constants remain universal. Therefore, this three-way classification enables separating "where is it now" (Variable), "what is it" (Parameter), and "what rules govern all such systems" (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: System: M = K × L + N. L and M are Variables; K and N are Parameters. With K = 5, N = 2, when L = 3, M = 17. Changing L to 4 yields M = 22. This is state change. Now change Parameter K from 5 to 6 (keeping L = 4), yielding M = 26. This is configuration change, because the transformation rule itself has been modified, therefore outputs differ for the same input.
+
+Intervention example 2: Zero (additive identity) is a Constant. Attempting to "set zero to five" is nonsensical because zero is definitional. If a symbol can be modified, it is not a Constant, consequently the possibility of intervention distinguishes symbol classes.
+
+Intervention example 3: Index advance: I_next = (I_current + Step) % Length. I is a Variable (current position). Step and Length are Parameters (advancement amount and cycle length). Changing Step alters traversal pattern; changing I alters current location, therefore the interventions have distinct semantic content.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Multiplicative update: T_next = T_current × Factor. T is the Variable. Factor is the Parameter. When Factor = 1.2, T grows. When Factor = 0.8, T shrinks. The update structure is identical, but qualitative behavior differs because the Parameter differs, therefore the Parameter determines system character.
+
+Example 2: Rectangular area: Area = Height × Width. Height, Width, and Area are Variables (specific to each rectangle). Multiplication is a Constant (universal operation), consequently the formula is invariant.
+
+Example 3: Offset application: Result = Input + Offset. Given desired Input-Result pairs, one determines Offset (a Parameter). Once fixed for an instance, variation occurs through Input and Result (Variables), because Offset remains locked.
+
+Example 4: Clipping: Output = maximum(minimum(Input, UpperBound), LowerBound). Input and Output are Variables. UpperBound and LowerBound are Parameters (define clipping range). Different bounds produce different clipping behaviors, consequently Parameters configure the system.
+
+Example 5: Quadratic: Q = A × X × X + B × X + C. X and Q are Variables. A, B, C are Parameters (define which parabola). Changing A, B, C changes the curve; changing X changes the evaluation point, therefore the Variable/Parameter distinction maps to the function/argument distinction.
+
+Example 6: Weighted average: Average = W_1 × V_1 + W_2 × V_2, where W_1 + W_2 = 1. The V_i are Variables (inputs). The W_i are Parameters (weights). Different weight choices yield different averaging schemes, consequently Parameters shape system behavior.
+
+Example 7: Register shift: R_next = (R_current + Offset) % Capacity. R is a Variable (current register value). Offset is a Parameter (shift amount). Capacity is a Parameter (register size). Identical R values evolve differently under different Offset and Capacity values, therefore Parameters define the system's operational characteristics.
+
+COUNTERFACTUAL:
+If Variables and Parameters were indistinguishable, abstract rules could not exist. Each specific configuration would be a unique, incomparable system. Instead of "The general form is Y = m × X + b, with different (m, b) for different systems," one would write completely separate rules for each (m, b) pair. Shared structure across configurations would be unrepresentable because no symbolic mechanism could capture "fixed during execution, variable across configurations," therefore pattern extraction would be impossible.
+
+CONNECTIONS UPWARD:
+Higher reasoning requires this classification to separate universal principles from contingent configurations and transient states. Without it, general laws and specific instances cannot be distinguished, consequently theoretical abstraction fails.
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Symbols in formal descriptions receive mutability classifications based on scope. A Constant is a symbol whose value is fixed across all systems and all times, because it represents foundational structure. A Variable is a symbol whose value evolves during execution, because computational rules update it. A Parameter is a symbol whose value is fixed within a single execution but differs between executions or system instances, therefore it encodes configuration.
+
+This creates layered scopes: Constants underlie the entire formal universe, Parameters select a specific system within that universe, and Variables describe temporal state within that system. As a result, update functions operate on Variables, producing new Variable values from old ones, treating Parameters and Constants as immutable context, because only Variables change during a run.
+
+OBSERVABLE CONSEQUENCE:
+Observing one execution shows Variables changing while Parameters and Constants stay fixed. Observing multiple executions of the same system (same Parameter values) shows Variables potentially following different trajectories (if initialized differently), but Parameters remaining unchanged because they define which system is running. Observing different system configurations shows Parameters varying while Constants remain universal. Consequently, this taxonomy distinguishes state evolution (Variable change), system selection (Parameter change), and universe definition (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: R = S × T + U. T and R are Variables; S and U are Parameters. Set S = 4, U = 1. When T = 2, R = 9. When T = 3, R = 13. This is Variable evolution. Now intervene to change Parameter S from 4 to 5 (keeping T = 3), yielding R = 16. This is configuration change, because the computational relationship has been altered, therefore the same input produces different output.
+
+Intervention example 2: The cardinality of the empty set (zero) is a Constant. One cannot "intervene to make the empty set non-empty" within the formal system, because the empty set is definitional. If intervention is possible, the symbol is a Variable or Parameter, not a Constant, consequently interventability classifies symbols.
+
+Intervention example 3: State transition: X_next = X_current + Increment. X is a Variable (current state). Increment is a Parameter (step size per instance). Changing Increment alters how the system evolves (configuration-level change); changing X alters where the system currently is (state-level change), therefore these interventions operate at different conceptual levels.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Exponential decay: N_next = N_current × DecayRate. N is the Variable (current quantity). DecayRate is the Parameter. When DecayRate = 0.9, N decreases by 10% per step. When DecayRate = 0.5, N halves each step. The rule form is constant, but behavior differs because the Parameter differs, therefore the Parameter specifies which system within the rule family.
+
+Example 2: Triangle area: A = (Base × Height) / 2. Base, Height, and A are Variables (instance-specific). The values 2 and division are Constants (universal), consequently the formula applies regardless of specific triangle dimensions.
+
+Example 3: Gain adjustment: Output = Gain × Input. Given constraints on (Input, Output) relationships, one determines Gain (a Parameter). Once Gain is fixed for an instance, variation occurs through Input and Output (Variables), because Gain no longer changes.
+
+Example 4: Conditional increment: If Count < Limit then Count_next = Count + 1 else Count_next = Count. Count is a Variable (current count). Limit is a Parameter (maximum). Different Limits produce different counter behaviors, consequently the Parameter configures the system.
+
+Example 5: Linear combination: Sum = A_1 × X_1 + A_2 × X_2 + A_3 × X_3. The X_i are Variables (inputs). The A_i are Parameters (coefficients). Modifying A_i changes how inputs combine; modifying X_i changes what is combined, therefore the Variable/Parameter distinction separates function from argument.
+
+Example 6: Affine transformation: New = Matrix × Old + Offset. Old and New are Variables (evolving state). Matrix and Offset are Parameters (define the transformation). Different (Matrix, Offset) pairs produce different transformations, consequently Parameters determine system identity.
+
+COUNTERFACTUAL:
+Without separating Variables and Parameters, one could not formulate families of related systems. Each configuration would appear as an isolated, incomparable entity. Rather than writing "The rule class is defined by V_next = p × V_current, where p is the parameter," one would need completely distinct rule statements for each p value. Commonality across configurations would be invisible because no representational tool could express "fixed within instance, variable across instances," therefore abstraction would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent concepts depend on this distinction to separate general principles from specific configurations and momentary states. Without it, laws and instances are indistinguishable, consequently systematic reasoning cannot proceed.
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When formalizing systems, symbols are categorized by their mutability scope. A Constant represents a value that never varies under any condition, because it defines mathematical structure itself. A Parameter represents a value that stays fixed within a single system instance but can differ across instances, therefore it specifies which configuration is active. A Variable represents a value that changes during execution, because transition rules modify it at each computational step.
+
+This hierarchy partitions scope: Constants apply universally, Parameters apply to one system instance, and Variables apply to one time step. Consequently, update rules map Variables to Variables, using Parameters and Constants as fixed coefficients, because only Variables undergo temporal change.
+
+OBSERVABLE CONSEQUENCE:
+During a single run, Variables fluctuate while Parameters and Constants remain static. During multiple runs of the same configured system, Variables may diverge (depending on initialization), but Parameters stay constant because they define system identity. During comparisons of different configurations, Parameters vary but Constants do not. Therefore, this classification enables distinguishing current state (Variable level), system configuration (Parameter level), and universe structure (Constant level).
+
+INTERVENTION TEST:
+Intervention example 1: System: Y = A × X + B. X and Y are Variables; A and B are Parameters. With A = 3, B = 7, when X = 2, Y = 13. Changing X to 3 yields Y = 16. This is state change. Now change Parameter A from 3 to 4 (keeping X = 3), yielding Y = 19. This is system reconfiguration, because the mapping itself has changed, therefore output differs for identical input.
+
+Intervention example 2: The successor operation (adding one) is a Constant structure. Attempting to "redefine what successor means" within the formal system is invalid because succession is definitional. If redefinition is possible, the symbol is a Parameter or Variable, not a Constant, consequently the ability to redefine distinguishes symbol types.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Linear recurrence: W_next = W_current × Multiplier + Addend. W is the Variable. Multiplier and Addend are Parameters. Different (Multiplier, Addend) pairs produce different behaviors — growth, decay, oscillation — even though the rule structure is identical, consequently Parameters determine which specific system is instantiated.
+
+Example 2: Sphere volume: V = (4/3) × pi × r × r × r. r and V are Variables (specific to each sphere). The values 4, 3, pi are Constants (universal), therefore the formula applies uniformly.
+
+Example 3: Threshold transformation: Output = Input if Input > Cutoff else 0. Input and Output are Variables. Cutoff is a Parameter (defines threshold). Different Cutoffs produce different filtering behaviors, consequently the Parameter configures the transformation.
+
+Example 4: Accumulator with decay: Total_next = Total_current × Retention + Increment. Total is a Variable (accumulated value). Retention and Increment are Parameters. Retention < 1 causes exponential forgetting; Retention = 1 causes indefinite accumulation, therefore Parameters determine system dynamics.
+
+Example 5: Index cycling: Position_next = (Position_current + 1) % Length. Position is a Variable (current index). Length is a Parameter (cycle length). Different Lengths produce different cycling patterns, consequently the Parameter shapes behavior.
+
+Example 6: Rescaling: Scaled = (Original - Min) / (Max - Min). Original and Scaled are Variables. Min and Max are Parameters (define range). Different (Min, Max) pairs produce different rescalings, therefore Parameters determine the transformation applied to Variables.
+
+Example 7: Conditional update: If Flag then Value_next = Value_current × Growth else Value_next = Value_current. Value and Flag are Variables (evolving state). Growth is a Parameter (expansion rate when active). The same Flag and Value produce different results under different Growth values, consequently Parameters configure system response.
+
+COUNTERFACTUAL:
+If Variables and Parameters could not be distinguished, general patterns would be inexpressible. Every specific configuration would require a separate rule definition. Instead of "The rule family is X_next = a × X_current + b, where (a, b) varies by instance," one would need unrelated rules for each (a, b). Shared structure would be invisible because no mechanism could represent "fixed during execution, variable across instances," therefore generalization would fail.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning requires this classification to separate universal laws from specific configurations and transient states. Without it, principles and examples are indistinguishable, consequently theoretical frameworks cannot be built.
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Formal systems classify symbols by mutability. A Variable is a symbol that changes value during execution, because update rules modify it. A Constant is a symbol with a value that is identical in all systems and at all times, because it defines structural foundations. A Parameter is a symbol that remains fixed during one execution but takes different values in different executions or instances, therefore it characterizes system configuration.
+
+This produces nested scopes: Constants span the entire formal universe, Parameters span one system instance, and Variables span one computational moment. As a result, transition functions read Variables and write Variables, treating Parameters and Constants as immutable context, because only Variables have temporal extent within a run.
+
+OBSERVABLE CONSEQUENCE:
+Observing one execution reveals Variables changing while Parameters and Constants remain frozen. Observing multiple executions of identically configured systems shows Variables potentially following different paths (due to initial state differences), but Parameters staying constant because configuration is fixed. Observing different system configurations shows Parameters changing while Constants remain universal across all configurations. Consequently, this tripartite division enables distinguishing instantaneous state (Variables), system identity (Parameters), and universe structure (Constants).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: P = Q × R + S. R and P are Variables; Q and S are Parameters. Set Q = 6, S = 4. When R = 1, P = 10. When R = 2, P = 16. This is Variable dynamics. Now intervene to change Parameter Q from 6 to 7 (keeping R = 2), yielding P = 18. This is system reconfiguration, because the computational rule has been modified, therefore the same Variable input produces different output.
+
+Intervention example 2: The number 1 (multiplicative identity) is a Constant. One cannot "intervene to set 1 equal to 2" because 1 is definitional. If intervention is possible, the symbol is not a Constant, consequently interventability serves as a diagnostic for symbol classification.
+
+Intervention example 3: State update: S_next = (S_current × Factor) % Bound. S is a Variable (current state). Factor and Bound are Parameters (multiplier and modulus). Changing Factor alters state evolution dynamics; changing S alters current location in state space, therefore these interventions have different semantic meanings.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Geometric growth: G_next = G_current × Ratio. G is the Variable (evolving quantity). Ratio is the Parameter. When Ratio = 1.5, G grows by 50% per step. When Ratio = 0.7, G decays by 30% per step. The functional form is identical, but dynamics differ fundamentally because the Parameter differs, therefore the Parameter determines which system is instantiated.
+
+Example 2: Rectangle perimeter: Perimeter = 2 × (Length + Width). Length, Width, and Perimeter are Variables (specific to each instance). The value 2 and the arithmetic operations are Constants (universal), consequently the formula applies uniformly.
+
+Example 3: Bias correction: Corrected = Measured - Bias. Given known (Measured, Corrected) pairs, one determines Bias (a Parameter). Once Bias is fixed for an instance, variation occurs through Measured and Corrected (Variables), because Bias no longer changes.
+
+Example 4: Saturating accumulator: If Accumulated < Maximum then Accumulated_next = Accumulated + Rate else Accumulated_next = Maximum. Accumulated is a Variable (current total). Maximum and Rate are Parameters (capacity and increment). Different (Maximum, Rate) pairs produce different accumulation curves, consequently Parameters configure the system.
+
+Example 5: Polynomial evaluation: Result = Coefficient_0 + Coefficient_1 × Input + Coefficient_2 × Input × Input. Input and Result are Variables. The Coefficient_i are Parameters (define which polynomial). Changing coefficients changes the function; changing Input changes the argument, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Modular addition: Output = (Input_1 + Input_2) % Modulus. Input_1, Input_2, and Output are Variables (changing values). Modulus is a Parameter (defines wrap-around). Different Modulus values produce different arithmetic systems, consequently the Parameter determines system behavior.
+
+Example 7: Exponential with floor: Value_next = maximum(Value_current × Decay, Floor). Value is a Variable (evolving quantity). Decay and Floor are Parameters (decay rate and minimum). The same Value evolves differently under different (Decay, Floor) pairs, therefore Parameters shape dynamics.
+
+COUNTERFACTUAL:
+Without distinguishing Variables from Parameters, one could not express rule families. Each configuration would appear as a unique, unrelated system. Rather than "The general form is T_next = k × T_current, where k is a parameter," one would need completely separate rule definitions for each k value. Common patterns across instances would be invisible because no representational device could capture "fixed within instance, variable across instances," therefore abstraction and generalization would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent reasoning layers depend on this classification to separate universal principles from configuration choices and transient states. Without it, general laws and specific examples cannot be distinguished, consequently theoretical knowledge cannot be constructed.
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Symbols in formal systems are classified by mutability scope. A Constant has a value that is invariant across all systems and all times, because it represents definitional structure. A Variable has a value that evolves during execution, because computational updates modify it. A Parameter has a value that remains fixed during a single execution but varies across executions or system instances, therefore it encodes the configuration that defines which specific system is active.
+
+The scopes are hierarchical: Constants define the mathematical universe, Parameters specify a particular system type within that universe, and Variables track instantaneous state within that system. Consequently, transition rules consume Variable values and produce Variable values, treating Parameters and Constants as static context, because only Variables undergo change during execution.
+
+OBSERVABLE CONSEQUENCE:
+Within a single execution, Variables fluctuate while Parameters and Constants do not. Across multiple executions of the same system (same Parameter settings), Variables may trace different paths (depending on initialization), but Parameters remain constant because they define system identity. Across different system configurations, Parameters vary while Constants remain universal. Therefore, this three-way classification enables distinguishing "current state" (Variable), "which system" (Parameter), and "what universe" (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: System: D = E × F + G. F and D are Variables; E and G are Parameters. With E = 5, G = 3, when F = 2, D = 13. Changing F to 3 yields D = 18. This is state evolution. Now intervene to change Parameter E from 5 to 6 (keeping F = 3), yielding D = 21. This is configuration change, because the transformation itself has been altered, therefore the same input produces different output.
+
+Intervention example 2: The empty sum (zero) is a Constant. Attempting to "redefine the empty sum as 1" is incoherent because zero is definitional. If modification is possible, the symbol is a Variable or Parameter, not a Constant, consequently the possibility of modification distinguishes symbol classes.
+
+Intervention example 3: Counter with step: C_next = C_current + StepSize. C is a Variable (current count). StepSize is a Parameter (increment amount). Changing StepSize alters counting behavior (system-level intervention); changing C alters the current count (state-level intervention), therefore these interventions have different semantic content.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Multiplicative iteration: Z_next = Z_current × Factor. Z is the Variable. Factor is the Parameter. When Factor = 2, Z doubles each step. When Factor = 0.5, Z halves each step. The rule structure is identical, but qualitative behavior differs because the Parameter differs, therefore the Parameter determines system type within the rule family.
+
+Example 2: Circle area: Area = pi × Radius × Radius. Radius and Area are Variables (instance-specific). The value pi is a Constant (universal), consequently the formula applies to any circle.
+
+Example 3: Scaling: Transformed = Scale × Original. Given desired (Original, Transformed) pairs, one determines Scale (a Parameter). Once Scale is fixed for an instance, variation occurs through Original and Transformed (Variables), because Scale is locked.
+
+Example 4: Bounded increment: If State < Ceiling then State_next = State + 1 else State_next = Ceiling. State is a Variable (current value). Ceiling is a Parameter (maximum). Different Ceilings produce different saturation behaviors, consequently the Parameter configures the system.
+
+Example 5: Quadratic form: Output = A × Input × Input + B × Input + C. Input and Output are Variables. A, B, C are Parameters (coefficients). Changing A, B, C changes which quadratic is computed; changing Input changes which point is evaluated, therefore Variables and Parameters operate at different conceptual levels.
+
+Example 6: Weighted combination: Result = Weight × Term_1 + (1 - Weight) × Term_2. Term_1, Term_2, and Result are Variables (changing values). Weight is a Parameter (mixing proportion). Different Weights produce different combinations, consequently the Parameter shapes behavior.
+
+COUNTERFACTUAL:
+If Variables and Parameters were not distinguished, abstract rules could not exist. Every specific configuration would be a separate, incomparable system. Instead of "The family is V_next = r × V_current, where r is the parameter," one would need unrelated rule definitions for each r value. Shared structure across configurations would be unrepresentable because no symbolic mechanism could express "fixed within instance, variable across instances," therefore pattern recognition would be impossible.
+
+CONNECTIONS UPWARD:
+Higher-level concepts require this distinction to separate general principles from specific configurations and transient states. Without it, laws and examples cannot be distinguished, consequently theoretical reasoning cannot proceed.
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+In formal descriptions, symbols receive mutability classifications. A Variable is a symbol whose value changes during execution, because update rules modify it at each step. A Constant is a symbol whose value never changes under any circumstance, because it defines foundational structure. A Parameter is a symbol whose value is fixed within a single execution but differs across executions or instances, therefore it specifies which configuration is active.
+
+This creates layered scopes: Constants apply to the entire mathematical universe, Parameters apply to one system instance, and Variables apply to one time step. As a result, computational transitions operate on Variables, producing new Variable values from old ones while treating Parameters and Constants as immutable scaffolding, because only Variables have temporal dynamics.
+
+OBSERVABLE CONSEQUENCE:
+Observing a single execution shows Variables changing while Parameters and Constants remain static. Observing multiple executions of the same configured system shows Variables potentially diverging (depending on initial conditions), but Parameters staying constant because they define which system is running. Observing different configurations shows Parameters varying while Constants remain universal across all systems. Consequently, this taxonomy enables separating state (Variable level), configuration (Parameter level), and universe (Constant level).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: J = K × I + L. I and J are Variables; K and L are Parameters. Set K = 4, L = 2. When I = 3, J = 14. When I = 4, J = 18. This is Variable evolution. Now change Parameter K from 4 to 5 (keeping I = 4), yielding J = 22. This is configuration change, because the rule itself has been modified, therefore the same Variable input produces different output.
+
+Intervention example 2: The cardinality function applied to the empty set (yielding zero) is a Constant. One cannot "intervene to change this to three" because it is definitional. If a symbol permits intervention, it is a Variable or Parameter, not a Constant, consequently interventability classifies symbols.
+
+Intervention example 3: Register advance: R_next = (R_current + Offset) % Size. R is a Variable (current position). Offset and Size are Parameters (step and capacity). Changing Offset alters traversal pattern (configuration-level change); changing R alters current position (state-level change), therefore these interventions have distinct semantic meanings.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Exponential process: M_next = M_current × Base. M is the Variable (current magnitude). Base is the Parameter. When Base = 1.1, M grows. When Base = 0.9, M shrinks. The functional form is constant, but behavior differs because the Parameter differs, therefore the Parameter specifies which system within the rule family.
+
+Example 2: Volume of a cube: V = L × L × L. L and V are Variables (specific to each cube). Multiplication and exponentiation are Constants (universal operations), consequently the formula applies uniformly.
+
+Example 3: Offset removal: Clean = Raw - Offset. Given (Raw, Clean) training data, one determines Offset (a Parameter). Once determined, variation occurs through Raw and Clean (Variables), because Offset is fixed for that instance.
+
+Example 4: Clipped addition: Sum = minimum(A + B, Maximum). A, B, and Sum are Variables (changing values). Maximum is a Parameter (clip threshold). Different Maximum values produce different clipping behaviors, consequently the Parameter configures the operation.
+
+Example 5: Cubic polynomial: Y = C_3 × X × X × X + C_2 × X × X + C_1 × X + C_0. X and Y are Variables. The C_i are Parameters (coefficients). Changing C_i changes the polynomial; changing X changes the evaluation point, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Modular subtraction: Difference = (Minuend - Subtrahend) % Modulus. Minuend, Subtrahend, and Difference are Variables. Modulus is a Parameter (defines wrap-around). Different Modulus values produce different arithmetic behaviors, consequently the Parameter shapes the system.
+
+Example 7: Conditional decay: If Value > Threshold then Value_next = Value × DecayRate else Value_next = Value. Value is a Variable (evolving quantity). Threshold and DecayRate are Parameters (trigger point and decay factor). Different (Threshold, DecayRate) pairs produce different dynamics, therefore Parameters determine system behavior.
+
+COUNTERFACTUAL:
+Without separating Variables and Parameters, one could not formulate general patterns. Each specific configuration would be a unique, incomparable entity. Rather than "The rule family is W_next = p × W_current, with different p for different instances," one would need completely separate rule definitions for each p. Common structure would be invisible because no representational tool could capture "fixed within instance, variable across instances," therefore abstraction would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent layers depend on this classification to separate universal laws from specific configurations and momentary states. Without it, principles and examples are indistinguishable, consequently systematic reasoning cannot be constructed.
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Formal systems assign mutability classes to symbols. A Constant is a symbol with a universally fixed value that never varies, because it defines structural foundations. A Parameter is a symbol with a value that remains constant during one system instance but differs across instances, therefore it determines configuration. A Variable is a symbol with a value that changes during execution, because transition rules update it.
+
+The classification is hierarchical: Constants underlie all systems, Parameters characterize one system instance, and Variables describe one time step. Consequently, update functions map Variables to new Variables, using Parameters and Constants as immutable context, because only Variables undergo temporal change.
+
+OBSERVABLE CONSEQUENCE:
+During one execution, Variables change while Parameters and Constants do not. During multiple executions of the same system (identical Parameter values), Variables may follow different paths (depending on initialization), but Parameters remain fixed because they define system identity. During comparisons across different systems, Parameters vary while Constants remain universal. Therefore, this three-way split enables distinguishing current state (Variable), system identity (Parameter), and universe structure (Constant).
+
+INTERVENTION TEST:
+Intervention example 1: System: N = O × M + P. M and N are Variables; O and P are Parameters. With O = 3, P = 5, when M = 2, N = 11. Changing M to 3 yields N = 14. This is state change. Now change Parameter O from 3 to 4 (keeping M = 3), yielding N = 17. This is system reconfiguration, because the computational relationship has been altered, therefore the same input produces different output.
+
+Intervention example 2: The successor function (mapping n to n+1) is a Constant structure. Attempting to "redefine successor" within the formal system is invalid because succession is definitional. If redefinition is possible, the symbol is a Parameter or Variable, not a Constant, consequently the possibility of redefinition distinguishes symbol types.
+
+Intervention example 3: Accumulation rule: Total_next = Total_current + Rate. Total is a Variable (accumulated value). Rate is a Parameter (increment per step). Changing Rate alters accumulation speed (configuration-level intervention); changing Total alters current accumulation (state-level intervention), therefore the interventions have different semantic content.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Linear growth: L_next = L_current + Increment. L is the Variable. Increment is the Parameter. When Increment = 5, L grows by 5 each step. When Increment = -2, L decreases by 2 each step. The rule structure is identical, but behavior differs fundamentally because the Parameter differs, therefore the Parameter determines system character.
+
+Example 2: Circumference: C = 2 × pi × r. r and C are Variables (instance-dependent). The values 2 and pi are Constants (universal), consequently the formula applies to all circles.
+
+Example 3: Amplification: Amplified = Gain × Original. Given constraints on (Original, Amplified) pairs, one determines Gain (a Parameter). Once Gain is fixed, variation occurs through Original and Amplified (Variables), because Gain no longer changes.
+
+Example 4: Threshold switch: Output = 1 if Input > Cutoff else 0. Input and Output are Variables. Cutoff is a Parameter (threshold level). Different Cutoffs produce different switching behaviors, consequently the Parameter configures the system.
+
+Example 5: General polynomial: Y = Sum over i of (C_i × X^i). X and Y are Variables. The C_i are Parameters (coefficients defining which polynomial). Changing C_i changes the function; changing X changes the argument, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Division with remainder: Quotient = Floor(Dividend / Divisor), Remainder = Dividend % Divisor. Dividend, Quotient, and Remainder are Variables. Divisor is a Parameter (defines division base). Different Divisors produce different arithmetic behaviors, consequently the Parameter shapes operations.
+
+COUNTERFACTUAL:
+If Variables and Parameters could not be distinguished, general rules would be inexpressible. Each configuration would require a completely separate rule. Instead of "The family is X_next = a × X_current + b, with different (a, b) for different instances," one would write unrelated rules for each (a, b) pair. Shared patterns would be invisible because no mechanism could represent "fixed within instance, variable across instances," therefore generalization would fail.
+
+CONNECTIONS UPWARD:
+Higher reasoning depends on this distinction to separate general principles from specific configurations and transient states. Without it, laws and instances cannot be distinguished, consequently theoretical frameworks cannot be built.
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When describing systems formally, symbols receive mutability labels based on scope of variation. A Constant represents a value that is identical in all configurations and at all times, because it defines universal mathematical structure. A Variable represents a value that evolves during execution, because computational updates modify it. A Parameter represents a value that stays fixed during one execution but takes different values across executions or configurations, therefore it characterizes which specific system instance is active.
+
+This produces a scope hierarchy: Constants span the entire formal universe, Parameters span one system instance, and Variables span one computational moment. As a result, transition functions read Variables and write Variables, treating Parameters and Constants as fixed context, because only Variables have intra-execution dynamics.
+
+OBSERVABLE CONSEQUENCE:
+Observing one execution reveals Variables changing while Parameters and Constants remain frozen. Observing multiple executions of identically configured systems shows Variables potentially diverging (due to initial state sensitivity), but Parameters staying constant because configuration is fixed. Observing different configurations shows Parameters changing while Constants remain universal across all systems. Consequently, this tripartite classification enables distinguishing instantaneous state (Variables), configuration identity (Parameters), and universe structure (Constants).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: B = C × A + D. A and B are Variables; C and D are Parameters. Set C = 7, D = 1. When A = 2, B = 15. When A = 3, B = 22. This is Variable dynamics. Now intervene to change Parameter C from 7 to 8 (keeping A = 3), yielding B = 25. This is configuration change, because the mapping itself has been modified, therefore the same Variable input produces different output.
+
+Intervention example 2: Unity (the number 1) as multiplicative identity is a Constant. One cannot "intervene to set unity to 3" because unity is definitional. If a symbol can be modified, it is not a Constant, consequently interventability serves as a classification criterion.
+
+Intervention example 3: State progression: S_next = (S_current × Multiplier) % Bound. S is a Variable (current state). Multiplier and Bound are Parameters (scaling factor and modulus). Changing Multiplier alters state transition dynamics (configuration-level change); changing S alters current position (state-level change), therefore these interventions operate at different semantic levels.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Geometric sequence: T_next = T_current × Ratio. T is the Variable (current term). Ratio is the Parameter. When Ratio = 3, each term is triple the previous. When Ratio = 0.5, each term is half the previous. The rule form is constant, but behavior differs because the Parameter differs, therefore the Parameter specifies which sequence within the family.
+
+Example 2: Pythagorean theorem: H × H = A × A + B × B. A, B, H are Variables (specific to each triangle). Squaring and addition are Constants (universal operations), consequently the formula applies to all right triangles.
+
+Example 3: Normalization: Normalized = (Raw - Minimum) / (Maximum - Minimum). Raw and Normalized are Variables. Minimum and Maximum are Parameters (define range). Once (Minimum, Maximum) are determined for an instance, variation occurs through Raw and Normalized, because Minimum and Maximum are fixed.
+
+Example 4: Saturating counter: If Count < Limit then Count_next = Count + Step else Count_next = Limit. Count is a Variable (current count). Limit and Step are Parameters (ceiling and increment). Different (Limit, Step) pairs produce different counting behaviors, consequently Parameters configure the system.
+
+Example 5: Bivariate polynomial: Z = A × X × X + B × X × Y + C × Y × Y. X, Y, Z are Variables. A, B, C are Parameters (coefficients). Changing A, B, C changes the surface; changing X, Y changes the evaluation point, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Exponential with baseline: Value_next = Baseline + (Value_current - Baseline) × Rate. Value is a Variable (evolving quantity). Baseline and Rate are Parameters (equilibrium point and change rate). Different (Baseline, Rate) pairs produce different convergence behaviors, consequently Parameters shape dynamics.
+
+COUNTERFACTUAL:
+Without distinguishing Variables from Parameters, one could not express families of related systems. Each configuration would appear as a unique, unrelated entity. Rather than "The general form is Q_next = k × Q_current, where k varies by instance," one would need completely separate rule definitions for each k value. Common structure would be invisible because no representational device could capture "fixed within instance, variable across instances," therefore abstraction and pattern recognition would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent reasoning layers require this classification to separate universal principles from configuration choices and transient states. Without it, general laws and specific examples cannot be distinguished, consequently systematic theoretical reasoning cannot be constructed.
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Symbols in formal systems partition into three mutability categories. A Constant has a value that never varies across any system or any time, because it represents definitional structure. A Variable has a value that changes during execution, because update rules modify it at each step. A Parameter has a value that remains fixed within a single execution but differs across executions or system instances, therefore it encodes which configuration is active.
+
+The categories are hierarchically scoped: Constants define the mathematical universe, Parameters select a system within that universe, and Variables track temporal state within that system. Consequently, transition rules consume and produce Variables, treating Parameters and Constants as immutable context, because only Variables undergo change during a run.
+
+OBSERVABLE CONSEQUENCE:
+Within a single execution, Variables fluctuate while Parameters and Constants stay static. Across multiple executions of the same system (same Parameter settings), Variables may follow different trajectories (depending on initialization), but Parameters remain unchanged because they define system identity. Across different system configurations, Parameters vary while Constants remain universal. Therefore, this taxonomy enables distinguishing current state (Variable level), system type (Parameter level), and universe definition (Constant level).
+
+INTERVENTION TEST:
+Intervention example 1: System: F = G × E + H. E and F are Variables; G and H are Parameters. With G = 5, H = 3, when E = 4, F = 23. Changing E to 5 yields F = 28. This is state evolution. Now intervene to change Parameter G from 5 to 6 (keeping E = 5), yielding F = 33. This is system reconfiguration, because the transformation rule has been altered, therefore the same input produces different output.
+
+Intervention example 2: Zero (additive identity) is a Constant. Attempting to "intervene to redefine zero as two" is incoherent because zero is definitional. If intervention is possible, the symbol is a Variable or Parameter, not a Constant, consequently the possibility of intervention classifies symbols.
+
+Intervention example 3: Iterator: Index_next = (Index_current + Stride) % Length. Index is a Variable (current position). Stride and Length are Parameters (step size and cycle length). Changing Stride alters iteration pattern (configuration-level intervention); changing Index alters current position (state-level intervention), therefore these interventions have different semantic meanings.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Additive recurrence: X_next = X_current + Delta. X is the Variable (evolving quantity). Delta is the Parameter. When Delta = 3, X increases by 3 per step. When Delta = -1, X decreases by 1 per step. The rule structure is identical, but behavior differs because the Parameter differs, therefore the Parameter determines system character.
+
+Example 2: Ellipse area: Area = pi × SemiMajor × SemiMinor. SemiMajor, SemiMinor, and Area are Variables (instance-specific). The value pi is a Constant (universal), consequently the formula applies to all ellipses.
+
+Example 3: Bias addition: Adjusted = Measured + Bias. Given known (Measured, Adjusted) pairs, one determines Bias (a Parameter). Once Bias is fixed for an instance, variation occurs through Measured and Adjusted (Variables), because Bias no longer changes.
+
+Example 4: Clamping: Result = maximum(minimum(Input, Upper), Lower). Input and Result are Variables. Upper and Lower are Parameters (bounds). Different (Upper, Lower) pairs produce different clamping ranges, consequently Parameters configure the operation.
+
+Example 5: Quartic: Y = A × X^4 + B × X^3 + C × X^2 + D × X + E. X and Y are Variables. A, B, C, D, E are Parameters (coefficients). Changing coefficients changes the function; changing X changes the evaluation point, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Weighted decay: Next = Weight × Current. Current and Next are Variables (state). Weight is a Parameter (decay factor). Different Weights produce different decay rates, consequently the Parameter shapes temporal evolution.
+
+Example 7: Conditional accumulation: If Input > Threshold then Sum_next = Sum_current + Input else Sum_next = Sum_current. Input and Sum are Variables. Threshold is a Parameter (acceptance cutoff). Different Thresholds produce different accumulation behaviors, therefore the Parameter configures system response.
+
+COUNTERFACTUAL:
+If Variables and Parameters were indistinguishable, abstract patterns could not be formulated. Each configuration would be a separate, incomparable system. Instead of "The rule family is V_next = r × V_current, where r is a parameter," one would need unrelated rule definitions for each r value. Shared structure across configurations would be unrepresentable because no symbolic mechanism could express "fixed within instance, variable across instances," therefore generalization would be impossible.
+
+CONNECTIONS UPWARD:
+Higher-level concepts depend on this distinction to separate universal principles from specific configurations and transient states. Without it, general laws and specific instances are indistinguishable, consequently theoretical reasoning cannot proceed.
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When formalizing a system, each symbol receives a mutability classification based on scope. A Constant is a symbol whose value is universally fixed and never changes, because it defines foundational mathematical structure. A Variable is a symbol whose value evolves during execution, because computational updates modify it at each step. A Parameter is a symbol whose value remains constant within a single execution but varies across different executions or system instances, therefore it determines which specific configuration is active.
+
+This creates layered scopes: Constants apply to the entire formal universe, Parameters apply to one system instance, and Variables apply to one time step. As a result, update functions operate on Variables, producing new Variable values while treating Parameters and Constants as immutable scaffolding, because only Variables possess temporal dynamics within an execution.
+
+OBSERVABLE CONSEQUENCE:
+Observing a single execution shows Variables changing while Parameters and Constants remain static. Observing multiple executions of the same configured system shows Variables potentially following different paths (due to different initial conditions), but Parameters staying constant because they define which system is running. Observing different system configurations shows Parameters varying while Constants remain universal across all configurations. Consequently, this three-way classification enables distinguishing state evolution (Variable change), system selection (Parameter change), and universe definition (Constant, which cannot change).
+
+INTERVENTION TEST:
+Intervention example 1: Rule: Q = R × P + S. P and Q are Variables; R and S are Parameters. Set R = 4, S = 6. When P = 1, Q = 10. When P = 2, Q = 14. This is Variable evolution. Now intervene to change Parameter R from 4 to 5 (keeping P = 2), yielding Q = 16. This is configuration change, because the computational rule has been modified, therefore the same Variable input produces different output.
+
+Intervention example 2: The empty product (value 1) is a Constant. Attempting to "intervene to set the empty product to 0" is incoherent because the empty product is definitional. If modification is possible, the symbol is a Variable or Parameter, not a Constant, consequently the ability to modify distinguishes symbol classes.
+
+Intervention example 3: Shift register: Register_next = (Register_current + Offset) % Capacity. Register is a Variable (current value). Offset and Capacity are Parameters (shift amount and size). Changing Offset alters shift behavior (configuration-level change); changing Register alters current contents (state-level change), therefore these interventions operate at different conceptual levels.
+
+THIS IS CALLED: Variables, constants, and parameters
+
+WORKED EXAMPLES:
+Example 1: Proportional update: W_next = W_current × Factor. W is the Variable (current value). Factor is the Parameter. When Factor = 1.5, W grows by 50% per step. When Factor = 0.6, W decays by 40% per step. The functional form is identical, but qualitative behavior differs because the Parameter differs, therefore the Parameter determines which system within the rule family.
+
+Example 2: Rectangular volume: Volume = Length × Width × Height. Length, Width, Height, and Volume are Variables (specific to each instance). Multiplication is a Constant (universal operation), consequently the formula applies uniformly to all rectangular solids.
+
+Example 3: Linear transformation with offset: Transformed = Slope × Original + Intercept. Given constraints on (Original, Transformed) pairs, one determines Slope and Intercept (Parameters). Once determined for an instance, variation occurs through Original and Transformed (Variables), because Slope and Intercept are locked.
+
+Example 4: Leaky integrator: Integral_next = Integral_current × Leak + Input. Integral and Input are Variables (evolving quantities). Leak is a Parameter (retention fraction). Different Leak values produce different integration behaviors, consequently the Parameter configures the system.
+
+Example 5: General rational function: Output = (A × Input + B) / (C × Input + D). Input and Output are Variables. A, B, C, D are Parameters (coefficients). Changing A, B, C, D changes which function is computed; changing Input changes which point is evaluated, therefore Variables and Parameters operate at different semantic levels.
+
+Example 6: Ring counter: Position_next = (Position_current + 1) % Size. Position is a Variable (current index). Size is a Parameter (ring size). The value 1 is a Constant (step amount). Different Sizes produce different cycling patterns, consequently the Parameter shapes behavior.
+
+Example 7: Thresholded combination: Output = Input_1 + Input_2 if (Input_1 + Input_2) < Maximum else Maximum. Input_1, Input_2, and Output are Variables. Maximum is a Parameter (saturation threshold). Different Maximum values produce different saturation behaviors, therefore the Parameter determines system response.
+
+COUNTERFACTUAL:
+Without separating Variables from Parameters, one could not formulate general rule families. Each specific configuration would appear as a completely unique, incomparable system. Rather than writing "The family is defined by N_next = k × N_current, where k is the parameter," one would need entirely separate rule definitions for each k value. Patterns shared across configurations would be invisible because no representational mechanism could capture "fixed within instance, variable across instances," therefore abstraction, generalization, and systematic reasoning would be impossible.
+
+CONNECTIONS UPWARD:
+Subsequent reasoning layers depend on this classification to separate universal principles from specific configurations and transient states. Without it, general laws cannot be distinguished from particular instances, consequently theoretical frameworks and scientific abstraction cannot be constructed.
+===== END VARIANT_15 =====

@@ -1,0 +1,404 @@
+===== VARIANT_01 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: The mechanism involves tracking how one quantity S alters in response to step-wise alteration in another quantity T. The rate of change V = (S_new − S_old) / (T_new − T_old). If V is constant, therefore every step adds the same increment. If V increases, consequently each step adds more. If V decreases, as a result each step adds less. If V = 0, then S stays static. If V < 0, it follows that S diminishes. Given that the rate represents the quotient of differences, this produces a measure of responsiveness. Without this quotient, the relationship between alterations remains opaque. The rate V leads to predictions because once established, V necessitates a linear approximation for small steps. This implies that S_future ≈ S_current + (V × ΔT). Accumulation is the inverse operation: since we can sum rates over intervals, Total_ΔS = Σ V_i × Δt_i for discrete steps. When steps shrink, the sum triggers convergence toward an integral representation. The instantaneous rate emerges when ΔT → 0, which causes V to become the limiting ratio.
+
+Prediction: Given current state S_current and constant rate V, consequently S_future ≈ S_current + (V × StepSize). For variable rates, accumulation reconstructs total change: Total_ΔS = sum of all V_i weighted by step widths. This produces accurate reconstruction when step count increases.
+
+OBSERVABLE CONSEQUENCE: Positive rate V > 0 means S grows with increasing T. Negative rate V < 0 means S shrinks as T advances. Magnitude |V| determines steepness of the trajectory. Changing rate curves the path because each segment has different slope. Zero rate halts alteration, therefore S remains constant. Large positive rate leads to rapid growth. Accumulation from rate history reconstructs total change without direct observation of intermediate states. Given that rates can be measured at each step, consequently the entire trajectory can be inferred. Variable rates imply non-linear behavior. Constant rates necessitate linear trajectories. Rate sign determines direction of change, which causes either increase or decrease.
+
+INTERVENTION TEST: Change rate V mid-sequence to observe trajectory shift. Set rate to zero to halt all change in S. Compute required rate V_required to reach target S_target from current S_current within interval ΔT: V_required = (S_target − S_current) / ΔT. Double the rate to observe doubled slope. Reverse the sign to observe reflection of trajectory. Introduce step-wise rate variation to generate curved paths. These interventions trigger observable changes because rate directly controls incremental behavior.
+
+THIS IS CALLED: Rates of change
+
+WORKED EXAMPLES:
+(1) Constant rate: S starts at 10, T starts at 0. V = 3. After T = 5, since V is constant, S = 10 + 3×5 = 25. Linear growth results.
+(2) Zero rate: S starts at 42, V = 0. Regardless of T, S remains 42 because no increments occur. Preservation of state.
+(3) Variable rate: V = 2T. At T = 0, V = 0, therefore S increments slowly. At T = 5, V = 10, consequently S increments rapidly. This produces quadratic growth.
+(4) Negative rate: S starts at 100, V = −4. After T = 10, S = 100 − 4×10 = 60. Decline observed.
+(5) Accumulation: Given rate history V = [2, 3, 5] over unit steps, Total_ΔS = 2 + 3 + 5 = 10, which causes total rise of 10.
+
+COUNTERFACTUAL: Without rates, future states S_future cannot be predicted from current S_current and evolution parameter T. Without accumulation from rate history, total effects cannot be computed from local slope information. If rates were not defined, then no notion of how quickly S responds to T would exist. Given that rates encode responsiveness, their absence leads to inability to extrapolate. Without the quotient structure, no quantitative comparison of different trajectories would be possible.
+
+CONNECTIONS UPWARD: Next layer requires rates to describe how quantities evolve over intervals. Higher-order rates (rates of rates) depend on this foundation. Optimization requires identifying where rates equal zero. Integration requires accumulation of rates. Differential equations require rates as primitives.
+
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Consider two registers A and B where B responds to changes in A. The differential quotient D = (B₂ − B₁) / (A₂ − A₁) quantifies this responsiveness. When D remains fixed, each unit increase in A triggers equal increments in B. When D grows, each successive A-step causes larger B-increments. When D shrinks, each successive A-step produces smaller B-increments. Zero differential quotient implies B stays frozen. Negative quotient necessitates inverse movement: rising A leads to falling B. The quotient structure is fundamental because it normalizes the B-change relative to the A-change, which produces a standardized measure. Without this normalization, comparing different scenarios becomes impossible. Given that D represents B-responsiveness per A-unit, it follows that D enables forward simulation. For small increments ΔA, therefore B_next ≈ B_current + D×ΔA. The reverse operation involves accumulation: since each step contributes D_i×Δa_i, consequently Total_ΔB = Σ(D_i × Δa_i). Shrinking step sizes trigger convergence toward continuous accumulation. The instantaneous differential emerges as the limit when ΔA → 0.
+
+Prediction: Given current B_current, current A_current, and differential D, consequently B at future A_future ≈ B_current + D×(A_future − A_current). For non-constant D, accumulation over many small steps reconstructs the trajectory because each local quotient contributes to total change.
+
+OBSERVABLE CONSEQUENCE: Positive differential D > 0 implies B rises as A rises. Negative differential D < 0 implies B falls as A rises. Magnitude |D| determines how steeply B responds. Variable differential curves the B-versus-A graph because slope changes across the domain. Zero differential produces horizontal segments where B ignores A-changes. Large |D| leads to high sensitivity. Recording differential history enables full trajectory reconstruction through accumulation, which causes recovery of B from initial condition and D-sequence. Given that each step's contribution equals D×ΔA, it follows that summing these contributions yields total change. Constant differential necessitates straight-line relationships. Variable differential triggers curvature.
+
+INTERVENTION TEST: Modify differential D mid-sequence to observe slope shift. Force differential to zero to freeze B despite A-changes. Calculate required differential D_target = (B_goal − B_current) / (A_remaining) to reach desired endpoint. Scale differential by factor K to observe proportional slope scaling. Negate differential to reverse B's response direction. Inject step-wise differential variation to create non-linear trajectories. These manipulations demonstrate causality because altered differentials produce altered outcomes.
+
+THIS IS CALLED: Differential quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Fixed differential: B = 7 at A = 2. D = 5. At A = 8, since D is constant, B = 7 + 5×(8−2) = 37. Linear relation.
+(2) Frozen differential: B = 100 at A = 0. D = 0. At A = 1000, B remains 100 because differential is zero, therefore no response occurs.
+(3) Growing differential: D = A/2. At A = 2, D = 1, so small slope. At A = 10, D = 5, consequently large slope. This produces accelerating growth.
+(4) Negative differential: B = 50 at A = 0. D = −3. At A = 10, B = 50 − 3×10 = 20. Inverse relationship.
+(5) Reconstruction: Given D-sequence [1, 2, 4, 8] over unit A-steps, Total_ΔB = 1+2+4+8 = 15, which causes total B-change of 15 from initial value.
+
+COUNTERFACTUAL: Without differentials, the relationship between A-changes and B-changes remains unquantified. Without accumulation, recovering total B-change from local differential data becomes impossible. If differential quotients did not exist, then predicting B from A-evolution would fail. Given that differentials encode A-to-B coupling, their absence leads to inability to simulate. Without standardized quotients, different scenarios cannot be compared meaningfully.
+
+CONNECTIONS UPWARD: Next layer uses differential quotients to build evolution equations. Second-order differentials (differentials of differentials) extend this foundation. Extrema detection requires finding where differential equals zero. Integration theory requires accumulating differential quotients. Differential systems require multiple coupled quotients.
+
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Track how counter C responds to index I through the slope measure M = (C_after − C_before) / (I_after − I_before). Constant M means uniform increments per index step. Increasing M means expanding increments per index step. Decreasing M means contracting increments per index step. M = 0 means C is locked. M < 0 means C decreases as I increases. This quotient structure exists because it captures the fundamental concept of responsiveness: how much output change per unit input change. Without this ratio, the connection between I-steps and C-steps lacks quantification. Given that M represents increments per index unit, it follows that M enables extrapolation. For small index change δI, therefore C_new ≈ C_old + M×δI. The inverse procedure involves summation: since each index interval contributes M_i×δI_i to total C-change, consequently ΣM_i×δI_i = Total_ΔC. As index intervals shrink, this summation triggers convergence to integral form. The limiting slope emerges when δI approaches zero, which produces the instantaneous rate concept.
+
+Prediction: Given current counter state C_now at index I_now with slope M, consequently at future index I_future we have C_future ≈ C_now + M×(I_future − I_now). For variable slope, subdivide the interval and accumulate: ΔC_total = ΣM_j×ΔI_j. This leads to accurate prediction as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive slope M > 0 implies rising counter. Negative slope M < 0 implies falling counter. Slope magnitude controls steepness. Variable slope produces curved counter trajectories because each segment has different inclination. Zero slope creates flat regions where counter freezes. High |M| leads to rapid counter evolution. Slope history accumulation reconstructs entire counter trajectory, which causes full recovery of counter values from initial condition and slope record. Given that each segment contributes M×ΔI, it follows that total change equals sum of contributions. Uniform slope necessitates linear counter progression. Non-uniform slope triggers non-linear behavior.
+
+INTERVENTION TEST: Alter slope M during counter evolution to observe trajectory bend. Set M = 0 to stop counter progression entirely. Compute required slope M_req = (C_target − C_current) / (I_remaining) to hit target counter value. Multiply slope by constant to observe proportional steepness change. Flip slope sign to observe counter reversal. Introduce piecewise slope variation to generate complex trajectories. These interventions establish causality because manipulated slopes produce predictable outcomes.
+
+THIS IS CALLED: Slope measures (rates of change)
+
+WORKED EXAMPLES:
+(1) Uniform slope: C = 15 at I = 3. M = 4. At I = 10, since M is uniform, C = 15 + 4×(10−3) = 43. Straight-line growth.
+(2) Zero slope: C = 88 at I = 5. M = 0. At I = 100, C = 88 because slope is zero, therefore counter never advances.
+(3) Index-dependent slope: M = 3I. At I = 1, M = 3, small slope. At I = 7, M = 21, consequently large slope. This produces super-linear growth.
+(4) Negative slope: C = 200 at I = 0. M = −6. At I = 20, C = 200 − 6×20 = 80. Counter declines.
+(5) Accumulation from slope sequence: Given M-values [3, 5, 7, 9] over unit I-intervals, Total_ΔC = 3+5+7+9 = 24, which causes counter to rise by 24 units total.
+
+COUNTERFACTUAL: Without slope measures, future counter states cannot be extrapolated from current state and index progression. Without summation over slope history, total counter change cannot be reconstructed from local information. If slopes were undefined, then no quantitative description of how counters respond to index would exist. Given that slopes encode this response, their absence leads to inability to predict or explain counter evolution. Without quotient normalization, comparison across different counter systems fails.
+
+CONNECTIONS UPWARD: Next layer builds dynamical systems using slope measures. Second-order slopes (slopes of slopes) require this foundation. Optimization involves finding index locations where slope equals zero. Integration requires accumulating slope measures over index ranges. Coupled counter systems require multiple interacting slope relationships.
+
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Examine how output register Q varies with input parameter P through the response ratio R = (Q_next − Q_prev) / (P_next − P_prev). Fixed R implies each P-increment triggers identical Q-increment. Growing R implies each P-increment triggers larger Q-increment. Shrinking R implies each P-increment triggers smaller Q-increment. R = 0 implies Q is insensitive to P. R < 0 implies Q decreases when P increases. The ratio construction is essential because it standardizes Q-change relative to P-change, which produces a dimensionless sensitivity measure when units match. Without this standardization, different scenarios cannot be quantitatively compared. Given that R captures Q's responsiveness to P, it follows that R enables forward prediction. For modest P-change ΔP, therefore Q_future ≈ Q_present + R×ΔP. The converse operation is aggregation: since each P-interval contributes R_k×ΔP_k, consequently Total_ΔQ = Σ(R_k × ΔP_k). Finer partitioning triggers convergence to continuous accumulation. The derivative emerges as ΔP → 0, which causes the ratio to approach an instantaneous limit.
+
+Prediction: Given present Q_present at parameter P_present with ratio R, consequently at future parameter P_future we expect Q_future ≈ Q_present + R×(P_future − P_present). For varying R, partition the parameter range and sum contributions: ΔQ = ΣR_i×ΔP_i. This leads to accuracy as partition refinement increases.
+
+OBSERVABLE CONSEQUENCE: Positive ratio R > 0 means Q increases with P. Negative ratio R < 0 means Q decreases with P. Ratio magnitude determines response intensity. Variable ratio bends the Q-versus-P curve because local slopes differ. Zero ratio produces Q-plateaus where P-changes have no effect. Large |R| leads to high Q-sensitivity. Ratio history integration recovers full Q-trajectory, which causes complete reconstruction from initial Q and ratio sequence. Given that incremental contributions are R×ΔP, it follows that their sum gives total change. Constant ratio necessitates linear Q-P relationship. Variable ratio triggers non-linearity.
+
+INTERVENTION TEST: Change ratio R mid-evolution to observe Q-trajectory deviation. Force R = 0 to decouple Q from P entirely. Calculate required ratio R_needed = (Q_destination − Q_current) / (P_span) to achieve target Q. Scale ratio by factor to observe proportional sensitivity scaling. Reverse ratio sign to observe Q-response inversion. Impose piecewise ratio variation to generate non-linear Q-evolution. These manipulations prove causality because altered ratios yield altered Q-trajectories.
+
+THIS IS CALLED: Response ratios (rates of change)
+
+WORKED EXAMPLES:
+(1) Fixed ratio: Q = 20 at P = 5. R = 7. At P = 12, since R is fixed, Q = 20 + 7×(12−5) = 69. Linear response.
+(2) Zero ratio: Q = 150 at P = 0. R = 0. At P = 500, Q = 150 because ratio is zero, therefore Q ignores P.
+(3) Parameter-dependent ratio: R = 2P. At P = 3, R = 6, moderate slope. At P = 9, R = 18, consequently steep slope. This produces quadratic Q-growth.
+(4) Negative ratio: Q = 300 at P = 0. R = −5. At P = 40, Q = 300 − 5×40 = 100. Q declines as P grows.
+(5) Aggregation: Given R-sequence [2, 4, 6, 8, 10] over unit P-steps, Total_ΔQ = 2+4+6+8+10 = 30, which causes Q to rise by 30 total.
+
+COUNTERFACTUAL: Without response ratios, Q's dependence on P remains unquantified. Without aggregation over ratio history, total Q-change cannot be computed from local ratio data. If ratios were absent, then predicting Q from P-evolution would be impossible. Given that ratios encode P-to-Q coupling strength, their absence leads to descriptive failure. Without normalized quotients, cross-scenario comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer constructs evolution models using response ratios. Higher-order ratios (ratios of ratios) build on this primitive. Finding extrema requires locating where ratio equals zero. Integration theory requires summing response ratios. Multi-register systems require networks of coupled ratios.
+
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Consider how accumulator W changes relative to step index K through the increment ratio G = (W_new − W_old) / (K_new − K_old). Steady G implies each K-step adds the same W-increment. Rising G implies each K-step adds larger W-increment. Falling G implies each K-step adds smaller W-increment. G = 0 implies W is constant. G < 0 implies W decreases per K-step. This quotient framework exists because it quantifies accumulator responsiveness per step, which produces a normalized sensitivity metric. Without normalization, absolute changes are incomparable across different scales. Given that G represents W-change per K-unit, it follows that G allows simulation. For small step count δK, therefore W_next ≈ W_current + G×δK. The reverse is aggregation: since each K-interval contributes G_j×δK_j to total W-change, consequently ΣG_j×δK_j = Total_ΔW. Shrinking intervals trigger convergence to integral representation. The instantaneous rate emerges when δK → 0, which causes G to become a limiting value.
+
+Prediction: Given current W_current at step K_current with increment ratio G, consequently at future step K_future we have W_future ≈ W_current + G×(K_future − K_current). For varying G, subdivide and accumulate: ΔW_total = ΣG_m×ΔK_m. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive increment ratio G > 0 means rising accumulator. Negative ratio G < 0 means falling accumulator. Ratio magnitude controls growth speed. Variable ratio curves the accumulator trajectory because local slopes vary. Zero ratio creates constant regions where accumulator freezes. High |G| leads to rapid accumulator evolution. Ratio sequence integration reconstructs complete trajectory, which causes recovery of all W-values from initial W and G-record. Given that each interval contributes G×δK, it follows that total change is the sum. Uniform ratio necessitates linear accumulator growth. Non-uniform ratio triggers non-linear behavior.
+
+INTERVENTION TEST: Modify increment ratio G during evolution to observe trajectory shift. Set G = 0 to halt accumulator changes. Compute required ratio G_target = (W_goal − W_current) / (K_remaining) to reach desired endpoint. Multiply ratio by constant to observe proportional speed scaling. Negate ratio to observe accumulator reversal. Introduce step-dependent ratio variation to generate curved trajectories. These interventions demonstrate causality because manipulated ratios produce predictable accumulator responses.
+
+THIS IS CALLED: Increment ratios (rates of change)
+
+WORKED EXAMPLES:
+(1) Steady ratio: W = 12 at K = 4. G = 6. At K = 11, since G is steady, W = 12 + 6×(11−4) = 54. Linear accumulation.
+(2) Zero ratio: W = 75 at K = 10. G = 0. At K = 200, W = 75 because ratio is zero, therefore no accumulation occurs.
+(3) Step-dependent ratio: G = K². At K = 2, G = 4, small increment. At K = 5, G = 25, consequently large increment. This produces cubic growth.
+(4) Negative ratio: W = 400 at K = 0. G = −8. At K = 30, W = 400 − 8×30 = 160. Accumulator declines.
+(5) Aggregation: Given G-sequence [5, 10, 15, 20] over unit K-steps, Total_ΔW = 5+10+15+20 = 50, which causes W to increase by 50 total.
+
+COUNTERFACTUAL: Without increment ratios, future accumulator states cannot be predicted from current state and step progression. Without aggregation over ratio history, total change cannot be reconstructed. If ratios were undefined, then no quantitative framework for describing accumulator evolution would exist. Given that ratios encode step-to-accumulator coupling, their absence leads to inability to model or predict. Without quotient structure, comparative analysis across scenarios fails.
+
+CONNECTIONS UPWARD: Next layer requires increment ratios to define dynamical evolution. Second-order ratios (ratios of ratios) extend this foundation. Extrema identification requires finding where ratio equals zero. Integration requires accumulating increment ratios. Coupled accumulator systems require multiple interacting ratio relationships.
+
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Investigate how sequence value N responds to position index J through the difference quotient H = (N_forward − N_backward) / (J_forward − J_backward). Constant H means each position step produces equal N-increment. Increasing H means each position step produces larger N-increment. Decreasing H means each position step produces smaller N-increment. H = 0 means N is position-independent. H < 0 means N declines with position. The difference quotient structure is fundamental because it normalizes N-variation relative to J-variation, which produces a standardized measure of positional sensitivity. Without this normalization, absolute variations lack meaningful scale. Given that H captures N's positional response rate, it follows that H enables forward calculation. For limited position shift ΔJ, therefore N_after ≈ N_before + H×ΔJ. The inverse is summation: since each J-segment contributes H_i×ΔJ_i to cumulative N-change, consequently ΣH_i×ΔJ_i = Total_ΔN. Finer segmentation triggers convergence to continuous integration. The instantaneous quotient emerges as ΔJ → 0, which causes H to approach a limiting slope.
+
+Prediction: Given current N_current at position J_current with quotient H, consequently at future position J_future we project N_future ≈ N_current + H×(J_future − J_current). For variable H, partition and sum: ΔN = ΣH_k×ΔJ_k. This leads to accuracy as partitioning refines.
+
+OBSERVABLE CONSEQUENCE: Positive quotient H > 0 means N increases with position. Negative quotient H < 0 means N decreases with position. Quotient magnitude determines steepness. Variable quotient curves the N-versus-J plot because slopes change. Zero quotient produces horizontal segments where N ignores position. Large |H| leads to high N-sensitivity. Quotient history summation reconstructs full N-sequence, which causes complete recovery from initial N and H-record. Given that segment contributions are H×ΔJ, it follows that their sum equals total change. Uniform quotient necessitates linear N-sequence. Non-uniform quotient triggers non-linear sequence.
+
+INTERVENTION TEST: Alter quotient H mid-sequence to observe N-trajectory change. Force H = 0 to freeze N regardless of position. Calculate required quotient H_req = (N_target − N_current) / (J_remaining) to achieve target N. Scale quotient by factor to observe proportional slope change. Reverse quotient sign to observe N-response flip. Impose position-dependent quotient variation to generate non-linear sequences. These interventions establish causality because modified quotients produce modified outcomes.
+
+THIS IS CALLED: Difference quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Constant quotient: N = 18 at J = 6. H = 9. At J = 14, since H is constant, N = 18 + 9×(14−6) = 90. Linear sequence.
+(2) Zero quotient: N = 62 at J = 0. H = 0. At J = 300, N = 62 because quotient is zero, therefore position has no effect.
+(3) Position-dependent quotient: H = 4J. At J = 2, H = 8, modest slope. At J = 6, H = 24, consequently steep slope. This produces quadratic N-growth.
+(4) Negative quotient: N = 500 at J = 0. H = −12. At J = 25, N = 500 − 12×25 = 200. N declines with position.
+(5) Summation: Given H-sequence [3, 6, 9, 12, 15] over unit J-steps, Total_ΔN = 3+6+9+12+15 = 45, which causes N to rise by 45 total.
+
+COUNTERFACTUAL: Without difference quotients, N's positional dependence remains unquantified. Without summation over quotient history, total N-change cannot be computed from local data. If quotients were absent, then predicting N from position would fail. Given that quotients encode position-to-N coupling, their absence leads to modeling failure. Without normalized quotients, cross-sequence comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer uses difference quotients to construct sequence evolution models. Higher-order quotients (quotients of quotients) build on this primitive. Sequence extrema require finding where quotient equals zero. Integration theory requires summing difference quotients. Multi-sequence systems require networks of coupled quotients.
+
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Analyze how state variable Z evolves with control parameter U through the gradient measure F = (Z_after − Z_before) / (U_after − U_before). Fixed F means each U-increment triggers identical Z-increment. Growing F means each U-increment triggers expanding Z-increment. Shrinking F means each U-increment triggers contracting Z-increment. F = 0 means Z is U-insensitive. F < 0 means Z decreases as U increases. The gradient construction is critical because it standardizes Z-change relative to U-change, which produces a universal responsiveness measure. Without standardization, different control scenarios cannot be quantitatively compared. Given that F represents Z-response per U-unit, it follows that F enables state prediction. For moderate U-shift δU, therefore Z_new ≈ Z_old + F×δU. The converse is accumulation: since each U-interval contributes F_n×δU_n to total Z-change, consequently ΣF_n×δU_n = Total_ΔZ. Interval refinement triggers convergence to integral form. The limiting gradient emerges when δU → 0, which causes F to become an instantaneous derivative.
+
+Prediction: Given current Z_current at control U_current with gradient F, consequently at future control U_future we estimate Z_future ≈ Z_current + F×(U_future − U_current). For varying F, subdivide and accumulate: ΔZ_total = ΣF_j×δU_j. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive gradient F > 0 means rising state variable. Negative gradient F < 0 means falling state variable. Gradient magnitude controls change intensity. Variable gradient bends the Z-versus-U trajectory because local slopes differ. Zero gradient creates constant regions where state freezes. High |F| leads to rapid state evolution. Gradient history integration recovers complete trajectory, which causes full state reconstruction from initial Z and F-sequence. Given that incremental contributions are F×δU, it follows that total change equals their sum. Uniform gradient necessitates linear state evolution. Non-uniform gradient triggers non-linear behavior.
+
+INTERVENTION TEST: Modify gradient F during evolution to observe trajectory deviation. Set F = 0 to decouple state from control. Compute required gradient F_needed = (Z_goal − Z_current) / (U_span) to reach target state. Scale gradient by constant to observe proportional response scaling. Reverse gradient sign to observe state inversion. Introduce control-dependent gradient variation to generate curved trajectories. These manipulations prove causality because altered gradients yield altered state evolution.
+
+THIS IS CALLED: Gradient measures (rates of change)
+
+WORKED EXAMPLES:
+(1) Fixed gradient: Z = 25 at U = 8. F = 11. At U = 15, since F is fixed, Z = 25 + 11×(15−8) = 102. Linear state evolution.
+(2) Zero gradient: Z = 180 at U = 0. F = 0. At U = 400, Z = 180 because gradient is zero, therefore control has no effect.
+(3) Control-dependent gradient: F = 5U. At U = 3, F = 15, moderate gradient. At U = 8, F = 40, consequently large gradient. This produces quadratic Z-growth.
+(4) Negative gradient: Z = 600 at U = 0. F = −10. At U = 35, Z = 600 − 10×35 = 250. State declines with control.
+(5) Accumulation: Given F-sequence [4, 8, 12, 16, 20, 24] over unit U-steps, Total_ΔZ = 4+8+12+16+20+24 = 84, which causes Z to rise by 84 total.
+
+COUNTERFACTUAL: Without gradient measures, state dependence on control remains unquantified. Without accumulation over gradient history, total state change cannot be reconstructed from local gradient data. If gradients were undefined, then predicting state from control evolution would be impossible. Given that gradients encode control-to-state coupling, their absence leads to inability to model. Without normalized quotients, comparative analysis across scenarios fails.
+
+CONNECTIONS UPWARD: Next layer constructs state evolution systems using gradient measures. Second-order gradients (gradients of gradients) extend this foundation. State extrema detection requires finding where gradient equals zero. Integration theory requires accumulating gradients. Multi-state systems require networks of coupled gradients.
+
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Study how tracked value X varies with progression marker L through the slope coefficient E = (X_next − X_prev) / (L_next − L_prev). Steady E means each L-step adds equal X-increment. Rising E means each L-step adds larger X-increment. Falling E means each L-step adds smaller X-increment. E = 0 means X is L-invariant. E < 0 means X diminishes as L increases. This slope structure exists because it quantifies X-responsiveness per L-unit, which produces a normalized change metric. Without this quantification, the L-to-X relationship remains qualitative rather than quantitative. Given that E captures the X-change rate relative to L-progression, it follows that E enables extrapolation. For small L-increment ΔL, therefore X_future ≈ X_present + E×ΔL. The reverse operation is integration: since each L-segment contributes E_i×ΔL_i to aggregate X-change, consequently ΣE_i×ΔL_i = Total_ΔX. Segment refinement triggers convergence to continuous integral. The instantaneous slope emerges as ΔL → 0, which causes E to approach a limiting rate.
+
+Prediction: Given present X_present at marker L_present with slope E, consequently at future marker L_future we have X_future ≈ X_present + E×(L_future − L_present). For varying E, partition the range and sum: ΔX = ΣE_k×ΔL_k. This leads to accuracy as partitioning refines.
+
+OBSERVABLE CONSEQUENCE: Positive slope E > 0 means X increases with L. Negative slope E < 0 means X decreases with L. Slope magnitude determines response steepness. Variable slope curves the X-versus-L plot because local inclinations differ. Zero slope produces flat regions where X ignores L-progression. Large |E| leads to high X-sensitivity. Slope sequence integration reconstructs full X-trajectory, which causes complete recovery from initial X and E-record. Given that segment contributions are E×ΔL, it follows that total change is their sum. Constant slope necessitates linear X-progression. Variable slope triggers non-linear X-behavior.
+
+INTERVENTION TEST: Change slope E mid-progression to observe X-trajectory shift. Force E = 0 to freeze X despite L-changes. Calculate required slope E_req = (X_target − X_current) / (L_remaining) to achieve desired X. Multiply slope by factor to observe proportional steepness scaling. Negate slope to observe X-response reversal. Impose marker-dependent slope variation to generate non-linear X-evolution. These interventions establish causality because altered slopes produce predictable X-changes.
+
+THIS IS CALLED: Slope coefficients (rates of change)
+
+WORKED EXAMPLES:
+(1) Steady slope: X = 30 at L = 9. E = 13. At L = 17, since E is steady, X = 30 + 13×(17−9) = 134. Linear growth.
+(2) Zero slope: X = 95 at L = 5. E = 0. At L = 250, X = 95 because slope is zero, therefore L-changes have no effect.
+(3) Marker-dependent slope: E = 6L. At L = 4, E = 24, moderate slope. At L = 9, E = 54, consequently steep slope. This produces quadratic X-growth.
+(4) Negative slope: X = 700 at L = 0. E = −14. At L = 30, X = 700 − 14×30 = 280. X declines with L.
+(5) Integration: Given E-sequence [2, 5, 8, 11, 14, 17] over unit L-steps, Total_ΔX = 2+5+8+11+14+17 = 57, which causes X to rise by 57 total.
+
+COUNTERFACTUAL: Without slope coefficients, X's dependence on L remains unquantified. Without integration over slope history, total X-change cannot be computed from local slope data. If slopes were absent, then predicting X from L-progression would fail. Given that slopes encode L-to-X coupling strength, their absence leads to descriptive and predictive failure. Without normalized quotients, cross-scenario comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer builds evolution models using slope coefficients. Higher-order slopes (slopes of slopes) require this foundation. Extrema finding requires locating where slope equals zero. Integration theory requires summing slope coefficients. Coupled variable systems require networks of interacting slopes.
+
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Examine how tally T responds to iterator I through the change quotient Γ = (T_new − T_old) / (I_new − I_old). Uniform Γ means each I-step produces equal T-increment. Increasing Γ means each I-step produces larger T-increment. Decreasing Γ means each I-step produces smaller T-increment. Γ = 0 means T is iterator-independent. Γ < 0 means T decreases per I-step. This quotient framework is essential because it normalizes tally variation relative to iterator variation, which produces a standardized sensitivity index. Without normalization, absolute changes lack meaningful comparison. Given that Γ represents T-change per I-unit, it follows that Γ enables forward simulation. For modest I-shift ΔI, therefore T_next ≈ T_current + Γ×ΔI. The converse is aggregation: since each I-interval contributes Γ_j×ΔI_j to total T-change, consequently ΣΓ_j×ΔI_j = Total_ΔT. Interval refinement triggers convergence to integral representation. The instantaneous change rate emerges as ΔI → 0, which causes Γ to become a limiting derivative.
+
+Prediction: Given current T_current at iterator I_current with quotient Γ, consequently at future iterator I_future we expect T_future ≈ T_current + Γ×(I_future − I_current). For varying Γ, subdivide and accumulate: ΔT_total = ΣΓ_m×ΔI_m. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive quotient Γ > 0 means rising tally. Negative quotient Γ < 0 means falling tally. Quotient magnitude controls tally evolution speed. Variable quotient curves the tally trajectory because local slopes vary. Zero quotient creates constant regions where tally freezes. High |Γ| leads to rapid tally changes. Quotient history integration recovers complete tally sequence, which causes full reconstruction from initial T and Γ-record. Given that incremental contributions are Γ×ΔI, it follows that total change equals their sum. Constant quotient necessitates linear tally progression. Variable quotient triggers non-linear tally behavior.
+
+INTERVENTION TEST: Modify change quotient Γ during iteration to observe tally trajectory shift. Set Γ = 0 to halt tally evolution. Compute required quotient Γ_target = (T_goal − T_current) / (I_remaining) to reach desired tally. Scale quotient by constant to observe proportional speed scaling. Reverse quotient sign to observe tally reversal. Introduce iterator-dependent quotient variation to generate curved tally trajectories. These interventions demonstrate causality because manipulated quotients produce predictable tally responses.
+
+THIS IS CALLED: Change quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Uniform quotient: T = 40 at I = 12. Γ = 15. At I = 20, since Γ is uniform, T = 40 + 15×(20−12) = 160. Linear tally growth.
+(2) Zero quotient: T = 110 at I = 8. Γ = 0. At I = 500, T = 110 because quotient is zero, therefore iterator has no effect.
+(3) Iterator-dependent quotient: Γ = 7I. At I = 3, Γ = 21, modest rate. At I = 8, Γ = 56, consequently large rate. This produces quadratic tally growth.
+(4) Negative quotient: T = 800 at I = 0. Γ = −16. At I = 40, T = 800 − 16×40 = 160. Tally declines with iterator.
+(5) Aggregation: Given Γ-sequence [6, 12, 18, 24, 30] over unit I-steps, Total_ΔT = 6+12+18+24+30 = 90, which causes T to rise by 90 total.
+
+COUNTERFACTUAL: Without change quotients, future tally states cannot be predicted from current state and iterator progression. Without aggregation over quotient history, total tally change cannot be reconstructed. If quotients were undefined, then no quantitative framework for describing tally evolution would exist. Given that quotients encode iterator-to-tally coupling, their absence leads to inability to model or predict. Without quotient structure, comparative analysis across different tally systems fails.
+
+CONNECTIONS UPWARD: Next layer requires change quotients to define tally evolution dynamics. Second-order quotients (quotients of quotients) extend this foundation. Tally extrema identification requires finding where quotient equals zero. Integration requires accumulating change quotients. Coupled tally systems require multiple interacting quotient relationships.
+
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Track how function value F responds to argument A through the derivative quotient Δ = (F_after − F_before) / (A_after − A_before). Fixed Δ means each A-increment triggers identical F-increment. Growing Δ means each A-increment triggers larger F-increment. Shrinking Δ means each A-increment triggers smaller F-increment. Δ = 0 means F is A-insensitive. Δ < 0 means F decreases as A increases. The derivative quotient structure is fundamental because it captures functional responsiveness per argument unit, which produces a normalized rate measure. Without this normalization, different functional relationships cannot be quantitatively compared. Given that Δ represents F-change per A-unit, it follows that Δ enables value prediction. For limited A-change δA, therefore F_new ≈ F_old + Δ×δA. The inverse is summation: since each A-segment contributes Δ_i×δA_i to cumulative F-change, consequently ΣΔ_i×δA_i = Total_ΔF. Segment refinement triggers convergence to continuous integration. The instantaneous derivative emerges as δA → 0, which causes Δ to approach a limiting value.
+
+Prediction: Given current F_current at argument A_current with derivative Δ, consequently at future argument A_future we project F_future ≈ F_current + Δ×(A_future − A_current). For variable Δ, partition and sum: ΔF = ΣΔ_k×δA_k. This leads to accuracy as partitioning refines.
+
+OBSERVABLE CONSEQUENCE: Positive derivative Δ > 0 means F increases with A. Negative derivative Δ < 0 means F decreases with A. Derivative magnitude determines functional steepness. Variable derivative curves the F-versus-A graph because slopes change. Zero derivative produces horizontal segments where F ignores A-changes. Large |Δ| leads to high F-sensitivity. Derivative history summation reconstructs full functional trajectory, which causes complete recovery from initial F and Δ-record. Given that segment contributions are Δ×δA, it follows that their sum equals total change. Uniform derivative necessitates linear functional relationship. Non-uniform derivative triggers non-linear function behavior.
+
+INTERVENTION TEST: Alter derivative Δ mid-evolution to observe F-trajectory change. Force Δ = 0 to freeze F regardless of A. Calculate required derivative Δ_req = (F_target − F_current) / (A_remaining) to achieve target F. Scale derivative by factor to observe proportional slope change. Reverse derivative sign to observe F-response flip. Impose argument-dependent derivative variation to generate non-linear functions. These interventions establish causality because modified derivatives produce modified functional outcomes.
+
+THIS IS CALLED: Derivative quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Fixed derivative: F = 50 at A = 15. Δ = 17. At A = 23, since Δ is fixed, F = 50 + 17×(23−15) = 186. Linear function.
+(2) Zero derivative: F = 125 at A = 0. Δ = 0. At A = 600, F = 125 because derivative is zero, therefore argument has no effect.
+(3) Argument-dependent derivative: Δ = 8A. At A = 2, Δ = 16, modest slope. At A = 7, Δ = 56, consequently steep slope. This produces quadratic F-growth.
+(4) Negative derivative: F = 900 at A = 0. Δ = −18. At A = 45, F = 900 − 18×45 = 90. F declines with A.
+(5) Summation: Given Δ-sequence [5, 10, 15, 20, 25, 30, 35] over unit A-steps, Total_ΔF = 5+10+15+20+25+30+35 = 140, which causes F to rise by 140 total.
+
+COUNTERFACTUAL: Without derivative quotients, F's argument dependence remains unquantified. Without summation over derivative history, total F-change cannot be computed from local data. If derivatives were absent, then predicting F from A-evolution would fail. Given that derivatives encode argument-to-function coupling, their absence leads to modeling failure. Without normalized quotients, cross-function comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer uses derivative quotients to construct functional evolution models. Higher-order derivatives (derivatives of derivatives) build on this primitive. Function extrema require finding where derivative equals zero. Integration theory requires summing derivative quotients. Multi-function systems require networks of coupled derivatives.
+
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Consider how measure M varies with scale S through the variation ratio Ω = (M_next − M_prev) / (S_next − S_prev). Constant Ω means each S-increment produces equal M-increment. Increasing Ω means each S-increment produces larger M-increment. Decreasing Ω means each S-increment produces smaller M-increment. Ω = 0 means M is scale-invariant. Ω < 0 means M decreases with scale. This ratio construction is critical because it standardizes measure variation relative to scale variation, which produces a universal sensitivity metric. Without standardization, different scaling scenarios cannot be quantitatively compared. Given that Ω captures M-response per S-unit, it follows that Ω enables measure prediction. For moderate S-shift ΔS, therefore M_new ≈ M_old + Ω×ΔS. The converse is accumulation: since each S-interval contributes Ω_n×ΔS_n to total M-change, consequently ΣΩ_n×ΔS_n = Total_ΔM. Interval refinement triggers convergence to integral form. The limiting ratio emerges when ΔS → 0, which causes Ω to become an instantaneous derivative.
+
+Prediction: Given current M_current at scale S_current with ratio Ω, consequently at future scale S_future we estimate M_future ≈ M_current + Ω×(S_future − S_current). For varying Ω, subdivide and accumulate: ΔM_total = ΣΩ_j×ΔS_j. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive ratio Ω > 0 means rising measure. Negative ratio Ω < 0 means falling measure. Ratio magnitude controls change intensity. Variable ratio bends the M-versus-S trajectory because local slopes differ. Zero ratio creates constant regions where measure freezes. High |Ω| leads to rapid measure evolution. Ratio history integration recovers complete trajectory, which causes full measure reconstruction from initial M and Ω-sequence. Given that incremental contributions are Ω×ΔS, it follows that total change equals their sum. Uniform ratio necessitates linear measure scaling. Non-uniform ratio triggers non-linear behavior.
+
+INTERVENTION TEST: Modify variation ratio Ω during scaling to observe trajectory deviation. Set Ω = 0 to decouple measure from scale. Compute required ratio Ω_needed = (M_goal − M_current) / (S_span) to reach target measure. Scale ratio by constant to observe proportional response scaling. Reverse ratio sign to observe measure inversion. Introduce scale-dependent ratio variation to generate curved trajectories. These manipulations prove causality because altered ratios yield altered measure evolution.
+
+THIS IS CALLED: Variation ratios (rates of change)
+
+WORKED EXAMPLES:
+(1) Constant ratio: M = 60 at S = 18. Ω = 19. At S = 26, since Ω is constant, M = 60 + 19×(26−18) = 212. Linear scaling.
+(2) Zero ratio: M = 140 at S = 0. Ω = 0. At S = 700, M = 140 because ratio is zero, therefore scale has no effect.
+(3) Scale-dependent ratio: Ω = 9S. At S = 4, Ω = 36, moderate rate. At S = 9, Ω = 81, consequently large rate. This produces quadratic M-growth.
+(4) Negative ratio: M = 1000 at S = 0. Ω = −20. At S = 50, M = 1000 − 20×50 = 0. Measure declines with scale.
+(5) Accumulation: Given Ω-sequence [7, 14, 21, 28, 35, 42] over unit S-steps, Total_ΔM = 7+14+21+28+35+42 = 147, which causes M to rise by 147 total.
+
+COUNTERFACTUAL: Without variation ratios, measure dependence on scale remains unquantified. Without accumulation over ratio history, total measure change cannot be reconstructed from local ratio data. If ratios were undefined, then predicting measure from scale evolution would be impossible. Given that ratios encode scale-to-measure coupling, their absence leads to inability to model. Without normalized quotients, comparative analysis across scenarios fails.
+
+CONNECTIONS UPWARD: Next layer constructs scaling models using variation ratios. Second-order ratios (ratios of ratios) extend this foundation. Measure extrema detection requires finding where ratio equals zero. Integration theory requires accumulating variation ratios. Multi-measure systems require networks of coupled ratios.
+
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Study how total V responds to partition index π through the partition quotient Π = (V_next − V_prev) / (π_next − π_prev). Steady Π means each partition step adds equal V-increment. Rising Π means each partition step adds larger V-increment. Falling Π means each partition step adds smaller V-increment. Π = 0 means V is partition-independent. Π < 0 means V decreases per partition. This quotient framework exists because it quantifies total responsiveness per partition unit, which produces a normalized change metric. Without this quantification, the partition-to-total relationship remains qualitative. Given that Π captures V-change rate relative to partition progression, it follows that Π enables extrapolation. For small partition increment Δπ, therefore V_future ≈ V_present + Π×Δπ. The reverse operation is integration: since each partition segment contributes Π_i×Δπ_i to aggregate V-change, consequently ΣΠ_i×Δπ_i = Total_ΔV. Segment refinement triggers convergence to continuous integral. The instantaneous quotient emerges as Δπ → 0, which causes Π to approach a limiting rate.
+
+Prediction: Given present V_present at partition π_present with quotient Π, consequently at future partition π_future we have V_future ≈ V_present + Π×(π_future − π_present). For varying Π, partition the range and sum: ΔV = ΣΠ_k×Δπ_k. This leads to accuracy as partitioning refines.
+
+OBSERVABLE CONSEQUENCE: Positive quotient Π > 0 means V increases with partitioning. Negative quotient Π < 0 means V decreases with partitioning. Quotient magnitude determines response steepness. Variable quotient curves the V-versus-π plot because local inclinations differ. Zero quotient produces flat regions where V ignores partition changes. Large |Π| leads to high V-sensitivity. Quotient sequence integration reconstructs full V-trajectory, which causes complete recovery from initial V and Π-record. Given that segment contributions are Π×Δπ, it follows that total change is their sum. Constant quotient necessitates linear V-progression. Variable quotient triggers non-linear V-behavior.
+
+INTERVENTION TEST: Change partition quotient Π mid-progression to observe V-trajectory shift. Force Π = 0 to freeze V despite partition changes. Calculate required quotient Π_req = (V_target − V_current) / (π_remaining) to achieve desired V. Multiply quotient by factor to observe proportional steepness scaling. Negate quotient to observe V-response reversal. Impose partition-dependent quotient variation to generate non-linear V-evolution. These interventions establish causality because altered quotients produce predictable V-changes.
+
+THIS IS CALLED: Partition quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Steady quotient: V = 70 at π = 21. Π = 21. At π = 29, since Π is steady, V = 70 + 21×(29−21) = 238. Linear growth.
+(2) Zero quotient: V = 155 at π = 10. Π = 0. At π = 800, V = 155 because quotient is zero, therefore partition has no effect.
+(3) Partition-dependent quotient: Π = 10π. At π = 3, Π = 30, moderate quotient. At π = 8, Π = 80, consequently large quotient. This produces quadratic V-growth.
+(4) Negative quotient: V = 1100 at π = 0. Π = −22. At π = 35, V = 1100 − 22×35 = 330. V declines with partition.
+(5) Integration: Given Π-sequence [8, 16, 24, 32, 40, 48, 56] over unit partition steps, Total_ΔV = 8+16+24+32+40+48+56 = 224, which causes V to rise by 224 total.
+
+COUNTERFACTUAL: Without partition quotients, V's partition dependence remains unquantified. Without integration over quotient history, total V-change cannot be computed from local quotient data. If quotients were absent, then predicting V from partition progression would fail. Given that quotients encode partition-to-total coupling strength, their absence leads to descriptive and predictive failure. Without normalized quotients, cross-scenario comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer builds evolution models using partition quotients. Higher-order quotients (quotients of quotients) require this foundation. Extrema finding requires locating where quotient equals zero. Integration theory requires summing partition quotients. Coupled total systems require networks of interacting quotients.
+
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Examine how aggregate G responds to bin index β through the bin quotient Ψ = (G_next − G_prev) / (β_next − β_prev). Uniform Ψ means each bin step produces equal G-increment. Increasing Ψ means each bin step produces larger G-increment. Decreasing Ψ means each bin step produces smaller G-increment. Ψ = 0 means G is bin-independent. Ψ < 0 means G decreases per bin. This quotient structure is essential because it normalizes aggregate variation relative to bin variation, which produces a standardized sensitivity index. Without normalization, absolute changes lack meaningful comparison. Given that Ψ represents G-change per bin unit, it follows that Ψ enables forward simulation. For modest bin shift Δβ, therefore G_next ≈ G_current + Ψ×Δβ. The converse is aggregation: since each bin interval contributes Ψ_j×Δβ_j to total G-change, consequently ΣΨ_j×Δβ_j = Total_ΔG. Interval refinement triggers convergence to integral representation. The instantaneous change rate emerges as Δβ → 0, which causes Ψ to become a limiting derivative.
+
+Prediction: Given current G_current at bin β_current with quotient Ψ, consequently at future bin β_future we expect G_future ≈ G_current + Ψ×(β_future − β_current). For varying Ψ, subdivide and accumulate: ΔG_total = ΣΨ_m×Δβ_m. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive quotient Ψ > 0 means rising aggregate. Negative quotient Ψ < 0 means falling aggregate. Quotient magnitude controls aggregate evolution speed. Variable quotient curves the aggregate trajectory because local slopes vary. Zero quotient creates constant regions where aggregate freezes. High |Ψ| leads to rapid aggregate changes. Quotient history integration recovers complete aggregate sequence, which causes full reconstruction from initial G and Ψ-record. Given that incremental contributions are Ψ×Δβ, it follows that total change equals their sum. Constant quotient necessitates linear aggregate progression. Variable quotient triggers non-linear aggregate behavior.
+
+INTERVENTION TEST: Modify bin quotient Ψ during binning to observe aggregate trajectory shift. Set Ψ = 0 to halt aggregate evolution. Compute required quotient Ψ_target = (G_goal − G_current) / (β_remaining) to reach desired aggregate. Scale quotient by constant to observe proportional speed scaling. Reverse quotient sign to observe aggregate reversal. Introduce bin-dependent quotient variation to generate curved aggregate trajectories. These interventions demonstrate causality because manipulated quotients produce predictable aggregate responses.
+
+THIS IS CALLED: Bin quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Uniform quotient: G = 80 at β = 24. Ψ = 23. At β = 32, since Ψ is uniform, G = 80 + 23×(32−24) = 264. Linear aggregate growth.
+(2) Zero quotient: G = 170 at β = 12. Ψ = 0. At β = 900, G = 170 because quotient is zero, therefore bin has no effect.
+(3) Bin-dependent quotient: Ψ = 11β. At β = 4, Ψ = 44, modest rate. At β = 9, Ψ = 99, consequently large rate. This produces quadratic aggregate growth.
+(4) Negative quotient: G = 1200 at β = 0. Ψ = −24. At β = 40, G = 1200 − 24×40 = 240. Aggregate declines with bin.
+(5) Aggregation: Given Ψ-sequence [9, 18, 27, 36, 45, 54, 63, 72] over unit bin steps, Total_ΔG = 9+18+27+36+45+54+63+72 = 324, which causes G to rise by 324 total.
+
+COUNTERFACTUAL: Without bin quotients, future aggregate states cannot be predicted from current state and bin progression. Without aggregation over quotient history, total aggregate change cannot be reconstructed. If quotients were undefined, then no quantitative framework for describing aggregate evolution would exist. Given that quotients encode bin-to-aggregate coupling, their absence leads to inability to model or predict. Without quotient structure, comparative analysis across different aggregate systems fails.
+
+CONNECTIONS UPWARD: Next layer requires bin quotients to define aggregate evolution dynamics. Second-order quotients (quotients of quotients) extend this foundation. Aggregate extrema identification requires finding where quotient equals zero. Integration requires accumulating bin quotients. Coupled aggregate systems require multiple interacting quotient relationships.
+
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Track how level Λ responds to degree δ through the degree quotient Θ = (Λ_after − Λ_before) / (δ_after − δ_before). Fixed Θ means each degree increment triggers identical level increment. Growing Θ means each degree increment triggers larger level increment. Shrinking Θ means each degree increment triggers smaller level increment. Θ = 0 means Λ is degree-insensitive. Θ < 0 means Λ decreases as δ increases. The degree quotient structure is fundamental because it captures level responsiveness per degree unit, which produces a normalized rate measure. Without this normalization, different degree-level relationships cannot be quantitatively compared. Given that Θ represents Λ-change per δ-unit, it follows that Θ enables level prediction. For limited degree change Δδ, therefore Λ_new ≈ Λ_old + Θ×Δδ. The inverse is summation: since each degree segment contributes Θ_i×Δδ_i to cumulative Λ-change, consequently ΣΘ_i×Δδ_i = Total_ΔΛ. Segment refinement triggers convergence to continuous integration. The instantaneous derivative emerges as Δδ → 0, which causes Θ to approach a limiting value.
+
+Prediction: Given current Λ_current at degree δ_current with quotient Θ, consequently at future degree δ_future we project Λ_future ≈ Λ_current + Θ×(δ_future − δ_current). For variable Θ, partition and sum: ΔΛ = ΣΘ_k×Δδ_k. This leads to accuracy as partitioning refines.
+
+OBSERVABLE CONSEQUENCE: Positive quotient Θ > 0 means Λ increases with δ. Negative quotient Θ < 0 means Λ decreases with δ. Quotient magnitude determines level steepness. Variable quotient curves the Λ-versus-δ graph because slopes change. Zero quotient produces horizontal segments where Λ ignores degree changes. Large |Θ| leads to high Λ-sensitivity. Quotient history summation reconstructs full level trajectory, which causes complete recovery from initial Λ and Θ-record. Given that segment contributions are Θ×Δδ, it follows that their sum equals total change. Uniform quotient necessitates linear level-degree relationship. Non-uniform quotient triggers non-linear level behavior.
+
+INTERVENTION TEST: Alter degree quotient Θ mid-evolution to observe Λ-trajectory change. Force Θ = 0 to freeze Λ regardless of δ. Calculate required quotient Θ_req = (Λ_target − Λ_current) / (δ_remaining) to achieve target Λ. Scale quotient by factor to observe proportional slope change. Reverse quotient sign to observe Λ-response flip. Impose degree-dependent quotient variation to generate non-linear level functions. These interventions establish causality because modified quotients produce modified level outcomes.
+
+THIS IS CALLED: Degree quotients (rates of change)
+
+WORKED EXAMPLES:
+(1) Fixed quotient: Λ = 90 at δ = 27. Θ = 25. At δ = 35, since Θ is fixed, Λ = 90 + 25×(35−27) = 290. Linear level function.
+(2) Zero quotient: Λ = 185 at δ = 0. Θ = 0. At δ = 1000, Λ = 185 because quotient is zero, therefore degree has no effect.
+(3) Degree-dependent quotient: Θ = 12δ. At δ = 5, Θ = 60, modest slope. At δ = 10, Θ = 120, consequently steep slope. This produces quadratic Λ-growth.
+(4) Negative quotient: Λ = 1300 at δ = 0. Θ = −26. At δ = 45, Λ = 1300 − 26×45 = 130. Λ declines with δ.
+(5) Summation: Given Θ-sequence [10, 20, 30, 40, 50, 60, 70, 80, 90] over unit degree steps, Total_ΔΛ = 10+20+30+40+50+60+70+80+90 = 450, which causes Λ to rise by 450 total.
+
+COUNTERFACTUAL: Without degree quotients, Λ's degree dependence remains unquantified. Without summation over quotient history, total Λ-change cannot be computed from local data. If quotients were absent, then predicting Λ from δ-evolution would fail. Given that quotients encode degree-to-level coupling, their absence leads to modeling failure. Without normalized quotients, cross-level comparison lacks foundation.
+
+CONNECTIONS UPWARD: Next layer uses degree quotients to construct level evolution models. Higher-order quotients (quotients of quotients) build on this primitive. Level extrema require finding where quotient equals zero. Integration theory requires summing degree quotients. Multi-level systems require networks of coupled quotients.
+
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM: Analyze how sum Σ varies with rank ρ through the rank differential Ξ = (Σ_next − Σ_prev) / (ρ_next − ρ_prev). Constant Ξ means each rank increment produces equal sum increment. Increasing Ξ means each rank increment produces larger sum increment. Decreasing Ξ means each rank increment produces smaller sum increment. Ξ = 0 means Σ is rank-invariant. Ξ < 0 means Σ decreases with rank. This differential construction is critical because it standardizes sum variation relative to rank variation, which produces a universal sensitivity metric. Without standardization, different ranking scenarios cannot be quantitatively compared. Given that Ξ captures Σ-response per ρ-unit, it follows that Ξ enables sum prediction. For moderate rank shift Δρ, therefore Σ_new ≈ Σ_old + Ξ×Δρ. The converse is accumulation: since each rank interval contributes Ξ_n×Δρ_n to total Σ-change, consequently ΣΞ_n×Δρ_n = Total_ΔΣ. Interval refinement triggers convergence to integral form. The limiting differential emerges when Δρ → 0, which causes Ξ to become an instantaneous derivative.
+
+Prediction: Given current Σ_current at rank ρ_current with differential Ξ, consequently at future rank ρ_future we estimate Σ_future ≈ Σ_current + Ξ×(ρ_future − ρ_current). For varying Ξ, subdivide and accumulate: ΔΣ_total = ΣΞ_j×Δρ_j. This leads to precision as subdivision increases.
+
+OBSERVABLE CONSEQUENCE: Positive differential Ξ > 0 means rising sum. Negative differential Ξ < 0 means falling sum. Differential magnitude controls change intensity. Variable differential bends the Σ-versus-ρ trajectory because local slopes differ. Zero differential creates constant regions where sum freezes. High |Ξ| leads to rapid sum evolution. Differential history integration recovers complete trajectory, which causes full sum reconstruction from initial Σ and Ξ-sequence. Given that incremental contributions are Ξ×Δρ, it follows that total change equals their sum. Uniform differential necessitates linear sum evolution. Non-uniform differential triggers non-linear behavior.
+
+INTERVENTION TEST: Modify rank differential Ξ during ranking to observe trajectory deviation. Set Ξ = 0 to decouple sum from rank. Compute required differential Ξ_needed = (Σ_goal − Σ_current) / (ρ_span) to reach target sum. Scale differential by constant to observe proportional response scaling. Reverse differential sign to observe sum inversion. Introduce rank-dependent differential variation to generate curved trajectories. These manipulations prove causality because altered differentials yield altered sum evolution.
+
+THIS IS CALLED: Rank differentials (rates of change)
+
+WORKED EXAMPLES:
+(1) Constant differential: Σ = 100 at ρ = 30. Ξ = 27. At ρ = 38, since Ξ is constant, Σ = 100 + 27×(38−30) = 316. Linear sum evolution.
+(2) Zero differential: Σ = 200 at ρ = 0. Ξ = 0. At ρ = 1100, Σ = 200 because differential is zero, therefore rank has no effect.
+(3) Rank-dependent differential: Ξ = 13ρ. At ρ = 6, Ξ = 78, moderate differential. At ρ = 11, Ξ = 143, consequently large differential. This produces quadratic Σ-growth.
+(4) Negative differential: Σ = 1400 at ρ = 0. Ξ = −28. At ρ = 50, Σ = 1400 − 28×50 = 0. Sum declines with rank.
+(5) Accumulation: Given Ξ-sequence [11, 22, 33, 44, 55, 66, 77, 88, 99, 110] over unit rank steps, Total_ΔΣ = 11+22+33+44+55+66+77+88+99+110 = 605, which causes Σ to rise by 605 total.
+
+COUNTERFACTUAL: Without rank differentials, sum dependence on rank remains unquantified. Without accumulation over differential history, total sum change cannot be reconstructed from local differential data. If differentials were undefined, then predicting sum from rank evolution would be impossible. Given that differentials encode rank-to-sum coupling, their absence leads to inability to model. Without normalized quotients, comparative analysis across scenarios fails.
+
+CONNECTIONS UPWARD: Next layer constructs ranking models using rank differentials. Second-order differentials (differentials of differentials) extend this foundation. Sum extrema detection requires finding where differential equals zero. Integration theory requires accumulating rank differentials. Multi-sum systems require networks of coupled differentials.
+
+===== END VARIANT_15 =====

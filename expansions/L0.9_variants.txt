@@ -1,0 +1,616 @@
+===== VARIANT_01 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Consider a system tracking a countable quantity Q across a defined interval. Because Q represents a bookkeeping value, it can be captured as a scalar in a register. Three process terms describe changes: In represents what enters the system, Out represents what exits, and Acc represents the net change in storage. Since these terms describe the same interval and boundary, they must satisfy a consistency relation. The fundamental identity is:
+
+Acc = In − Out
+
+which can be rearranged to In = Out + Acc. Because algebraic manipulation preserves equality, any one term can be isolated given the other two. The mechanism works only when boundaries are defined consistently, therefore "entering" and "leaving" must reference identical spatial and temporal cuts, because otherwise the measurements would not align. A second requirement is unit consistency: all terms must share the same measurement units, because mixing incompatible units renders arithmetic operations meaningless.
+
+OBSERVABLE CONSEQUENCE:
+When the identity holds, measurement errors become detectable because any inconsistency among In, Out, and Acc signals either incorrect readings or misaligned boundaries, therefore this relation serves as a verification tool. When In equals Out, Acc must be zero because their difference vanishes, therefore the system's stored quantity remains constant. When In surpasses Out, Acc becomes positive because the net flow is positive, therefore storage increases. When Out surpasses In, Acc becomes negative because the net flow is negative, therefore storage decreases. Consequently, this mechanism enables prediction of storage changes because net flow determines accumulation, therefore successive intervals can be linked to track Q through time.
+
+INTERVENTION TEST:
+Intervention example 1: Start with In = 15 and Out = 11 over an interval, therefore Acc = 4. Intervene by changing Out := 13 while holding In = 15, therefore Acc becomes 2. The storage grows less because departures increased, therefore the calculation reflects the new conditions.
+
+Intervention example 2: Suppose storage must remain constant (Acc = 0) and In = 20. Since Acc = 0 implies In = Out, Out must equal 20. Intervene by reducing In := 14 while requiring Acc = 0, therefore Out must become 14. If Out remains at 20 while In drops to 14, the identity breaks because In ≠ Out + Acc, therefore some assumption fails (either Acc is nonzero, boundaries are misaligned, or measurements are incorrect).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 8 and Out = 3 over an interval. Acc = 5 because Acc = In − Out, therefore the system stores an additional 5 units.
+
+Example 2: Given In = 11 and Acc = −2 over an interval. Out = In − Acc = 11 − (−2) = 13, because rearranging yields Out = In − Acc, therefore departures exceed arrivals.
+
+Example 3: Given Out = 7 and Acc = 0 over an interval. In = Out + Acc = 7, because the identity demands balance, therefore arrivals equal departures.
+
+Example 4: Chain two consecutive intervals. Interval 1: In_1 = 10, Out_1 = 10, so Acc_1 = 0 because net flow vanishes, therefore Q remains unchanged in interval 1. Interval 2: In_2 = 10, Out_2 = 6, so Acc_2 = 4 because net flow is positive, therefore Q grows by 4 in interval 2. Total change is Acc_1 + Acc_2 = 4, because accumulations sum across intervals, therefore bookkeeping extends through time when boundaries stay consistent.
+
+COUNTERFACTUAL:
+If the bookkeeping identity failed to hold, In, Out, and Acc could change arbitrarily because no constraint would bind them, therefore tracking stored quantities would become impossible because storage could shift without corresponding flows. If boundaries were defined inconsistently, In might measure one spatial cut and Out another, therefore the identity would seem violated even when individual measurements are accurate within their own frames. Without conservation, consistency checks would collapse because discrepancies would not reveal which component is faulty, therefore higher layers could not maintain coherent accounting across state transitions.
+
+CONNECTIONS UPWARD:
+Subsequent layers depend on bookkeeping constraints because they must track quantities through updates and identify invalid state changes, therefore without this identity they cannot enforce consistent update logic.
+
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system maintains a scalar quantity Q measurable over some interval. Since conservation applies to bookkeeping values, Q is stored as a number in a register. The system exhibits three flow terms during the interval: In (quantity arriving), Out (quantity departing), and Acc (net change in what is stored). Because these terms describe the same spatiotemporal region, a consistency relation must connect them. The core accounting rule is:
+
+Acc = In − Out
+
+which rearranges to In = Out + Acc. Because equality is preserved under algebraic transformations, solving for any single term is possible given the remaining two. This mechanism requires consistent boundary specification: "arriving" and "departing" must apply to identical boundaries and intervals, because otherwise In and Out would reference different cuts and the accounting would fail. Additionally, unit homogeneity is required: Q must use identical units across all terms, because heterogeneous units invalidate arithmetic operations.
+
+OBSERVABLE CONSEQUENCE:
+Given the identity, discrepancies become traceable because mismatches among In, Out, and Acc reveal measurement problems or boundary errors, therefore the relation acts as a diagnostic tool. When In matches Out, Acc is zero because their difference is zero, therefore stored quantity does not change. When In is greater than Out, Acc is positive because the net is positive, therefore storage rises. When Out is greater than In, Acc is negative because the net is negative, therefore storage falls. As a result, storage evolution becomes predictable because net flow dictates accumulation, therefore chaining intervals allows Q to be tracked over extended durations.
+
+INTERVENTION TEST:
+Intervention example 1: Suppose In = 12 and Out = 5 over an interval, therefore Acc = 7. Intervene by increasing Out := 8 while keeping In = 12, therefore Acc becomes 4. Storage grows less because exits increased, therefore the updated value reflects the intervention.
+
+Intervention example 2: Require that Acc = 0 (no net storage change) and set In = 18. Because Acc = 0 necessitates In = Out, Out must be 18. Intervene by lowering In := 10 while maintaining Acc = 0, therefore Out must drop to 10. If Out stays at 18 when In becomes 10, the identity is violated because In ≠ Out + Acc, therefore at least one premise is false (Acc is nonzero, boundaries diverge, or measurements are wrong).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Let In = 9 and Out = 4 over an interval. Acc = 5 because Acc = In − Out, therefore storage increases by 5.
+
+Example 2: Let In = 6 and Acc = −3 over an interval. Out = In − Acc = 6 − (−3) = 9, because the rearranged form gives Out = In − Acc, therefore more departs than arrives.
+
+Example 3: Let Out = 14 and Acc = 0 over an interval. In = Out + Acc = 14, because the identity requires balance, therefore arrivals equal departures.
+
+Example 4: Consider two sequential intervals. Interval 1: In_1 = 8, Out_1 = 8, so Acc_1 = 0 because the net is zero, therefore Q is stable in interval 1. Interval 2: In_2 = 8, Out_2 = 3, so Acc_2 = 5 because the net is positive, therefore Q increases by 5 in interval 2. Combined change is Acc_1 + Acc_2 = 5, because accumulations are additive across intervals, therefore bookkeeping composes temporally when boundaries remain consistent.
+
+Example 5: Let In = 20, Out = 15, therefore Acc = 5. This implies that given any two terms, the third is determined because the identity constrains all three, therefore the bookkeeping system has no free parameters once boundaries and intervals are fixed.
+
+COUNTERFACTUAL:
+If the bookkeeping identity were absent, In, Out, and Acc could vary independently because no relation would constrain them, therefore maintaining a coherent view of stored quantity would be impossible because storage could change without any associated flow. If boundaries were specified inconsistently, In might count one region's inputs and Out another's outputs, therefore the identity would appear broken even when each measurement is internally correct. Without conservation, error detection would fail because mismatches would not indicate which measurement is erroneous, therefore higher-level reasoning could not establish stable accounting invariants.
+
+CONNECTIONS UPWARD:
+Higher layers require this bookkeeping identity because they track quantities across state transitions and reject inconsistent updates, therefore lacking this constraint they cannot maintain update coherence.
+
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Within a system, a quantity Q can be counted across an interval. Because bookkeeping applies to scalar-valued quantities, Q resides in a register. Three terms characterize the interval: In (the inflow), Out (the outflow), and Acc (the storage delta). Since all three describe the same interval and boundary, they satisfy an accounting constraint. The fundamental relation is:
+
+Acc = In − Out
+
+which rearranges to In = Out + Acc. Because rearrangement maintains equality, any term can be computed from the other two. The mechanism depends on boundary alignment: "inflow" and "outflow" must reference the same boundary and interval, because otherwise the measurements would be incommensurate and the identity would not apply. Unit consistency is also essential: Q must be measured identically across all terms, because unit mismatch makes subtraction undefined.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is satisfied, inconsistencies become localizable because any deviation among In, Out, and Acc indicates faulty measurement or boundary confusion, therefore the relation provides a consistency criterion. When In equals Out, Acc is zero because the difference vanishes, therefore stored Q remains unchanged. When In exceeds Out, Acc is positive because the surplus is positive, therefore storage grows. When Out exceeds In, Acc is negative because the deficit is negative, therefore storage shrinks. Consequently, internal storage evolution is predictable because the net flow determines accumulation, therefore linking successive intervals tracks Q over time.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 14 and Out = 9, therefore Acc = 5. Intervene by setting Out := 12 while In remains 14, therefore Acc becomes 2. Storage accumulates less because outflow increased, therefore the bookkeeping adjusts accordingly.
+
+Intervention example 2: Specify that Acc = 0 (steady storage) and In = 25. Since Acc = 0 implies In = Out, Out must be 25. Intervene by decreasing In := 17 while holding Acc = 0, therefore Out must become 17. If Out remains 25 when In is 17, the identity fails because In ≠ Out + Acc, therefore some constraint is violated (Acc is not zero, boundaries are mismatched, or values are mismeasured).
+
+Intervention example 3: Suppose Out = 6 and Acc = 4, therefore In = 10. Intervene by doubling Acc := 8 while Out stays at 6, therefore In must become 14. This shows that the identity propagates changes because altering one term necessitates adjustments in others, therefore the constraint maintains balance.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 7 and Out = 2, Acc = 5 because Acc = In − Out, therefore the system gains 5 units.
+
+Example 2: Given In = 10 and Acc = −4, Out = In − Acc = 10 − (−4) = 14, because rearranging produces Out = In − Acc, therefore outflow surpasses inflow.
+
+Example 3: Given Out = 11 and Acc = 0, In = Out + Acc = 11, because the identity enforces equality, therefore inflow matches outflow.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 5, Out_1 = 5, so Acc_1 = 0 because flows balance, therefore Q is constant in interval 1. Interval 2: In_2 = 5, Out_2 = 2, so Acc_2 = 3 because net is positive, therefore Q rises by 3 in interval 2. Total change is Acc_1 + Acc_2 = 3, because accumulations add, therefore bookkeeping chains across time with consistent boundaries.
+
+COUNTERFACTUAL:
+If the identity did not exist, In, Out, and Acc could be independent because no rule would link them, therefore tracking storage would be infeasible because storage could change arbitrarily. If boundaries were inconsistent, In could measure entries at one cut and Out at another, therefore the identity would seem invalid even when measurements are individually correct. Without conservation, diagnostics would break because discrepancies would not pinpoint errors, therefore subsequent layers could not enforce accounting coherence.
+
+CONNECTIONS UPWARD:
+The next layer needs this bookkeeping rule because it tracks quantities through state changes and detects impossible transitions, therefore without this identity it cannot maintain update consistency.
+
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system tracks a countable quantity Q over a specified interval. Since conservation governs bookkeeping quantities, Q is represented as a scalar register value. The interval is characterized by three terms: In (arrivals), Out (departures), and Acc (net storage change). Because these terms span identical intervals and boundaries, they obey a consistency relation. The bookkeeping rule is:
+
+Acc = In − Out
+
+which can be rewritten as In = Out + Acc. Because algebraic manipulation preserves relationships, isolating any term is straightforward given the others. Meaningful application requires boundary consistency: "arrivals" and "departures" must denote the same boundary and interval, because otherwise In and Out would measure different regions and the identity would be meaningless. Unit consistency is equally critical: Q must have identical units throughout, because incompatible units break arithmetic coherence.
+
+OBSERVABLE CONSEQUENCE:
+Given the identity, errors become detectable because discrepancies among In, Out, and Acc signal measurement issues or boundary misalignment, therefore the relation functions as verification. When In equals Out, Acc is zero because no net flow occurs, therefore stored quantity stays constant. When In surpasses Out, Acc is positive because the difference is positive, therefore storage increases. When Out surpasses In, Acc is negative because the difference is negative, therefore storage decreases. As a result, storage changes are predictable because net flow dictates accumulation, therefore iterating across intervals enables tracking Q over duration.
+
+INTERVENTION TEST:
+Intervention example 1: Start with In = 16 and Out = 10, therefore Acc = 6. Intervene by changing Out := 14 while In stays 16, therefore Acc becomes 2. The stored quantity grows less because departures rose, therefore the accounting reflects the change.
+
+Intervention example 2: Fix Acc = 0 (no storage change) and set In = 22. Because Acc = 0 requires In = Out, Out must be 22. Intervene by reducing In := 15 while maintaining Acc = 0, therefore Out must become 15. If Out is held at 22 when In becomes 15, the identity is violated because In ≠ Out + Acc, therefore at least one assumption is incorrect (Acc is nonzero, boundaries differ, or measurements are faulty).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 13 and Out = 8, Acc = 5 because Acc = In − Out, therefore storage rises by 5.
+
+Example 2: Given In = 9 and Acc = −5, Out = In − Acc = 9 − (−5) = 14, because rearrangement yields Out = In − Acc, therefore more leaves than enters.
+
+Example 3: Given Out = 6 and Acc = 0, In = Out + Acc = 6, because the identity demands equality, therefore entries match exits.
+
+Example 4: Link two intervals. Interval 1: In_1 = 12, Out_1 = 12, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 12, Out_2 = 7, so Acc_2 = 5 because net flow is positive, therefore Q grows by 5 in interval 2. Total change is Acc_1 + Acc_2 = 5, because accumulations sum, therefore bookkeeping extends across intervals when boundaries are consistent.
+
+Example 5: Given Out = 20 and In = 18, Acc = In − Out = −2. This shows negative accumulation because outflow exceeds inflow, therefore the stored quantity depletes by 2 units, which demonstrates how the identity captures both increases and decreases.
+
+COUNTERFACTUAL:
+If the bookkeeping identity were absent, In, Out, and Acc could vary without constraint because no relation would bind them, therefore maintaining storage records would be impossible because storage could shift without corresponding flows. If boundaries were defined non-uniformly, In might reference one cut and Out another, therefore the identity would seem broken even when individual measurements are accurate. Without conservation, error localization would fail because mismatches would not indicate the source of inconsistency, therefore higher layers could not establish robust accounting frameworks.
+
+CONNECTIONS UPWARD:
+Upper layers depend on this identity because they track quantities across updates and reject invalid transitions, therefore lacking this constraint they cannot enforce coherent state evolution.
+
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Consider a quantity Q that is countable within a system over an interval. Because Q is a bookkeeping quantity, it exists as a scalar value in a register. Three process terms apply: In (what enters), Out (what exits), and Acc (the change in storage). Since these terms reference the same interval and boundary, they must satisfy a balance relation. The accounting identity is:
+
+Acc = In − Out
+
+which rearranges to In = Out + Acc. Because equality is invariant under rearrangement, any term can be solved for given the other two. The mechanism is meaningful only when boundaries are uniformly defined: "entering" and "exiting" must apply to the same spatiotemporal boundary, because otherwise In and Out would measure incomparable quantities. Unit homogeneity is also required: Q must be measured in the same units for all terms, because mixing units makes subtraction invalid.
+
+OBSERVABLE CONSEQUENCE:
+When the identity holds, discrepancies are diagnosable because any inconsistency among In, Out, and Acc indicates measurement error or boundary mismatch, therefore the relation serves as a check. When In equals Out, Acc is zero because the difference is zero, therefore the stored quantity does not change. When In is greater than Out, Acc is positive because the net is positive, therefore storage increases. When Out is greater than In, Acc is negative because the net is negative, therefore storage decreases. Consequently, the mechanism predicts storage evolution because net flow determines accumulation, therefore successive intervals can be chained to track Q through time.
+
+INTERVENTION TEST:
+Intervention example 1: Suppose In = 18 and Out = 13, therefore Acc = 5. Intervene by setting Out := 16 while In remains 18, therefore Acc becomes 2. Storage grows less because exits increased, therefore the computation adapts to the intervention.
+
+Intervention example 2: Require Acc = 0 (stable storage) and set In = 30. Since Acc = 0 implies In = Out, Out must be 30. Intervene by lowering In := 21 while keeping Acc = 0, therefore Out must become 21. If Out stays at 30 when In is 21, the identity breaks because In ≠ Out + Acc, therefore some assumption is violated (Acc is not zero, boundaries are misaligned, or measurements are incorrect).
+
+Intervention example 3: Given In = 8 and Acc = 3, Out = In − Acc = 5. Intervene by changing Acc := 6 while In stays 8, therefore Out must become 2. This demonstrates that the identity constrains all three terms because changing one necessitates adjustments in others, therefore the relation maintains consistency.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Let In = 11 and Out = 6, Acc = 5 because Acc = In − Out, therefore the system accumulates 5 units.
+
+Example 2: Let In = 7 and Acc = −2, Out = In − Acc = 7 − (−2) = 9, because rearranging gives Out = In − Acc, therefore departures exceed arrivals.
+
+Example 3: Let Out = 10 and Acc = 0, In = Out + Acc = 10, because the identity enforces balance, therefore arrivals match departures.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 9, Out_1 = 9, so Acc_1 = 0 because flows are equal, therefore Q remains constant in interval 1. Interval 2: In_2 = 9, Out_2 = 5, so Acc_2 = 4 because net flow is positive, therefore Q increases by 4 in interval 2. Total change is Acc_1 + Acc_2 = 4, because accumulations are additive, therefore bookkeeping composes across time with consistent boundaries.
+
+COUNTERFACTUAL:
+If the identity did not hold, In, Out, and Acc could be independent because no constraint would relate them, therefore tracking stored quantities would be impossible because storage could vary arbitrarily. If boundaries were inconsistently defined, In could measure one region and Out another, therefore the identity would appear violated even when measurements are individually accurate. Without conservation, consistency checking would fail because discrepancies would not reveal which component is faulty, therefore later layers could not maintain stable accounting constraints.
+
+CONNECTIONS UPWARD:
+The subsequent layer requires this bookkeeping relation because it tracks quantities through state updates and identifies invalid transitions, therefore without this identity it cannot enforce consistent update accounting.
+
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system contains a quantity Q measurable over an interval. Since conservation pertains to bookkeeping, Q is stored as a scalar in a register. The interval involves three terms: In (inflow magnitude), Out (outflow magnitude), and Acc (storage delta). Because these terms describe the same interval and boundary, a consistency constraint links them. The foundational accounting rule is:
+
+Acc = In − Out
+
+which implies In = Out + Acc. Because algebraic transformations preserve equality, any term can be isolated when the others are known. This mechanism requires boundary alignment: "inflow" and "outflow" must reference identical boundaries and intervals, because otherwise the terms would measure different cuts and the identity would not apply. Unit consistency is also necessary: Q must have the same units across all terms, because unit heterogeneity invalidates arithmetic.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is valid, inconsistencies become traceable because mismatches among In, Out, and Acc signal errors or boundary problems, therefore the relation acts as a diagnostic. When In matches Out, Acc is zero because their difference is zero, therefore the stored quantity is stable. When In exceeds Out, Acc is positive because the net is positive, therefore storage grows. When Out exceeds In, Acc is negative because the net is negative, therefore storage shrinks. As a result, storage changes become predictable because net flow dictates accumulation, therefore chaining intervals enables Q tracking over extended periods.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 20 and Out = 14, therefore Acc = 6. Intervene by increasing Out := 18 while In stays 20, therefore Acc becomes 2. Storage accumulates less because outflow rose, therefore the identity reflects the new values.
+
+Intervention example 2: Set Acc = 0 (no net change) and In = 28. Because Acc = 0 necessitates In = Out, Out must be 28. Intervene by reducing In := 19 while maintaining Acc = 0, therefore Out must become 19. If Out remains 28 when In is 19, the identity is violated because In ≠ Out + Acc, therefore at least one assumption fails (Acc is nonzero, boundaries diverge, or measurements are wrong).
+
+Intervention example 3: Suppose Out = 12 and In = 15, therefore Acc = 3. Intervene by halving In := 7.5 while Out stays 12, therefore Acc becomes −4.5. This shows that the identity handles negative accumulation because storage decreases when outflow exceeds inflow, therefore the mechanism applies symmetrically to gains and losses.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 16 and Out = 9, Acc = 7 because Acc = In − Out, therefore storage increases by 7.
+
+Example 2: Given In = 12 and Acc = −6, Out = In − Acc = 12 − (−6) = 18, because rearranging yields Out = In − Acc, therefore outflow exceeds inflow.
+
+Example 3: Given Out = 8 and Acc = 0, In = Out + Acc = 8, because the identity requires balance, therefore inflow equals outflow.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 15, Out_1 = 15, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 15, Out_2 = 10, so Acc_2 = 5 because net flow is positive, therefore Q rises by 5 in interval 2. Total change is Acc_1 + Acc_2 = 5, because accumulations sum across intervals, therefore bookkeeping extends temporally when boundaries are consistent.
+
+COUNTERFACTUAL:
+If the identity were absent, In, Out, and Acc could vary freely because no relation would constrain them, therefore maintaining a coherent storage view would be impossible because storage could change without flow. If boundaries were non-uniform, In might count one cut and Out another, therefore the identity would seem broken even when measurements are internally valid. Without conservation, error detection would collapse because discrepancies would not indicate which element is faulty, therefore upper layers could not establish stable accounting invariants.
+
+CONNECTIONS UPWARD:
+Higher layers need this identity because they track quantities across state transitions and reject inconsistent updates, therefore lacking this constraint they cannot maintain update coherence.
+
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Within a system, a quantity Q can be counted over an interval. Because bookkeeping applies to scalar quantities, Q is represented in a register. The interval is characterized by three terms: In (entries), Out (exits), and Acc (net storage change). Since these terms span the same interval and boundary, they obey an accounting constraint. The central identity is:
+
+Acc = In − Out
+
+which can be rewritten as In = Out + Acc. Because equality is maintained under algebraic operations, solving for any term is possible given the others. The mechanism depends on consistent boundary specification: "entries" and "exits" must apply to the same boundary and interval, because otherwise In and Out would reference different cuts and the identity would fail. Unit consistency is equally essential: Q must use identical units throughout, because mixing units breaks arithmetic validity.
+
+OBSERVABLE CONSEQUENCE:
+Given the identity, errors become localizable because discrepancies among In, Out, and Acc indicate measurement problems or boundary misalignment, therefore the relation provides verification. When In equals Out, Acc is zero because no net flow exists, therefore stored quantity remains constant. When In is greater than Out, Acc is positive because the surplus is positive, therefore storage increases. When Out is greater than In, Acc is negative because the deficit is negative, therefore storage decreases. Consequently, storage evolution is predictable because net flow determines accumulation, therefore linking successive intervals tracks Q over time.
+
+INTERVENTION TEST:
+Intervention example 1: Start with In = 22 and Out = 16, therefore Acc = 6. Intervene by setting Out := 20 while In remains 22, therefore Acc becomes 2. Storage grows less because exits increased, therefore the bookkeeping updates accordingly.
+
+Intervention example 2: Specify Acc = 0 (steady state) and In = 35. Since Acc = 0 implies In = Out, Out must be 35. Intervene by decreasing In := 26 while holding Acc = 0, therefore Out must become 26. If Out stays at 35 when In is 26, the identity is violated because In ≠ Out + Acc, therefore some constraint is broken (Acc is nonzero, boundaries are mismatched, or values are mismeasured).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 14 and Out = 7, Acc = 7 because Acc = In − Out, therefore the system gains 7 units.
+
+Example 2: Given In = 10 and Acc = −3, Out = In − Acc = 10 − (−3) = 13, because rearrangement produces Out = In − Acc, therefore more exits than enters.
+
+Example 3: Given Out = 15 and Acc = 0, In = Out + Acc = 15, because the identity enforces equality, therefore entries match exits.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 20, Out_1 = 20, so Acc_1 = 0 because flows balance, therefore Q is stable in interval 1. Interval 2: In_2 = 20, Out_2 = 12, so Acc_2 = 8 because net is positive, therefore Q increases by 8 in interval 2. Total change is Acc_1 + Acc_2 = 8, because accumulations add, therefore bookkeeping chains across time with consistent boundaries.
+
+Example 5: Given In = 5, Out = 8, Acc = −3. This demonstrates negative accumulation because outflow surpasses inflow, therefore the stored quantity decreases by 3, which shows how the identity captures depletion as well as growth.
+
+COUNTERFACTUAL:
+If the identity did not exist, In, Out, and Acc could be independent because no rule would relate them, therefore tracking storage would be infeasible because storage could vary without corresponding flows. If boundaries were inconsistent, In could measure one region and Out another, therefore the identity would appear invalid even when measurements are individually correct. Without conservation, diagnostics would break because discrepancies would not pinpoint errors, therefore subsequent layers could not enforce accounting coherence.
+
+CONNECTIONS UPWARD:
+The next layer needs this bookkeeping rule because it tracks quantities through state changes and detects impossible transitions, therefore without this identity it cannot maintain update consistency.
+
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system tracks a countable quantity Q across a defined interval. Since conservation governs bookkeeping values, Q exists as a scalar in a register. Three process terms describe the interval: In (what arrives), Out (what departs), and Acc (the storage delta). Because these terms reference identical intervals and boundaries, they must satisfy a consistency relation. The fundamental rule is:
+
+Acc = In − Out
+
+which rearranges to In = Out + Acc. Because algebraic manipulation preserves relationships, any term can be isolated given the others. Meaningful application requires boundary uniformity: "arriving" and "departing" must denote the same boundary and interval, because otherwise In and Out would measure different regions and the identity would not hold. Unit homogeneity is also critical: Q must be measured in the same units for all terms, because unit mismatch renders arithmetic invalid.
+
+OBSERVABLE CONSEQUENCE:
+When the identity holds, measurement errors become detectable because inconsistencies among In, Out, and Acc signal problems or boundary confusion, therefore the relation functions as verification. When In equals Out, Acc is zero because the difference vanishes, therefore the stored quantity does not change. When In surpasses Out, Acc is positive because the net is positive, therefore storage rises. When Out surpasses In, Acc is negative because the net is negative, therefore storage falls. As a result, storage changes are predictable because net flow dictates accumulation, therefore iterating across intervals enables Q tracking over duration.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 25 and Out = 18, therefore Acc = 7. Intervene by changing Out := 23 while In stays 25, therefore Acc becomes 2. The stored quantity grows less because departures rose, therefore the accounting reflects the change.
+
+Intervention example 2: Fix Acc = 0 (no storage change) and set In = 40. Because Acc = 0 requires In = Out, Out must be 40. Intervene by reducing In := 30 while maintaining Acc = 0, therefore Out must become 30. If Out is held at 40 when In becomes 30, the identity fails because In ≠ Out + Acc, therefore at least one assumption is incorrect (Acc is nonzero, boundaries differ, or measurements are faulty).
+
+Intervention example 3: Suppose In = 10 and Out = 15, therefore Acc = −5. Intervene by increasing In := 20 while Out stays 15, therefore Acc becomes 5. This shows that the identity captures reversals because changing the net flow from negative to positive switches storage from depletion to accumulation, therefore the mechanism applies across all scenarios.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 17 and Out = 10, Acc = 7 because Acc = In − Out, therefore storage increases by 7.
+
+Example 2: Given In = 13 and Acc = −7, Out = In − Acc = 13 − (−7) = 20, because rearranging yields Out = In − Acc, therefore more leaves than enters.
+
+Example 3: Given Out = 9 and Acc = 0, In = Out + Acc = 9, because the identity demands equality, therefore arrivals match departures.
+
+Example 4: Link two intervals. Interval 1: In_1 = 18, Out_1 = 18, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 18, Out_2 = 11, so Acc_2 = 7 because net flow is positive, therefore Q grows by 7 in interval 2. Total change is Acc_1 + Acc_2 = 7, because accumulations sum, therefore bookkeeping extends across intervals when boundaries are consistent.
+
+COUNTERFACTUAL:
+If the bookkeeping identity were absent, In, Out, and Acc could vary without constraint because no relation would bind them, therefore maintaining storage records would be impossible because storage could shift without corresponding flows. If boundaries were defined non-uniformly, In might reference one cut and Out another, therefore the identity would seem broken even when individual measurements are accurate. Without conservation, error localization would fail because mismatches would not indicate the source of inconsistency, therefore higher layers could not establish robust accounting frameworks.
+
+CONNECTIONS UPWARD:
+Upper layers depend on this identity because they track quantities across updates and reject invalid transitions, therefore lacking this constraint they cannot enforce coherent state evolution.
+
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Consider a quantity Q that is countable within a system over an interval. Because Q represents a bookkeeping value, it is stored as a scalar in a register. The interval is described by three terms: In (inflow), Out (outflow), and Acc (change in storage). Since these terms apply to the same interval and boundary, a consistency constraint connects them. The accounting identity is:
+
+Acc = In − Out
+
+which can be rearranged to In = Out + Acc. Because equality is invariant under rearrangement, solving for any term is straightforward given the other two. The mechanism is meaningful only when boundaries are consistently defined: "inflow" and "outflow" must reference the same spatiotemporal boundary, because otherwise In and Out would measure incomparable quantities. Unit consistency is also required: Q must be measured in identical units for all terms, because mixing units makes subtraction undefined.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is satisfied, discrepancies are diagnosable because any mismatch among In, Out, and Acc indicates measurement error or boundary issues, therefore the relation serves as a check. When In equals Out, Acc is zero because the difference is zero, therefore the stored quantity remains stable. When In is greater than Out, Acc is positive because the net is positive, therefore storage increases. When Out is greater than In, Acc is negative because the net is negative, therefore storage decreases. Consequently, storage evolution becomes predictable because net flow determines accumulation, therefore successive intervals can be chained to track Q through time.
+
+INTERVENTION TEST:
+Intervention example 1: Suppose In = 28 and Out = 20, therefore Acc = 8. Intervene by setting Out := 25 while In remains 28, therefore Acc becomes 3. Storage grows less because exits increased, therefore the computation adapts to the intervention.
+
+Intervention example 2: Require Acc = 0 (stable storage) and set In = 45. Since Acc = 0 implies In = Out, Out must be 45. Intervene by lowering In := 33 while keeping Acc = 0, therefore Out must become 33. If Out stays at 45 when In is 33, the identity breaks because In ≠ Out + Acc, therefore some assumption is violated (Acc is not zero, boundaries are misaligned, or measurements are incorrect).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Let In = 19 and Out = 11, Acc = 8 because Acc = In − Out, therefore the system accumulates 8 units.
+
+Example 2: Let In = 14 and Acc = −5, Out = In − Acc = 14 − (−5) = 19, because rearranging gives Out = In − Acc, therefore departures exceed arrivals.
+
+Example 3: Let Out = 12 and Acc = 0, In = Out + Acc = 12, because the identity enforces balance, therefore arrivals match departures.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 16, Out_1 = 16, so Acc_1 = 0 because flows are equal, therefore Q remains constant in interval 1. Interval 2: In_2 = 16, Out_2 = 9, so Acc_2 = 7 because net flow is positive, therefore Q increases by 7 in interval 2. Total change is Acc_1 + Acc_2 = 7, because accumulations are additive, therefore bookkeeping composes across time with consistent boundaries.
+
+Example 5: Let In = 3, Out = 10, therefore Acc = −7. This negative accumulation occurs because outflow exceeds inflow, therefore the stored quantity depletes by 7 units, which illustrates how the identity handles both accumulation and depletion symmetrically.
+
+COUNTERFACTUAL:
+If the identity did not hold, In, Out, and Acc could be independent because no constraint would relate them, therefore tracking stored quantities would be impossible because storage could vary arbitrarily. If boundaries were inconsistently defined, In could measure one region and Out another, therefore the identity would appear violated even when measurements are individually accurate. Without conservation, consistency checking would fail because discrepancies would not reveal which component is faulty, therefore later layers could not maintain stable accounting constraints.
+
+CONNECTIONS UPWARD:
+The subsequent layer requires this bookkeeping relation because it tracks quantities through state updates and identifies invalid transitions, therefore without this identity it cannot enforce consistent update accounting.
+
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system contains a quantity Q measurable over an interval. Since conservation pertains to bookkeeping quantities, Q resides as a scalar in a register. Three terms characterize the interval: In (arrival magnitude), Out (departure magnitude), and Acc (storage delta). Because these terms describe the same interval and boundary, they satisfy an accounting constraint. The foundational rule is:
+
+Acc = In − Out
+
+which implies In = Out + Acc. Because algebraic transformations preserve equality, isolating any term is possible when the others are known. This mechanism requires boundary alignment: "arrival" and "departure" must reference identical boundaries and intervals, because otherwise the terms would measure different cuts and the identity would not apply. Unit consistency is also necessary: Q must have the same units across all terms, because unit heterogeneity invalidates arithmetic operations.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is valid, inconsistencies become traceable because mismatches among In, Out, and Acc signal errors or boundary problems, therefore the relation acts as a diagnostic tool. When In matches Out, Acc is zero because their difference is zero, therefore the stored quantity is unchanged. When In exceeds Out, Acc is positive because the net is positive, therefore storage grows. When Out exceeds In, Acc is negative because the net is negative, therefore storage shrinks. As a result, storage changes become predictable because net flow dictates accumulation, therefore chaining intervals enables Q tracking over extended periods.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 30 and Out = 22, therefore Acc = 8. Intervene by increasing Out := 27 while In stays 30, therefore Acc becomes 3. Storage accumulates less because outflow rose, therefore the identity reflects the new values.
+
+Intervention example 2: Set Acc = 0 (no net change) and In = 50. Because Acc = 0 necessitates In = Out, Out must be 50. Intervene by reducing In := 38 while maintaining Acc = 0, therefore Out must become 38. If Out remains 50 when In is 38, the identity is violated because In ≠ Out + Acc, therefore at least one assumption fails (Acc is nonzero, boundaries diverge, or measurements are wrong).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 21 and Out = 13, Acc = 8 because Acc = In − Out, therefore storage increases by 8.
+
+Example 2: Given In = 15 and Acc = −8, Out = In − Acc = 15 − (−8) = 23, because rearranging yields Out = In − Acc, therefore outflow exceeds inflow.
+
+Example 3: Given Out = 11 and Acc = 0, In = Out + Acc = 11, because the identity requires balance, therefore inflow equals outflow.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 25, Out_1 = 25, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 25, Out_2 = 17, so Acc_2 = 8 because net flow is positive, therefore Q rises by 8 in interval 2. Total change is Acc_1 + Acc_2 = 8, because accumulations sum across intervals, therefore bookkeeping extends temporally when boundaries are consistent.
+
+Example 5: Given In = 6, Out = 6, Acc = 0. This equilibrium case shows that when inflow precisely matches outflow, storage does not change because the net is zero, therefore the identity confirms steady-state conditions.
+
+COUNTERFACTUAL:
+If the identity were absent, In, Out, and Acc could vary freely because no relation would constrain them, therefore maintaining a coherent storage view would be impossible because storage could change without flow. If boundaries were non-uniform, In might count one cut and Out another, therefore the identity would seem broken even when measurements are internally valid. Without conservation, error detection would collapse because discrepancies would not indicate which element is faulty, therefore upper layers could not establish stable accounting invariants.
+
+CONNECTIONS UPWARD:
+Higher layers need this identity because they track quantities across state transitions and reject inconsistent updates, therefore lacking this constraint they cannot maintain update coherence.
+
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Within a system, a quantity Q can be counted over an interval. Because bookkeeping applies to scalar-valued quantities, Q is represented in a register. The interval is characterized by three terms: In (entries), Out (exits), and Acc (net storage change). Since these terms span the same interval and boundary, they obey a consistency relation. The central identity is:
+
+Acc = In − Out
+
+which can be rewritten as In = Out + Acc. Because equality is maintained under algebraic operations, solving for any term is straightforward given the others. The mechanism depends on consistent boundary specification: "entries" and "exits" must apply to the same boundary and interval, because otherwise In and Out would reference different cuts and the identity would fail. Unit consistency is equally essential: Q must use identical units throughout, because mixing units breaks arithmetic validity.
+
+OBSERVABLE CONSEQUENCE:
+Given the identity, errors become localizable because discrepancies among In, Out, and Acc indicate measurement problems or boundary misalignment, therefore the relation provides verification. When In equals Out, Acc is zero because no net flow exists, therefore stored quantity remains constant. When In is greater than Out, Acc is positive because the surplus is positive, therefore storage increases. When Out is greater than In, Acc is negative because the deficit is negative, therefore storage decreases. Consequently, storage evolution is predictable because net flow determines accumulation, therefore linking successive intervals tracks Q over time.
+
+INTERVENTION TEST:
+Intervention example 1: Start with In = 32 and Out = 24, therefore Acc = 8. Intervene by setting Out := 29 while In remains 32, therefore Acc becomes 3. Storage grows less because exits increased, therefore the bookkeeping updates accordingly.
+
+Intervention example 2: Specify Acc = 0 (steady state) and In = 55. Since Acc = 0 implies In = Out, Out must be 55. Intervene by decreasing In := 42 while holding Acc = 0, therefore Out must become 42. If Out stays at 55 when In is 42, the identity is violated because In ≠ Out + Acc, therefore some constraint is broken (Acc is nonzero, boundaries are mismatched, or values are mismeasured).
+
+Intervention example 3: Given Out = 18 and Acc = −3, In = Out + Acc = 15. Intervene by setting Acc := 2 while Out stays 18, therefore In must become 20. This demonstrates that the identity propagates changes because altering one term requires corresponding adjustments in others, therefore the relation enforces mutual consistency.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 23 and Out = 14, Acc = 9 because Acc = In − Out, therefore the system gains 9 units.
+
+Example 2: Given In = 16 and Acc = −6, Out = In − Acc = 16 − (−6) = 22, because rearrangement produces Out = In − Acc, therefore more exits than enters.
+
+Example 3: Given Out = 13 and Acc = 0, In = Out + Acc = 13, because the identity enforces equality, therefore entries match exits.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 30, Out_1 = 30, so Acc_1 = 0 because flows balance, therefore Q is stable in interval 1. Interval 2: In_2 = 30, Out_2 = 20, so Acc_2 = 10 because net is positive, therefore Q increases by 10 in interval 2. Total change is Acc_1 + Acc_2 = 10, because accumulations add, therefore bookkeeping chains across time with consistent boundaries.
+
+COUNTERFACTUAL:
+If the identity did not exist, In, Out, and Acc could be independent because no rule would relate them, therefore tracking storage would be infeasible because storage could vary without corresponding flows. If boundaries were inconsistent, In could measure one region and Out another, therefore the identity would appear invalid even when measurements are individually correct. Without conservation, diagnostics would break because discrepancies would not pinpoint errors, therefore subsequent layers could not enforce accounting coherence.
+
+CONNECTIONS UPWARD:
+The next layer needs this bookkeeping rule because it tracks quantities through state changes and detects impossible transitions, therefore without this identity it cannot maintain update consistency.
+
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system tracks a countable quantity Q across a defined interval. Since conservation governs bookkeeping values, Q exists as a scalar in a register. Three process terms describe the interval: In (what arrives), Out (what departs), and Acc (the storage delta). Because these terms reference identical intervals and boundaries, they must satisfy a balance relation. The fundamental rule is:
+
+Acc = In − Out
+
+which rearranges to In = Out + Acc. Because algebraic manipulation preserves relationships, any term can be isolated given the others. Meaningful application requires boundary uniformity: "arriving" and "departing" must denote the same boundary and interval, because otherwise In and Out would measure different regions and the identity would not hold. Unit homogeneity is also critical: Q must be measured in the same units for all terms, because unit mismatch renders arithmetic invalid.
+
+OBSERVABLE CONSEQUENCE:
+When the identity holds, measurement errors become detectable because inconsistencies among In, Out, and Acc signal problems or boundary confusion, therefore the relation functions as verification. When In equals Out, Acc is zero because the difference vanishes, therefore the stored quantity does not change. When In surpasses Out, Acc is positive because the net is positive, therefore storage rises. When Out surpasses In, Acc is negative because the net is negative, therefore storage falls. As a result, storage changes are predictable because net flow dictates accumulation, therefore iterating across intervals enables Q tracking over duration.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 35 and Out = 26, therefore Acc = 9. Intervene by changing Out := 32 while In stays 35, therefore Acc becomes 3. The stored quantity grows less because departures rose, therefore the accounting reflects the change.
+
+Intervention example 2: Fix Acc = 0 (no storage change) and set In = 60. Because Acc = 0 requires In = Out, Out must be 60. Intervene by reducing In := 48 while maintaining Acc = 0, therefore Out must become 48. If Out is held at 60 when In becomes 48, the identity fails because In ≠ Out + Acc, therefore at least one assumption is incorrect (Acc is nonzero, boundaries differ, or measurements are faulty).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 26 and Out = 16, Acc = 10 because Acc = In − Out, therefore storage increases by 10.
+
+Example 2: Given In = 18 and Acc = −9, Out = In − Acc = 18 − (−9) = 27, because rearranging yields Out = In − Acc, therefore more leaves than enters.
+
+Example 3: Given Out = 14 and Acc = 0, In = Out + Acc = 14, because the identity demands equality, therefore arrivals match departures.
+
+Example 4: Link two intervals. Interval 1: In_1 = 22, Out_1 = 22, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 22, Out_2 = 13, so Acc_2 = 9 because net flow is positive, therefore Q grows by 9 in interval 2. Total change is Acc_1 + Acc_2 = 9, because accumulations sum, therefore bookkeeping extends across intervals when boundaries are consistent.
+
+Example 5: Given In = 40, Out = 45, Acc = −5. This illustrates negative accumulation because departures exceed arrivals, therefore the stored quantity decreases by 5 units, which shows that the identity applies equally to gains and losses.
+
+Example 6: Given Acc = 12 and Out = 8, In = Out + Acc = 20. This demonstrates solving for In because the identity can be rearranged to isolate any term, therefore given any two quantities the third is uniquely determined.
+
+COUNTERFACTUAL:
+If the bookkeeping identity were absent, In, Out, and Acc could vary without constraint because no relation would bind them, therefore maintaining storage records would be impossible because storage could shift without corresponding flows. If boundaries were defined non-uniformly, In might reference one cut and Out another, therefore the identity would seem broken even when individual measurements are accurate. Without conservation, error localization would fail because mismatches would not indicate the source of inconsistency, therefore higher layers could not establish robust accounting frameworks.
+
+CONNECTIONS UPWARD:
+Upper layers depend on this identity because they track quantities across updates and reject invalid transitions, therefore lacking this constraint they cannot enforce coherent state evolution.
+
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Consider a quantity Q that is countable within a system over an interval. Because Q represents a bookkeeping value, it is stored as a scalar in a register. The interval is described by three terms: In (inflow), Out (outflow), and Acc (change in storage). Since these terms apply to the same interval and boundary, a consistency constraint connects them. The accounting identity is:
+
+Acc = In − Out
+
+which can be rearranged to In = Out + Acc. Because equality is invariant under rearrangement, solving for any term is straightforward given the other two. The mechanism is meaningful only when boundaries are consistently defined: "inflow" and "outflow" must reference the same spatiotemporal boundary, because otherwise In and Out would measure incomparable quantities. Unit consistency is also required: Q must be measured in identical units for all terms, because mixing units makes subtraction undefined.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is satisfied, discrepancies are diagnosable because any mismatch among In, Out, and Acc indicates measurement error or boundary issues, therefore the relation serves as a check. When In equals Out, Acc is zero because the difference is zero, therefore the stored quantity remains stable. When In is greater than Out, Acc is positive because the net is positive, therefore storage increases. When Out is greater than In, Acc is negative because the net is negative, therefore storage decreases. Consequently, storage evolution becomes predictable because net flow determines accumulation, therefore successive intervals can be chained to track Q through time.
+
+INTERVENTION TEST:
+Intervention example 1: Suppose In = 38 and Out = 28, therefore Acc = 10. Intervene by setting Out := 35 while In remains 38, therefore Acc becomes 3. Storage grows less because exits increased, therefore the computation adapts to the intervention.
+
+Intervention example 2: Require Acc = 0 (stable storage) and set In = 65. Since Acc = 0 implies In = Out, Out must be 65. Intervene by lowering In := 52 while keeping Acc = 0, therefore Out must become 52. If Out stays at 65 when In is 52, the identity breaks because In ≠ Out + Acc, therefore some assumption is violated (Acc is not zero, boundaries are misaligned, or measurements are incorrect).
+
+Intervention example 3: Suppose In = 12 and Acc = 7, therefore Out = 5. Intervene by tripling Acc := 21 while In stays 12, therefore Out must become −9. This shows that the identity can produce negative outflow values because mathematically the relation always holds, therefore physical interpretation must separately validate whether negative values are meaningful in context.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Let In = 28 and Out = 17, Acc = 11 because Acc = In − Out, therefore the system accumulates 11 units.
+
+Example 2: Let In = 20 and Acc = −10, Out = In − Acc = 20 − (−10) = 30, because rearranging gives Out = In − Acc, therefore departures exceed arrivals.
+
+Example 3: Let Out = 16 and Acc = 0, In = Out + Acc = 16, because the identity enforces balance, therefore arrivals match departures.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 24, Out_1 = 24, so Acc_1 = 0 because flows are equal, therefore Q remains constant in interval 1. Interval 2: In_2 = 24, Out_2 = 15, so Acc_2 = 9 because net flow is positive, therefore Q increases by 9 in interval 2. Total change is Acc_1 + Acc_2 = 9, because accumulations are additive, therefore bookkeeping composes across time with consistent boundaries.
+
+COUNTERFACTUAL:
+If the identity did not hold, In, Out, and Acc could be independent because no constraint would relate them, therefore tracking stored quantities would be impossible because storage could vary arbitrarily. If boundaries were inconsistently defined, In could measure one region and Out another, therefore the identity would appear violated even when measurements are individually accurate. Without conservation, consistency checking would fail because discrepancies would not reveal which component is faulty, therefore later layers could not maintain stable accounting constraints.
+
+CONNECTIONS UPWARD:
+The subsequent layer requires this bookkeeping relation because it tracks quantities through state updates and identifies invalid transitions, therefore without this identity it cannot enforce consistent update accounting.
+
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A system contains a quantity Q measurable over an interval. Since conservation pertains to bookkeeping quantities, Q resides as a scalar in a register. Three terms characterize the interval: In (arrival magnitude), Out (departure magnitude), and Acc (storage delta). Because these terms describe the same interval and boundary, they satisfy an accounting constraint. The foundational rule is:
+
+Acc = In − Out
+
+which implies In = Out + Acc. Because algebraic transformations preserve equality, isolating any term is possible when the others are known. This mechanism requires boundary alignment: "arrival" and "departure" must reference identical boundaries and intervals, because otherwise the terms would measure different cuts and the identity would not apply. Unit consistency is also necessary: Q must have the same units across all terms, because unit heterogeneity invalidates arithmetic operations.
+
+OBSERVABLE CONSEQUENCE:
+When the identity is valid, inconsistencies become traceable because mismatches among In, Out, and Acc signal errors or boundary problems, therefore the relation acts as a diagnostic tool. When In matches Out, Acc is zero because their difference is zero, therefore the stored quantity is unchanged. When In exceeds Out, Acc is positive because the net is positive, therefore storage grows. When Out exceeds In, Acc is negative because the net is negative, therefore storage shrinks. As a result, storage changes become predictable because net flow dictates accumulation, therefore chaining intervals enables Q tracking over extended periods.
+
+INTERVENTION TEST:
+Intervention example 1: Begin with In = 40 and Out = 30, therefore Acc = 10. Intervene by increasing Out := 37 while In stays 40, therefore Acc becomes 3. Storage accumulates less because outflow rose, therefore the identity reflects the new values.
+
+Intervention example 2: Set Acc = 0 (no net change) and In = 70. Because Acc = 0 necessitates In = Out, Out must be 70. Intervene by reducing In := 56 while maintaining Acc = 0, therefore Out must become 56. If Out remains 70 when In is 56, the identity is violated because In ≠ Out + Acc, therefore at least one assumption fails (Acc is nonzero, boundaries diverge, or measurements are wrong).
+
+Intervention example 3: Suppose Out = 25 and In = 20, therefore Acc = −5. Intervene by decreasing Out := 15 while In stays 20, therefore Acc becomes 5. This reversal shows that the identity handles transitions from depletion to accumulation because changing the relative magnitudes of In and Out switches the sign of Acc, therefore the mechanism applies across all flow regimes.
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 31 and Out = 19, Acc = 12 because Acc = In − Out, therefore storage increases by 12.
+
+Example 2: Given In = 22 and Acc = −11, Out = In − Acc = 22 − (−11) = 33, because rearranging yields Out = In − Acc, therefore outflow exceeds inflow.
+
+Example 3: Given Out = 17 and Acc = 0, In = Out + Acc = 17, because the identity requires balance, therefore inflow equals outflow.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 28, Out_1 = 28, so Acc_1 = 0 because net flow is zero, therefore Q is unchanged in interval 1. Interval 2: In_2 = 28, Out_2 = 19, so Acc_2 = 9 because net flow is positive, therefore Q rises by 9 in interval 2. Total change is Acc_1 + Acc_2 = 9, because accumulations sum across intervals, therefore bookkeeping extends temporally when boundaries are consistent.
+
+COUNTERFACTUAL:
+If the identity were absent, In, Out, and Acc could vary freely because no relation would constrain them, therefore maintaining a coherent storage view would be impossible because storage could change without flow. If boundaries were non-uniform, In might count one cut and Out another, therefore the identity would seem broken even when measurements are internally valid. Without conservation, error detection would collapse because discrepancies would not indicate which element is faulty, therefore upper layers could not establish stable accounting invariants.
+
+CONNECTIONS UPWARD:
+Higher layers need this identity because they track quantities across state transitions and reject inconsistent updates, therefore lacking this constraint they cannot maintain update coherence.
+
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+CONCEPT: L0.9 — Conservation (input = output + accumulation)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Within a system, a quantity Q can be counted over an interval. Because bookkeeping applies to scalar-valued quantities, Q is represented in a register. The interval is characterized by three terms: In (entries), Out (exits), and Acc (net storage change). Since these terms span the same interval and boundary, they obey a consistency relation. The central identity is:
+
+Acc = In − Out
+
+which can be rewritten as In = Out + Acc. Because equality is maintained under algebraic operations, solving for any term is straightforward given the others. The mechanism depends on consistent boundary specification: "entries" and "exits" must apply to the same boundary and interval, because otherwise In and Out would reference different cuts and the identity would fail. Unit consistency is equally essential: Q must use identical units throughout, because mixing units breaks arithmetic validity.
+
+OBSERVABLE CONSEQUENCE:
+Given the identity, errors become localizable because discrepancies among In, Out, and Acc indicate measurement problems or boundary misalignment, therefore the relation provides verification. When In equals Out, Acc is zero because no net flow exists, therefore stored quantity remains constant. When In is greater than Out, Acc is positive because the surplus is positive, therefore storage increases. When Out is greater than In, Acc is negative because the deficit is negative, therefore storage decreases. Consequently, storage evolution is predictable because net flow determines accumulation, therefore linking successive intervals tracks Q over time.
+
+INTERVENTION TEST:
+Intervention example 1: Start with In = 42 and Out = 32, therefore Acc = 10. Intervene by setting Out := 39 while In remains 42, therefore Acc becomes 3. Storage grows less because exits increased, therefore the bookkeeping updates accordingly.
+
+Intervention example 2: Specify Acc = 0 (steady state) and In = 75. Since Acc = 0 implies In = Out, Out must be 75. Intervene by decreasing In := 60 while holding Acc = 0, therefore Out must become 60. If Out stays at 75 when In is 60, the identity is violated because In ≠ Out + Acc, therefore some constraint is broken (Acc is nonzero, boundaries are mismatched, or values are mismeasured).
+
+THIS IS CALLED: Conservation (input = output + accumulation)
+
+WORKED EXAMPLES:
+Example 1: Given In = 34 and Out = 21, Acc = 13 because Acc = In − Out, therefore the system gains 13 units.
+
+Example 2: Given In = 24 and Acc = −12, Out = In − Acc = 24 − (−12) = 36, because rearrangement produces Out = In − Acc, therefore more exits than enters.
+
+Example 3: Given Out = 19 and Acc = 0, In = Out + Acc = 19, because the identity enforces equality, therefore entries match exits.
+
+Example 4: Chain two intervals. Interval 1: In_1 = 32, Out_1 = 32, so Acc_1 = 0 because flows balance, therefore Q is stable in interval 1. Interval 2: In_2 = 32, Out_2 = 22, so Acc_2 = 10 because net is positive, therefore Q increases by 10 in interval 2. Total change is Acc_1 + Acc_2 = 10, because accumulations add, therefore bookkeeping chains across time with consistent boundaries.
+
+Example 5: Given In = 50, Out = 50, Acc = 0. This balanced scenario demonstrates that when inflow precisely equals outflow, accumulation is zero because the net flow vanishes, therefore the stored quantity remains at its initial level throughout the interval.
+
+Example 6: Given Out = 15, Acc = −8, In = Out + Acc = 7. This shows negative accumulation resolved backward because given Out and Acc the identity determines In, therefore the bookkeeping constraint works in all algebraic directions.
+
+COUNTERFACTUAL:
+If the identity did not exist, In, Out, and Acc could be independent because no rule would relate them, therefore tracking storage would be infeasible because storage could vary without corresponding flows. If boundaries were inconsistent, In could measure one region and Out another, therefore the identity would appear invalid even when measurements are individually correct. Without conservation, diagnostics would break because discrepancies would not pinpoint errors, therefore subsequent layers could not enforce accounting coherence.
+
+CONNECTIONS UPWARD:
+The next layer needs this bookkeeping rule because it tracks quantities through state changes and detects impossible transitions, therefore without this identity it cannot maintain update consistency.
+
+===== END VARIANT_15 =====

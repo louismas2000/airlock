@@ -1,0 +1,613 @@
+===== VARIANT_01 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two distinct comparison operations exist for relating quantities. The equality operation tests whether two expressions hold identical values. Given expressions M and N, the equality M = N holds precisely when M − N evaluates to zero. This creates a bidirectional dependency: because M is known, N is fully determined, and conversely because N is known, M is fully determined. Each equality statement reduces the independent information in a system.
+
+The inequality operation establishes an ordering relationship between distinct values. When M − N produces a positive result, this implies M > N. When M − N produces a negative result, this implies M < N. Inequality creates asymmetric constraints: knowing M > N provides an upper bound on N given M, which causes different information propagation than equality. The transitivity property ensures that comparisons compose: given M > N and N > K, it follows that M > K without requiring direct evaluation of M and K.
+
+OBSERVABLE CONSEQUENCE:
+Equality constraints reduce the dimensionality of solution spaces. Each equality added to a system removes one degree of freedom, therefore a system with K variables and K independent equalities converges to at most one solution point. Inequality constraints define feasible regions rather than exact values. Consequently, variables subject only to inequalities can assume any value within permitted bounds. Violating an inequality by crossing a threshold triggers invalidity: if M drops below N when M > N is required, the constraint fails, which produces an inconsistent state.
+
+INTERVENTION TEST:
+Intervention example 1: Define a system by P + Q = 15. Set P = 4. Because the equality must hold, Q becomes 11. Intervene by changing P to 8. This necessitates Q = 7. The equality forces coordination between variables; Q cannot remain unchanged when P shifts, since that would break the sum constraint.
+
+Intervention example 2: Define a system by R > 12. Set R = 15. The state is valid. Intervene by reducing R to 12.5. The state remains valid. Intervene by reducing R to 11. The state becomes invalid because R no longer exceeds 12. This demonstrates that inequality permits a range of acceptable values, unlike the single point required by equality.
+
+Intervention example 3: Define S ≥ T and T = 6. Set S = 6. The state is valid. Intervene to increase T to 7. This forces S ≥ 7, therefore S must change if it remains at 6. The inequality creates a dependent bound that propagates changes.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Value propagation through equality. Given D = E and E = F − 3. Since D and E are identical, D replaces E in the second statement, which gives D = F − 3. If F = 10, then D must be 7. Equality enables substitution, which allows value propagation through chains.
+
+Example 2: Interval construction from inequalities. Given V > 5 and V < 20. The variable V must lie in the interval (5, 20). If W = V + 3, then W lies in (8, 23). The inequality bounds transform with the variable, consequently constraining derived quantities.
+
+Example 3: Inconsistency detection. Given G > H and H > J and J > G. By transitivity, G > H and H > J implies G > J. But J > G contradicts G > J, therefore the three inequalities cannot simultaneously hold. The system is inconsistent.
+
+Example 4: Combining equality and inequality. Given X = Y + 2 and Y > 3. Since Y exceeds 3, it follows that X exceeds 5 because X is exactly 2 greater than Y. The equality converts the inequality on Y into an inequality on X.
+
+COUNTERFACTUAL:
+If equality did not support mutual replacement (knowing A = B but being unable to substitute A for B), then solving would be impossible because relationships could not be combined. If inequality lacked the transitivity property (A > B and B > C not implying A > C), then ordering more than two elements would be impossible, which would prevent constructing consistent rankings across multiple comparisons.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning requires these operations because constraint satisfaction demands mechanisms to express both exact requirements and permissible ranges. Without equality, expressing that two quantities must match is impossible. Without inequality, defining boundaries and thresholds that separate valid from invalid states cannot occur. These mechanisms enable the construction of systems where some variables are tightly coupled and others vary within bounds.
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison mechanisms establish relationships between numerical expressions. Equality testing determines whether two expressions A and B yield the same value. The test succeeds when A − B = 0, which creates a symmetric constraint: because A is constrained by B, and B is constrained by A, neither can vary independently. This mutual determination propagates through systems: changing one side necessitates changing the other to preserve the relationship.
+
+Inequality testing determines relative magnitude without requiring identical values. The expression A − B > 0 establishes A > B, while A − B < 0 establishes A < B. These create one-sided bounds rather than fixed points. The transitivity mechanism enables chain reasoning: if A > B and B > C, then A > C follows without computing A − C directly. Consequently, a long chain of inequalities can be collapsed into a single ordering relationship.
+
+OBSERVABLE CONSEQUENCE:
+When an equality enters a system, the number of independent variables decreases. Each additional equality removes one dimension of variability, therefore accumulating equalities restricts the solution space toward a unique point. When an inequality enters a system, it partitions the space into permissible and forbidden regions. Variables can move freely within the permissible region, which produces flexible rather than rigid behavior. Crossing the boundary defined by an inequality triggers a transition from valid to invalid, which makes the boundary a critical threshold.
+
+INTERVENTION TEST:
+Intervention example 1: System constrained by L + M = 20. Set L = 7. The equality necessitates M = 13. Intervene to increase L to 10. M must decrease to 10 because the sum must remain 20. The equality forces anti-correlation in this form: increasing one side leads to decreasing the other side.
+
+Intervention example 2: System constrained by N ≤ 8. Set N = 5. The state is valid. Intervene to change N to 8. The state remains valid because the boundary is inclusive. Intervene to change N to 8.1. The state becomes invalid because N exceeds the upper bound. The inequality defines a threshold at 8 that separates validity from invalidity.
+
+Intervention example 3: System with constraints U = V and V = W. Set U = 12. This implies V = 12 because U = V. This implies W = 12 because V = W. Intervene to change W to 15. The constraint V = W forces V to 15, which then forces U to 15. Changes propagate through equality chains in both directions.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution through equality chains. Given J = K + 5 and K = 2L. Since K equals 2L, substitute to get J = 2L + 5. If L = 3, then J = 11. The equality enables eliminating intermediate variables, consequently expressing relationships directly.
+
+Example 2: Bound propagation. Given X > 10 and Y = X − 3. Since X exceeds 10, it follows that Y exceeds 7 because Y is exactly 3 less than X. The inequality on X implies an inequality on Y through the equality relationship.
+
+Example 3: Contradiction via circular inequality. Given P > Q, Q > R, R > P. Transitivity gives P > Q and Q > R therefore P > R. But R > P is given, which contradicts P > R. No assignment of values can satisfy all three inequalities simultaneously, therefore the system is inconsistent.
+
+Example 4: Range determination. Given A < 50 and A > 30. The variable A must lie between 30 and 50. If B = A/2, then B must lie between 15 and 25 because the bounds scale with the division operation.
+
+COUNTERFACTUAL:
+If equality did not permit substitution (A = B but A cannot replace B in expressions), then simplification would be impossible because known identities could not be exploited. If inequality lacked transitivity (A > B and B > C not implying A > C), then constructing orderings of multiple elements would fail because pairwise comparisons could not combine into global relationships.
+
+CONNECTIONS UPWARD:
+Advanced reasoning structures require these mechanisms because building solvable systems requires expressing both fixed relationships and flexible constraints. Without equality, specifying that two computations must yield identical results is impossible. Without inequality, partitioning the space of possibilities into acceptable and unacceptable regions cannot occur, which prevents optimization and constraint satisfaction.
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+A comparison evaluates the relationship between two quantities or computed expressions. The equality mechanism determines whether values are identical. For quantities X and Y, the relation X = Y holds when X − Y equals zero. This establishes bidirectional dependence: given X, the value of Y is determined, and given Y, the value of X is determined. Therefore each equality acts as a binding constraint that couples variables together.
+
+The inequality mechanism determines relative ordering. When X − Y > 0, the relation X > Y holds. When X − Y < 0, the relation X < Y holds. Unlike equality, inequality specifies a direction without pinning to a specific value. The transitivity rule ensures composability: if X > Y and Y > Z, then X > Z necessarily follows. This allows indirect comparison, which produces ordering across chains without evaluating all pairs directly.
+
+OBSERVABLE CONSEQUENCE:
+Introducing an equality reduces system flexibility. Because each equality eliminates one independent variable, accumulating N equalities in an N-variable system produces at most one solution. The solution space collapses from a high-dimensional region to a single point. Introducing an inequality carves out a subregion without forcing a specific value. Variables remain free to vary within bounds, consequently the solution space remains multi-dimensional but restricted. When a variable crosses an inequality boundary, the system transitions from valid to invalid, which makes boundaries critical dividing surfaces.
+
+INTERVENTION TEST:
+Intervention example 1: System defined by H − K = 0. Set H = 9. Because the difference must be zero, K = 9. Intervene to change H to 14. K must change to 14 to maintain the equality. The constraint prevents independent variation; both variables must move together.
+
+Intervention example 2: System defined by T ≥ 20. Set T = 25. The constraint is satisfied. Intervene to reduce T to 20. The constraint remains satisfied because the bound is inclusive. Intervene to reduce T to 19. The constraint is violated. The inequality allows downward variation only until the threshold is reached.
+
+Intervention example 3: System with C = D and D = E. Set C = 8. This implies D = 8, which implies E = 8. Intervene to change E to 11. This forces D = 11 through the second equality, which then forces C = 11 through the first equality. Changes propagate through equality chains.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Chain substitution. Given F = G and G = 2H + 1. Since F and G are equal, F can replace G, which yields F = 2H + 1. If H = 4, then F = 9. Equality enables collapsing chains into direct relationships.
+
+Example 2: Bound transformation. Given S < 100 and T = S + 10. Since S is less than 100, T must be less than 110 because T exceeds S by exactly 10. The inequality bound propagates through the arithmetic relationship.
+
+Example 3: Detecting circular contradiction. Given A > B, B > C, C > A. From A > B and B > C, transitivity gives A > C. This contradicts C > A, therefore no values exist that satisfy all three inequalities. The system is inconsistent.
+
+Example 4: Interval intersection. Given M > 5 and M < 12. The variable M must lie in (5, 12). If N = 3M, then N must lie in (15, 36) because each bound scales by 3. Multiple inequalities combine to define ranges.
+
+Example 5: Equality and inequality interaction. Given P = Q + 7 and Q ≥ 3. Since Q is at least 3, P must be at least 10 because P is exactly 7 greater than Q. The equality converts the inequality from one variable to another.
+
+COUNTERFACTUAL:
+If equality did not support bidirectional substitution (A = B but A cannot be used in place of B), then deriving relationships would be impossible because the identity of values could not be exploited. If inequality lacked transitivity (A > B and B > C not guaranteeing A > C), then ordering sets of more than two elements would fail because pairwise relationships would not compose.
+
+CONNECTIONS UPWARD:
+Subsequent layers depend on these mechanisms because formulating constraints requires expressing both exact matches and directional bounds. Without equality, requiring two quantities to remain synchronized is impossible. Without inequality, specifying that one quantity must exceed or fall below another cannot occur, which prevents defining feasible regions and optimization criteria.
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two fundamental comparison operations relate numerical quantities. The equality operation checks for identical values. Given quantities R and S, the statement R = S is verified by computing R − S and confirming the result is zero. This creates symmetric dependence: because R determines S and S determines R, the two variables are locked together. Changing one necessitates changing the other to preserve the relationship.
+
+The inequality operation establishes ordering without requiring identity. When R − S > 0, this produces the relation R > S. When R − S < 0, this produces the relation R < S. Inequality imposes directional constraints: an upper bound or a lower bound rather than an exact value. Transitivity enables composition: given R > S and S > T, it follows that R > T. Consequently, chains of inequalities collapse into direct orderings without examining intermediate steps.
+
+OBSERVABLE CONSEQUENCE:
+Equality constraints decrease the dimension of solution spaces. Each equality added to a system removes one degree of freedom, which causes the set of possible solutions to shrink. A system with K variables and K independent equalities has at most one solution. Inequality constraints partition space into allowed and forbidden regions. Variables can take any value within allowed regions, therefore inequalities preserve flexibility while imposing limits. Violating an inequality by crossing a threshold boundary triggers a state transition from valid to invalid.
+
+INTERVENTION TEST:
+Intervention example 1: System constrained by W + Z = 30. Set W = 12. The equality necessitates Z = 18. Intervene to change W to 20. Z must become 10 because the sum must remain 30. The equality couples the variables such that changes in one produce inverse changes in the other.
+
+Intervention example 2: System constrained by B > 7. Set B = 10. The constraint is satisfied. Intervene to decrease B to 7.5. The constraint remains satisfied. Intervene to decrease B to 6. The constraint is violated because B no longer exceeds 7. The inequality permits variation above the threshold but not below it.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution mechanics. Given I = J and J = K/2. Since I and J have the same value, I can replace J in the second equation, which yields I = K/2. If K = 16, then I = 8. Equality enables variable elimination through substitution.
+
+Example 2: Scaling inequalities. Given X > 8 and Y = 4X. Since X exceeds 8, Y exceeds 32 because Y is exactly four times X. The inequality propagates through the multiplicative relationship, consequently bounding Y.
+
+Example 3: Inconsistency from contradictory inequalities. Given U > V and V > W and W > U. Transitivity gives U > V and V > W therefore U > W. But W > U is also given, which contradicts U > W. No assignment satisfies all three constraints simultaneously, therefore the system is inconsistent.
+
+Example 4: Combining bounds. Given G < 25 and G > 10. The variable G must lie in the interval (10, 25). If H = G − 5, then H lies in (5, 20). The interval bounds shift with arithmetic operations.
+
+Example 5: Mixed equality and inequality. Given A = 2B and B < 15. Since B is less than 15, A is less than 30 because A is exactly twice B. The equality converts the inequality from B to A.
+
+Example 6: Equality chain. Given M = N and N = P and P = Q. By repeated substitution, M = Q. If Q = 7, then M = 7 because the equality chain transmits the value through all intermediate variables.
+
+COUNTERFACTUAL:
+If equality did not allow mutual substitution (A = B but using A in place of B is forbidden), then simplification would be impossible because identities could not be leveraged to eliminate variables. If inequality did not possess transitivity (A > B and B > C not implying A > C), then constructing consistent orderings would fail because pairwise comparisons could not extend to global rankings.
+
+CONNECTIONS UPWARD:
+Higher reasoning layers require these mechanisms because solving systems demands expressing both rigid constraints and flexible bounds. Without equality, asserting that two expressions must evaluate to the same value is impossible. Without inequality, defining thresholds and ranges that separate permissible from impermissible states cannot occur, which prevents constraint-based reasoning.
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison operations establish mathematical relationships between expressions. An equality test determines whether two quantities have the same value. For expressions A and B, the equality A = B holds when A − B = 0. This creates a two-way constraint: because A is determined by B, and B is determined by A, neither variable is independent. Each equality statement reduces the number of free variables in a system.
+
+An inequality test determines relative magnitude. The expression A − B > 0 establishes A > B. The expression A − B < 0 establishes A < B. Inequality creates asymmetric constraints that bound variables rather than fixing them. The transitivity property is essential: if A > B and B > C, then A > C necessarily follows. This enables propagating orderings through chains, which allows comparing elements that are not directly evaluated against each other.
+
+OBSERVABLE CONSEQUENCE:
+Each equality added to a system removes one dimension from the solution space. Consequently, N independent equalities in an N-variable system reduce the solution set to at most a single point. Inequalities define regions rather than points. Variables subject to inequalities can vary freely within bounds, which maintains flexibility while restricting possibilities. When a variable moves outside the permitted region defined by an inequality, the system becomes invalid, therefore inequality boundaries act as critical thresholds.
+
+INTERVENTION TEST:
+Intervention example 1: System with constraint 2X + Y = 14. Set X = 3. The equality forces Y = 8. Intervene to change X to 5. Y must change to 4 to maintain the sum. The equality prevents independent movement; changing one variable necessitates adjusting the other.
+
+Intervention example 2: System with constraint Z < 50. Set Z = 30. The constraint is satisfied. Intervene to increase Z to 49. The constraint remains satisfied. Intervene to increase Z to 51. The constraint is violated because Z exceeds the upper bound. The inequality allows variation below the threshold but not above it.
+
+Intervention example 3: System with D ≤ E and E ≤ F. Set D = 5 and F = 10. The variable E can be any value in [5, 10]. Intervene to set E = 3. This violates D ≤ E. Intervene to set E = 12. This violates E ≤ F. The inequalities constrain E from both sides, which defines a valid interval.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution through equality. Given P = Q and Q = 3R. Since P equals Q, substituting P for Q gives P = 3R. If R = 2, then P = 6. The equality chain enables direct derivation.
+
+Example 2: Bound propagation through arithmetic. Given V > 20 and W = V − 8. Since V exceeds 20, W exceeds 12 because W is exactly 8 less than V. The inequality propagates through the arithmetic relationship.
+
+Example 3: Circular inequality leads to contradiction. Given C > D, D > E, E > C. From C > D and D > E, transitivity implies C > E. But E > C is given, which contradicts C > E. Therefore the three inequalities cannot all be true simultaneously.
+
+Example 4: Interval from dual bounds. Given T > 1 and T < 9. The variable T must lie in (1, 9). If U = 2T + 1, then U must lie in (3, 19). The bounds transform with the linear operation.
+
+Example 5: Equality forces substitution across multiple equations. Given A = B, B = C, and C = 5. Since A = B and B = C, we have A = C. Since C = 5, it follows that A = 5. The equality chain transmits the concrete value to all linked variables.
+
+COUNTERFACTUAL:
+If equality did not permit replacing one variable with another equal variable (A = B but A cannot substitute for B), then solving systems would be impossible because relationships could not be combined. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering more than two elements would be impossible, which would prevent constructing rankings from pairwise comparisons.
+
+CONNECTIONS UPWARD:
+More complex reasoning requires these mechanisms because expressing constraints demands both point-wise requirements and range-based requirements. Without equality, requiring two computed values to match exactly is impossible. Without inequality, specifying bounds and thresholds that define feasible regions cannot occur, which prevents optimization and satisfiability checking.
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two comparison mechanisms relate numerical values. Equality testing checks whether two expressions yield identical values. For expressions M and N, the relation M = N holds when M − N evaluates to zero. This produces symmetric coupling: because M is fixed given N, and N is fixed given M, the two quantities cannot vary independently. Any change to one side necessitates a corresponding change to the other side.
+
+Inequality testing determines ordering relationships. When M − N > 0, this establishes M > N. When M − N < 0, this establishes M < N. Inequality imposes one-directional bounds rather than precise values. The transitivity mechanism enables indirect comparison: if M > N and N > K, then M > K follows without direct evaluation. Consequently, long chains of inequalities compose into single ordering statements.
+
+OBSERVABLE CONSEQUENCE:
+Equality reduces the degrees of freedom in a system. Each equality constraint eliminates one independent variable, which causes the solution space to contract. A system with as many independent equalities as variables has at most one solution point. Inequality partitions the space into permissible and impermissible regions. Variables can move within permissible regions, therefore inequality maintains flexibility. Crossing an inequality boundary causes a validity transition: the system shifts from consistent to inconsistent.
+
+INTERVENTION TEST:
+Intervention example 1: System defined by J + K = 25. Set J = 10. The equality requires K = 15. Intervene to change J to 12. K must become 13 because the sum must remain 25. The equality forces correlation; one variable tracks changes in the other.
+
+Intervention example 2: System defined by L ≥ 15. Set L = 20. The constraint is satisfied. Intervene to reduce L to 15. The constraint remains satisfied due to the inclusive bound. Intervene to reduce L to 14. The constraint is violated. The inequality defines a threshold at 15 below which the state is invalid.
+
+Intervention example 3: System with O = P + 3 and P = Q. Set Q = 7. This implies P = 7, which implies O = 10. Intervene to change O to 15. The first equality forces P = 12, which then forces Q = 12 through the second equality. Changes propagate through equality networks.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Variable elimination via substitution. Given R = S + 4 and S = T/2. Since S equals T/2, substituting yields R = T/2 + 4. If T = 10, then R = 9. Equality enables removing intermediate variables.
+
+Example 2: Inequality transformation. Given X < 30 and Y = X + 5. Since X is less than 30, Y is less than 35 because Y exceeds X by exactly 5. The inequality on X implies an inequality on Y.
+
+Example 3: Contradiction detection. Given A > B, B > C, C > A. By transitivity, A > B and B > C gives A > C. This contradicts C > A, therefore no values satisfy all three inequalities simultaneously. The system is inconsistent.
+
+Example 4: Range construction. Given D > 2 and D < 18. The variable D must lie in (2, 18). If E = D/2, then E lies in (1, 9). The range bounds scale with division.
+
+Example 5: Equality chain transmission. Given F = G, G = H, H = 11. Substituting through the chain gives F = 11. The value propagates through all equal variables.
+
+Example 6: Mixed constraints. Given J = K − 7 and K > 15. Since K exceeds 15, J exceeds 8 because J is exactly 7 less than K. The equality converts the inequality from K to J.
+
+COUNTERFACTUAL:
+If equality did not support substitution (A = B but A cannot replace B in expressions), then derivation would fail because known equivalences could not be applied. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would be impossible because pairwise comparisons would not extend to global orderings.
+
+CONNECTIONS UPWARD:
+Advanced reasoning structures depend on these mechanisms because constructing solvable systems requires expressing both exact constraints and directional constraints. Without equality, specifying that two quantities must match precisely is impossible. Without inequality, defining boundaries that separate valid from invalid states cannot occur, which prevents constraint satisfaction and optimization.
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison mechanisms evaluate relationships between quantities. The equality mechanism tests for value identity. Given quantities A and B, equality A = B holds when A − B equals zero. This creates mutual dependence: because A determines B completely, and B determines A completely, the two are locked together. Changing one necessitates changing the other to maintain the relationship.
+
+The inequality mechanism establishes ordering. When A − B produces a positive value, this implies A > B. When A − B produces a negative value, this implies A < B. Unlike equality, inequality specifies direction without fixing a particular value. Transitivity is crucial: if A > B and B > C, then A > C follows automatically. This enables chaining comparisons, which allows deriving indirect orderings without evaluating all pairs.
+
+OBSERVABLE CONSEQUENCE:
+Each equality constraint shrinks the solution space by one dimension. Consequently, adding N independent equalities to an N-variable system reduces solutions to at most one point. Inequality constraints create feasible regions within the space. Variables remain free to vary inside these regions, which preserves flexibility while imposing limits. When a variable crosses an inequality boundary, the system transitions from valid to invalid, therefore boundaries are critical dividing points.
+
+INTERVENTION TEST:
+Intervention example 1: System with constraint P − Q = 0. Set P = 6. The equality forces Q = 6. Intervene to change P to 9. Q must become 9 to maintain zero difference. The equality prevents independent variation.
+
+Intervention example 2: System with constraint R > 10. Set R = 15. The constraint holds. Intervene to decrease R to 10.1. The constraint still holds. Intervene to decrease R to 9. The constraint fails because R no longer exceeds 10. The inequality allows variation above the threshold but prohibits variation below it.
+
+Intervention example 3: System with S = T and T = 2U. Set U = 5. This implies T = 10, which implies S = 10. Intervene to change S to 14. The first equality forces T = 14, which forces U = 7 through the second equality. Constraint propagation operates bidirectionally through equality chains.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Direct substitution. Given V = W and W = 3X − 1. Since V equals W, replacing W with V gives V = 3X − 1. If X = 4, then V = 11. Equality enables elimination of intermediate variables.
+
+Example 2: Bound propagation. Given Y > 50 and Z = Y − 20. Since Y exceeds 50, Z exceeds 30 because Z is exactly 20 less than Y. The inequality on Y implies a corresponding inequality on Z.
+
+Example 3: Circular contradiction. Given M > N, N > O, O > M. Transitivity gives M > N and N > O therefore M > O. But O > M contradicts M > O, therefore the system has no solution. The constraints are mutually incompatible.
+
+Example 4: Interval determination. Given C < 60 and C > 40. The variable C must lie in (40, 60). If D = C − 10, then D lies in (30, 50). The interval shifts with the arithmetic transformation.
+
+Example 5: Value propagation through equality. Given E = F, F = G, G = 8. Since all variables are equal, E = 8. The concrete value propagates through the entire equality chain.
+
+COUNTERFACTUAL:
+If equality did not allow substitution (A = B but A cannot be used in place of B), then simplification would be impossible because equivalent expressions could not be interchanged. If inequality lacked transitivity (A > B and B > C not implying A > C), then constructing orderings of multiple elements would fail because pairwise relations would not compose into global relations.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning depends on these mechanisms because formulating and solving constraint systems requires both pinpoint constraints and range constraints. Without equality, expressing that two computations must yield the same result is impossible. Without inequality, specifying upper and lower bounds that define feasible regions cannot occur, which prevents optimization and satisfiability analysis.
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two fundamental operations compare numerical values. Equality checks whether two expressions have identical values. For expressions X and Y, the statement X = Y is verified when X − Y = 0. This produces bidirectional dependence: because X is constrained by Y and Y is constrained by X, neither can change independently. Each equality reduces the number of free parameters in a system.
+
+Inequality establishes relative ordering without requiring identical values. When X − Y > 0, the relation X > Y holds. When X − Y < 0, the relation X < Y holds. Inequality creates directional bounds rather than point constraints. The transitivity property allows composition: if X > Y and Y > Z, then X > Z necessarily follows. Consequently, ordering can propagate through chains without direct pairwise evaluation.
+
+OBSERVABLE CONSEQUENCE:
+Equality constraints contract the solution space. Each equality eliminates one degree of freedom, which causes the space of valid solutions to shrink. When the number of independent equalities matches the number of variables, at most one solution exists. Inequality constraints partition the space into allowed and forbidden zones. Variables can assume any value in allowed zones, therefore inequalities maintain variability while restricting ranges. Crossing an inequality threshold transitions the system from consistent to inconsistent.
+
+INTERVENTION TEST:
+Intervention example 1: System constrained by H + J = 18. Set H = 5. The equality necessitates J = 13. Intervene to change H to 8. J must become 10 to preserve the sum. The equality couples the variables such that changes propagate between them.
+
+Intervention example 2: System constrained by K ≤ 25. Set K = 20. The constraint is satisfied. Intervene to increase K to 25. The constraint remains satisfied due to the inclusive bound. Intervene to increase K to 26. The constraint is violated. The inequality allows variation up to the threshold but not beyond.
+
+Intervention example 3: System with M = N − 4 and N = P. Set P = 12. This implies N = 12, which implies M = 8. Intervene to change M to 10. The first equality forces N = 14, which forces P = 14 through the second equality. Changes propagate through the constraint network.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution chain. Given A = B and B = C + 6. Since A and B are equal, A can replace B, which yields A = C + 6. If C = 3, then A = 9. Equality enables direct relationship derivation.
+
+Example 2: Inequality scaling. Given D < 40 and E = 2D. Since D is less than 40, E is less than 80 because E is exactly twice D. The inequality scales with the multiplicative relationship.
+
+Example 3: Inconsistency from contradictory ordering. Given F > G, G > H, H > F. By transitivity, F > G and G > H implies F > H. This contradicts H > F, therefore no assignment satisfies all three constraints. The system is inconsistent.
+
+Example 4: Range from dual inequalities. Given I > 8 and I < 22. The variable I must lie in (8, 22). If J = I + 3, then J lies in (11, 25). The interval bounds shift with addition.
+
+Example 5: Combining equality and inequality. Given K = L/2 and L > 16. Since L exceeds 16, K exceeds 8 because K is exactly half of L. The equality transforms the inequality from L to K.
+
+Example 6: Equality network. Given M = N, N = O, O = 15. By substitution, M = 15. The value propagates through all linked variables.
+
+COUNTERFACTUAL:
+If equality did not permit mutual substitution (A = B but using A in place of B is forbidden), then simplification would be impossible because known identities could not be exploited. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would fail because pairwise comparisons would not extend to comprehensive orderings.
+
+CONNECTIONS UPWARD:
+Subsequent reasoning layers require these mechanisms because solving constraint problems demands expressing both exact requirements and bounded requirements. Without equality, asserting that two quantities must have the same value is impossible. Without inequality, defining thresholds and ranges that separate feasible from infeasible states cannot occur, which prevents constraint-based problem solving.
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison operations relate numerical expressions. The equality operation determines value identity. Given expressions P and Q, the relation P = Q holds when P − Q = 0. This establishes symmetric constraint: because P is determined by Q, and Q is determined by P, they form a coupled pair. Modifying one side necessitates modifying the other to preserve the relationship.
+
+The inequality operation establishes magnitude ordering. When P − Q > 0, this produces P > Q. When P − Q < 0, this produces P < Q. Inequality creates one-sided constraints: bounds rather than specific values. Transitivity enables chain composition: if P > Q and Q > R, then P > R follows without computing P − R. Consequently, indirect orderings can be derived from direct comparisons.
+
+OBSERVABLE CONSEQUENCE:
+Each equality reduces system dimensionality by one. Adding equalities shrinks the solution space, therefore N independent equalities in an N-variable system yield at most one solution. Inequalities define permissible subregions. Variables can vary freely within these subregions, which maintains flexibility. When a variable violates an inequality by crossing its boundary, the system becomes invalid, therefore inequality boundaries are critical separators.
+
+INTERVENTION TEST:
+Intervention example 1: System with S + T = 22. Set S = 9. The equality forces T = 13. Intervene to change S to 11. T must become 11 to maintain the sum. The equality prevents independent changes.
+
+Intervention example 2: System with U < 35. Set U = 30. The constraint holds. Intervene to increase U to 34. The constraint still holds. Intervene to increase U to 36. The constraint fails because U exceeds the upper bound. The inequality permits variation below the threshold.
+
+Intervention example 3: System with V = W and W = X + 5. Set X = 6. This implies W = 11, which implies V = 11. Intervene to change V to 15. The first equality forces W = 15, which forces X = 10 through the second equality. Equality chains propagate changes bidirectionally.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Variable elimination. Given Y = Z and Z = 4A. Since Y equals Z, substituting gives Y = 4A. If A = 3, then Y = 12. Equality allows collapsing variable chains.
+
+Example 2: Bound transformation. Given B > 12 and C = B + 8. Since B exceeds 12, C exceeds 20 because C is exactly 8 more than B. The inequality propagates through addition.
+
+Example 3: Circular inequality contradiction. Given D > E, E > F, F > D. Transitivity gives D > E and E > F therefore D > F. But F > D contradicts D > F, therefore the constraints cannot all hold. The system is inconsistent.
+
+Example 4: Interval from bounds. Given G < 45 and G > 25. The variable G must lie in (25, 45). If H = G/5, then H lies in (5, 9). The interval scales with division.
+
+Example 5: Equality and inequality interaction. Given I = 3J and J ≥ 7. Since J is at least 7, I is at least 21 because I is exactly three times J. The equality converts the inequality from J to I.
+
+Example 6: Multi-step equality chain. Given K = L, L = M, M = N, N = 10. By repeated substitution, K = 10. The value propagates through the entire chain.
+
+COUNTERFACTUAL:
+If equality did not support substitution (A = B but A cannot replace B), then derivation would be impossible because equivalences could not be applied. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering collections of elements would fail because pairwise comparisons would not compose.
+
+CONNECTIONS UPWARD:
+Advanced reasoning requires these mechanisms because constraint systems need both exact specifications and range specifications. Without equality, requiring two expressions to evaluate identically is impossible. Without inequality, defining bounds that partition valid from invalid regions cannot occur, which prevents satisfiability checking and optimization.
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two comparison mechanisms operate on numerical quantities. Equality testing determines whether two expressions yield the same value. For expressions M and N, equality M = N holds when M − N equals zero. This creates two-way dependence: because M determines N and N determines M, they cannot vary independently. Each equality statement couples variables together.
+
+Inequality testing determines relative magnitude. When M − N > 0, this establishes M > N. When M − N < 0, this establishes M < N. Inequality imposes directional constraints without fixing exact values. The transitivity property is fundamental: if M > N and N > K, then M > K follows necessarily. This enables propagating orderings through chains, which produces indirect comparisons.
+
+OBSERVABLE CONSEQUENCE:
+Equality contracts the solution space. Each equality eliminates one independent dimension, which causes the set of solutions to shrink. N independent equalities in an N-variable system produce at most one solution point. Inequality partitions space into valid and invalid regions. Variables can move within valid regions, therefore inequality preserves some flexibility. Crossing an inequality boundary triggers a state change from valid to invalid.
+
+INTERVENTION TEST:
+Intervention example 1: System with O − P = 0. Set O = 7. The equality requires P = 7. Intervene to change O to 12. P must become 12 to maintain zero difference. The equality forces synchronization between variables.
+
+Intervention example 2: System with Q ≥ 18. Set Q = 22. The constraint is satisfied. Intervene to reduce Q to 18. The constraint remains satisfied because the bound is inclusive. Intervene to reduce Q to 17. The constraint is violated. The inequality defines a threshold at 18.
+
+Intervention example 3: System with R = S and S = T − 9. Set T = 15. This implies S = 6, which implies R = 6. Intervene to change R to 10. The first equality forces S = 10, which forces T = 19 through the second equality. Changes propagate through equality networks.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Direct substitution. Given U = V and V = W/3. Since U equals V, U can replace V, which yields U = W/3. If W = 21, then U = 7. Equality enables variable elimination.
+
+Example 2: Inequality propagation. Given X < 55 and Y = X − 10. Since X is less than 55, Y is less than 45 because Y is exactly 10 less than X. The inequality on X implies an inequality on Y.
+
+Example 3: Detecting contradiction. Given A > B, B > C, C > A. From A > B and B > C, transitivity gives A > C. This contradicts C > A, therefore no values satisfy all three inequalities. The system is inconsistent.
+
+Example 4: Range construction. Given D > 15 and D < 40. The variable D must lie in (15, 40). If E = D + 7, then E lies in (22, 47). The interval shifts with addition.
+
+Example 5: Mixed constraints. Given F = G − 12 and G > 30. Since G exceeds 30, F exceeds 18 because F is exactly 12 less than G. The equality transforms the inequality from G to F.
+
+Example 6: Equality transmission. Given H = I, I = J, J = 14. By substitution through the chain, H = 14. The value propagates to all linked variables.
+
+COUNTERFACTUAL:
+If equality did not allow mutual replacement (A = B but A cannot substitute for B), then simplification would fail because known equivalences could not be used. If inequality lacked transitivity (A > B and B > C not implying A > C), then constructing orderings would fail because pairwise relationships would not combine into global relationships.
+
+CONNECTIONS UPWARD:
+Higher reasoning layers depend on these mechanisms because formulating solvable problems requires both point constraints and range constraints. Without equality, expressing that two quantities must match exactly is impossible. Without inequality, defining boundaries that separate acceptable from unacceptable states cannot occur, which prevents constraint satisfaction and optimization.
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison operations establish relationships between values. The equality mechanism checks for identical values. Given quantities A and B, the statement A = B is verified when A − B = 0. This produces symmetric constraint: because A determines B completely and B determines A completely, the two are mutually dependent. Changing either one necessitates changing the other to maintain the relationship.
+
+The inequality mechanism establishes ordering relationships. When A − B > 0, this gives A > B. When A − B < 0, this gives A < B. Inequality creates bounds rather than exact specifications. The transitivity rule enables composition: if A > B and B > C, then A > C follows without direct computation. Consequently, long chains collapse into single orderings.
+
+OBSERVABLE CONSEQUENCE:
+Each equality reduces degrees of freedom. Adding equalities contracts the solution space, which causes it to shrink toward a single point. N independent equalities in an N-variable system yield at most one solution. Inequalities define feasible zones. Variables remain free within feasible zones, therefore inequality maintains flexibility while imposing limits. When a variable exits a feasible zone by crossing an inequality boundary, validity is lost.
+
+INTERVENTION TEST:
+Intervention example 1: System with D + E = 16. Set D = 6. The equality forces E = 10. Intervene to change D to 7. E must become 9 to preserve the sum. The equality prevents independent variation; the variables are coupled.
+
+Intervention example 2: System with F > 14. Set F = 18. The constraint holds. Intervene to reduce F to 14.5. The constraint still holds. Intervene to reduce F to 13. The constraint fails because F no longer exceeds 14. The inequality allows variation above the threshold but not below.
+
+Intervention example 3: System with G = H and H = 2I. Set I = 4. This implies H = 8, which implies G = 8. Intervene to change G to 12. The first equality forces H = 12, which forces I = 6 through the second equality. Changes propagate through the constraint network.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution. Given J = K and K = L + 8. Since J equals K, J can replace K, which gives J = L + 8. If L = 5, then J = 13. Equality enables eliminating intermediate variables.
+
+Example 2: Bound scaling. Given M > 25 and N = 3M. Since M exceeds 25, N exceeds 75 because N is exactly three times M. The inequality scales with multiplication.
+
+Example 3: Circular contradiction. Given O > P, P > Q, Q > O. By transitivity, O > P and P > Q gives O > Q. This contradicts Q > O, therefore the constraints are mutually exclusive. The system has no solution.
+
+Example 4: Interval from inequalities. Given R < 70 and R > 50. The variable R must lie in (50, 70). If S = R − 20, then S lies in (30, 50). The bounds shift with subtraction.
+
+Example 5: Equality and inequality combination. Given T = U + 10 and U < 20. Since U is less than 20, T is less than 30 because T is exactly 10 more than U. The equality converts the inequality from U to T.
+
+Example 6: Value transmission. Given V = W, W = X, X = 9. By repeated substitution, V = 9. The concrete value propagates through the equality chain.
+
+COUNTERFACTUAL:
+If equality did not permit substitution (A = B but A cannot be used in place of B), then simplification would be impossible because identities could not be exploited. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would fail because pairwise comparisons would not extend to global orderings.
+
+CONNECTIONS UPWARD:
+More complex reasoning depends on these mechanisms because constraint problems require both exact requirements and bounded requirements. Without equality, requiring two expressions to have the same value is impossible. Without inequality, defining thresholds and ranges that separate valid from invalid states cannot occur, which prevents satisfiability analysis and optimization.
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two fundamental comparison mechanisms relate expressions. Equality determines whether two expressions have the same value. For expressions X and Y, the relation X = Y holds when X − Y = 0. This creates bidirectional constraint: because X is fixed by Y and Y is fixed by X, they are mutually determined. Each equality couples variables and reduces independent variation.
+
+Inequality determines ordering. When X − Y > 0, this establishes X > Y. When X − Y < 0, this establishes X < Y. Inequality specifies direction without pinning to a specific value. The transitivity property is essential: if X > Y and Y > Z, then X > Z necessarily follows. This allows orderings to propagate through chains, which produces indirect comparisons from direct ones.
+
+OBSERVABLE CONSEQUENCE:
+Equalities reduce solution space dimensionality. Each equality eliminates one degree of freedom, which causes the solution set to contract. N independent equalities in an N-variable system produce at most one solution. Inequalities partition space into permitted and prohibited regions. Variables can assume any value within permitted regions, therefore inequality maintains variability. Crossing an inequality boundary causes transition from valid to invalid.
+
+INTERVENTION TEST:
+Intervention example 1: System with A + B = 24. Set A = 10. The equality necessitates B = 14. Intervene to change A to 15. B must become 9 to maintain the sum. The equality forces correlation; changes in one variable require compensating changes in the other.
+
+Intervention example 2: System with C ≤ 30. Set C = 25. The constraint is satisfied. Intervene to increase C to 30. The constraint remains satisfied due to the inclusive bound. Intervene to increase C to 31. The constraint is violated. The inequality allows variation up to the boundary.
+
+Intervention example 3: System with D = E and E = F + 2. Set F = 8. This implies E = 10, which implies D = 10. Intervene to change D to 13. The first equality forces E = 13, which forces F = 11 through the second equality. Constraints propagate changes bidirectionally.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Variable elimination via equality. Given G = H and H = 5I. Since G equals H, substituting gives G = 5I. If I = 2, then G = 10. Equality allows collapsing chains.
+
+Example 2: Inequality transformation. Given J < 80 and K = J + 15. Since J is less than 80, K is less than 95 because K is exactly 15 more than J. The inequality propagates through the arithmetic relationship.
+
+Example 3: Inconsistency detection. Given L > M, M > N, N > L. Transitivity gives L > M and M > N therefore L > N. This contradicts N > L, therefore no assignment satisfies all constraints. The system is inconsistent.
+
+Example 4: Range from dual bounds. Given O > 10 and O < 35. The variable O must lie in (10, 35). If P = 2O, then P lies in (20, 70). The interval scales with multiplication.
+
+Example 5: Mixed constraints. Given Q = R/2 and R ≥ 20. Since R is at least 20, Q is at least 10 because Q is exactly half of R. The equality transforms the inequality from R to Q.
+
+Example 6: Equality chain. Given S = T, T = U, U = 12. By substitution, S = 12. The value propagates through all linked variables.
+
+COUNTERFACTUAL:
+If equality did not support substitution (A = B but A cannot replace B in expressions), then derivation would be impossible because equivalences could not be applied. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would fail because pairwise relations would not compose.
+
+CONNECTIONS UPWARD:
+Advanced reasoning requires these mechanisms because solving systems demands expressing both exact matches and directional bounds. Without equality, requiring two quantities to have identical values is impossible. Without inequality, specifying bounds that partition valid from invalid regions cannot occur, which prevents constraint-based reasoning and optimization.
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison mechanisms evaluate relationships between numerical expressions. The equality mechanism tests for value identity. Given expressions R and S, equality R = S holds when R − S equals zero. This establishes mutual dependence: because R is determined by S and S is determined by R, neither can vary independently. Each equality statement binds variables together.
+
+The inequality mechanism establishes ordering. When R − S > 0, this produces R > S. When R − S < 0, this produces R < S. Inequality creates one-sided bounds rather than specific values. Transitivity enables chain composition: if R > S and S > T, then R > T follows without direct evaluation. Consequently, orderings propagate through multiple steps.
+
+OBSERVABLE CONSEQUENCE:
+Each equality shrinks the solution space by one dimension. Adding equalities contracts the space of possibilities, which causes it to approach a single point. When the number of independent equalities matches the number of variables, at most one solution exists. Inequalities define valid subregions. Variables can vary within these subregions, therefore inequality preserves flexibility while restricting ranges. Violating an inequality by crossing a boundary triggers invalidity.
+
+INTERVENTION TEST:
+Intervention example 1: System with U + V = 28. Set U = 12. The equality forces V = 16. Intervene to change U to 14. V must become 14 to preserve the sum. The equality couples the variables such that they cannot change independently.
+
+Intervention example 2: System with W < 45. Set W = 40. The constraint holds. Intervene to increase W to 44. The constraint still holds. Intervene to increase W to 46. The constraint fails because W exceeds the upper bound. The inequality permits variation below the threshold.
+
+Intervention example 3: System with X = Y − 6 and Y = Z. Set Z = 10. This implies Y = 10, which implies X = 4. Intervene to change X to 7. The first equality forces Y = 13, which forces Z = 13 through the second equality. Changes propagate through equality chains.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution through equality. Given A = B and B = C/4. Since A equals B, A can replace B, which yields A = C/4. If C = 20, then A = 5. Equality enables variable elimination.
+
+Example 2: Bound propagation. Given D > 35 and E = D − 12. Since D exceeds 35, E exceeds 23 because E is exactly 12 less than D. The inequality on D implies an inequality on E.
+
+Example 3: Circular inequality leads to contradiction. Given F > G, G > H, H > F. By transitivity, F > G and G > H gives F > H. But H > F contradicts F > H, therefore the constraints cannot all be satisfied. The system is inconsistent.
+
+Example 4: Interval construction. Given I < 50 and I > 20. The variable I must lie in (20, 50). If J = I + 5, then J lies in (25, 55). The bounds shift with addition.
+
+Example 5: Equality and inequality interaction. Given K = 2L and L > 8. Since L exceeds 8, K exceeds 16 because K is exactly twice L. The equality converts the inequality from L to K.
+
+Example 6: Value transmission through equality. Given M = N, N = O, O = 6. By substitution, M = 6. The concrete value propagates through the chain.
+
+COUNTERFACTUAL:
+If equality did not allow substitution (A = B but A cannot be used in place of B), then simplification would fail because equivalences could not be exploited. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would fail because pairwise comparisons would not compose into global orderings.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning depends on these mechanisms because constraint systems require both exact specifications and range specifications. Without equality, requiring two expressions to evaluate to the same value is impossible. Without inequality, defining thresholds that separate permissible from impermissible states cannot occur, which prevents optimization and satisfiability checking.
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two comparison operations relate numerical values. Equality checks whether two expressions yield identical values. For expressions P and Q, the relation P = Q holds when P − Q = 0. This creates symmetric dependence: because P determines Q and Q determines P, they are locked together. Modifying one necessitates modifying the other to maintain the relationship.
+
+Inequality establishes relative ordering. When P − Q > 0, this gives P > Q. When P − Q < 0, this gives P < Q. Inequality imposes directional constraints: bounds rather than exact values. The transitivity property allows composition: if P > Q and Q > R, then P > R follows necessarily. This enables propagating orderings through chains, which produces indirect comparisons.
+
+OBSERVABLE CONSEQUENCE:
+Equality reduces degrees of freedom. Each equality eliminates one independent variable, which causes the solution space to contract. N independent equalities in an N-variable system yield at most one solution point. Inequality partitions space into feasible and infeasible regions. Variables can vary within feasible regions, therefore inequality maintains flexibility. When a variable crosses an inequality boundary, validity is lost, which triggers system failure.
+
+INTERVENTION TEST:
+Intervention example 1: System with S + T = 32. Set S = 11. The equality requires T = 21. Intervene to change S to 16. T must become 16 to preserve the sum. The equality prevents independent changes; the variables are coupled.
+
+Intervention example 2: System with U > 22. Set U = 28. The constraint holds. Intervene to reduce U to 23. The constraint still holds. Intervene to reduce U to 21. The constraint fails because U no longer exceeds 22. The inequality allows variation above the threshold but not below.
+
+Intervention example 3: System with V = W and W = X − 7. Set X = 15. This implies W = 8, which implies V = 8. Intervene to change V to 11. The first equality forces W = 11, which forces X = 18 through the second equality. Constraint propagation operates through the network.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Direct substitution. Given Y = Z and Z = 6A. Since Y equals Z, Y can replace Z, which gives Y = 6A. If A = 3, then Y = 18. Equality enables eliminating intermediate variables.
+
+Example 2: Inequality scaling. Given B < 65 and C = B + 20. Since B is less than 65, C is less than 85 because C is exactly 20 more than B. The inequality propagates through addition.
+
+Example 3: Contradiction from circular ordering. Given D > E, E > F, F > D. Transitivity gives D > E and E > F therefore D > F. This contradicts F > D, therefore the constraints are mutually exclusive. The system has no solution.
+
+Example 4: Range from inequalities. Given G > 12 and G < 38. The variable G must lie in (12, 38). If H = G/2, then H lies in (6, 19). The interval scales with division.
+
+Example 5: Mixed constraints. Given I = J − 9 and J ≥ 25. Since J is at least 25, I is at least 16 because I is exactly 9 less than J. The equality transforms the inequality from J to I.
+
+Example 6: Equality chain transmission. Given K = L, L = M, M = 7. By substitution, K = 7. The value propagates through all equal variables.
+
+COUNTERFACTUAL:
+If equality did not permit mutual substitution (A = B but A cannot replace B), then derivation would be impossible because identities could not be applied. If inequality lacked transitivity (A > B and B > C not implying A > C), then ordering multiple elements would fail because pairwise relations would not compose into global relations.
+
+CONNECTIONS UPWARD:
+More complex reasoning requires these mechanisms because solving constraints demands expressing both exact requirements and bounded requirements. Without equality, requiring two quantities to match precisely is impossible. Without inequality, defining thresholds and ranges that separate valid from invalid states cannot occur, which prevents constraint satisfaction and optimization.
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+CONCEPT: L0.5 — Equality and inequality
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Comparison operations establish relationships between quantities. The equality operation tests whether two expressions have the same value. Given quantities M and N, equality M = N holds when M − N = 0. This produces bidirectional dependence: because M is constrained by N and N is constrained by M, they cannot vary independently. Each equality statement reduces the number of free parameters.
+
+The inequality operation establishes ordering relationships. When M − N > 0, this establishes M > N. When M − N < 0, this establishes M < N. Inequality creates asymmetric constraints: bounds rather than point values. The transitivity mechanism is fundamental: if M > N and N > K, then M > K follows automatically. Consequently, orderings propagate through chains without requiring all pairwise evaluations.
+
+OBSERVABLE CONSEQUENCE:
+Each equality contracts the solution space. Adding equalities reduces the dimensionality of valid solutions, which causes convergence toward a unique point. When the number of independent equalities equals the number of variables, at most one solution exists. Inequalities define permitted regions. Variables can assume any value within permitted regions, therefore inequalities maintain flexibility while imposing restrictions. Crossing an inequality boundary transitions the system from consistent to inconsistent.
+
+INTERVENTION TEST:
+Intervention example 1: System with O + P = 35. Set O = 15. The equality necessitates P = 20. Intervene to change O to 18. P must become 17 to maintain the sum. The equality forces coordination between the variables.
+
+Intervention example 2: System with Q ≥ 28. Set Q = 32. The constraint is satisfied. Intervene to reduce Q to 28. The constraint remains satisfied due to the inclusive bound. Intervene to reduce Q to 27. The constraint is violated. The inequality defines a threshold at 28.
+
+Intervention example 3: System with R = S and S = 3T. Set T = 5. This implies S = 15, which implies R = 15. Intervene to change R to 18. The first equality forces S = 18, which forces T = 6 through the second equality. Changes propagate bidirectionally through equality chains.
+
+THIS IS CALLED: Equality and inequality
+
+WORKED EXAMPLES:
+Example 1: Substitution. Given U = V and V = W + 11. Since U equals V, U can replace V, which yields U = W + 11. If W = 4, then U = 15. Equality enables variable elimination.
+
+Example 2: Bound transformation. Given X > 40 and Y = X − 15. Since X exceeds 40, Y exceeds 25 because Y is exactly 15 less than X. The inequality on X implies an inequality on Y.
+
+Example 3: Inconsistency detection. Given A > B, B > C, C > A. By transitivity, A > B and B > C gives A > C. This contradicts C > A, therefore the three constraints are mutually incompatible. The system has no solution.
+
+Example 4: Interval from bounds. Given D < 75 and D > 55. The variable D must lie in (55, 75). If E = D − 25, then E lies in (30, 50). The bounds shift with subtraction.
+
+Example 5: Combining equality and inequality. Given F = G/3 and G > 27. Since G exceeds 27, F exceeds 9 because F is exactly one-third of G. The equality converts the inequality from G to F.
+
+Example 6: Value propagation. Given H = I, I = J, J = 13. By substitution through the chain, H = 13. The concrete value propagates to all linked variables.
+
+COUNTERFACTUAL:
+If equality did not support substitution (A = B but A cannot be used in place of B), then simplification would be impossible because known equivalences could not be exploited. If inequality lacked transitivity (A > B and B > C not implying A > C), then constructing orderings would fail because pairwise comparisons would not extend to global relationships.
+
+CONNECTIONS UPWARD:
+Advanced reasoning depends on these mechanisms because formulating solvable systems requires both point-wise constraints and range-based constraints. Without equality, requiring two expressions to have identical values is impossible. Without inequality, defining boundaries that separate valid from invalid states cannot occur, which prevents constraint satisfaction and optimization.
+===== END VARIANT_15 =====

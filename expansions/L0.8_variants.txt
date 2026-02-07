@@ -1,0 +1,720 @@
+===== VARIANT_01 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality characterizes how one quantity transforms into another through a specific mathematical relationship, because the transformation rule determines the pattern by which changes propagate. Three fundamental forms exist, each with distinct behavior.
+
+Linear proportionality follows Y = k · X, where k is a fixed multiplier. Given that the output equals the input scaled by a constant, any change in X produces a proportional change in Y. If X increases by a factor of 3, then Y increases by a factor of 3, because the relationship preserves ratios. The quantity Y/X remains invariant at k, which implies that the scaling is uniform across all magnitudes.
+
+Inverse proportionality follows Y = k / X, where k is a fixed numerator. Since the output equals a constant divided by the input, increases in X trigger decreases in Y. Doubling X necessitates halving Y, because the product X · Y must remain constant at k. This reciprocal relationship leads to a trade-off pattern where gains in one variable produce losses in the other.
+
+Quadratic proportionality follows Y = k · X^n where n > 1. When n = 2, the output grows as the square of the input, which causes dramatic amplification. Doubling X produces a quadrupling of Y because 2^2 = 4. The quantity Y/X^2 remains constant at k, therefore the relationship compounds input changes rather than scaling them linearly.
+
+Identification proceeds by testing which expression remains invariant. If Y/X is constant, linear proportionality is present. If X · Y is constant, inverse proportionality governs the system. If Y/X^2 is constant, quadratic proportionality applies. Because each form produces a unique invariant, observed data reveals the underlying transformation rule.
+
+OBSERVABLE CONSEQUENCE:
+Linear systems produce straight-line graphs through the origin when Y is plotted against X, because the rate of change remains constant. Inverse systems produce hyperbolic curves where Y declines as X grows, consequently creating visible asymptotic behavior as X approaches zero or infinity. Quadratic systems produce parabolic curves where small inputs yield minimal outputs but large inputs yield explosive outputs, which implies strong sensitivity to scale. These distinct graphical signatures allow observers to classify relationships by visual inspection, therefore the mechanism becomes apparent through systematic observation.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 4X. Current state: X = 5, Y = 20. Intervene to set X = 15 (triple). Prediction: because the relationship is linear, Y triples to 60. Verification: 4 × 15 = 60.
+
+Intervention example 2: System Y = 80/X. Current state: X = 8, Y = 10. Intervene to set X = 16 (double). Prediction: since the relationship is inverse, Y halves to 5. Verification: 80 / 16 = 5.
+
+Intervention example 3: System Y = 2X^2. Current state: X = 4, Y = 32. Intervene to set X = 8 (double). Prediction: given that the relationship is quadratic, Y quadruples to 128. Verification: 2 × 64 = 128.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear relationship. Rule: Y = 7X. When X = 3, Y = 21. When X = 9, Y = 63. Computing Y/X gives 21/3 = 7 and 63/9 = 7, which confirms the ratio is constant, therefore the relationship is linear.
+
+Example 2: Inverse relationship. Rule: Y = 24/X. When X = 2, Y = 12. When X = 4, Y = 6. When X = 8, Y = 3. Computing X · Y gives 2 × 12 = 24, 4 × 6 = 24, and 8 × 3 = 24, consequently the product is constant, which confirms inverse proportionality.
+
+Example 3: Quadratic relationship. Rule: Y = 3X^2. When X = 2, Y = 12. When X = 4, Y = 48. When X = 6, Y = 108. Computing Y/X^2 gives 12/4 = 3, 48/16 = 3, and 108/36 = 3. This constant ratio implies quadratic scaling.
+
+Example 4: Classification from data. Given: (X = 1, Y = 5), (X = 3, Y = 45), (X = 5, Y = 125). Test linear: Y/X = 5, 15, 25 — not constant. Test quadratic: Y/X^2 = 5, 5, 5 — constant. Therefore Y = 5X^2.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, predictions would fail systematically outside the observed range. For an inverse system, assuming linearity would incorrectly predict Y = 0 when X doubles sufficiently, whereas the true inverse relationship produces Y = k/(2X), which is never zero. For a quadratic system, linear extrapolation from small X to large X would underestimate Y by orders of magnitude, because it fails to account for compounding. Without type classification, the functional form remains hidden, which leads to prediction failure whenever scaling behavior differs from the assumed model.
+
+CONNECTIONS UPWARD:
+Higher layers require proportionality types to model how systems respond to input changes. Without distinguishing linear, inverse, and quadratic forms, it becomes impossible to predict whether effects amplify, diminish, or scale uniformly. This classification enables the construction of quantitative models where the functional form matches the observed scaling behavior, therefore providing a foundation for precise prediction and intervention planning.
+
+===== END VARIANT_01 =====
+
+===== VARIANT_02 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality describes the mathematical structure linking two quantities, Input X and Output Y, because this structure determines how modifications to X propagate to Y. Three distinct forms exist.
+
+In inverse proportionality, the rule is Y = k / X. The mechanism divides a fixed constant k by the input value. When X increases, Y decreases reciprocally, because the product X · Y must equal k. Doubling X triggers halving Y. Tripling X necessitates reducing Y to one-third its original value. This reciprocal behavior creates a conservation property where the product remains invariant.
+
+In linear proportionality, the rule is Y = k · X. The mechanism multiplies the input by a constant factor k. Changes in X propagate proportionally to Y, which causes Y to scale uniformly. If X increases by a factor of 5, then Y increases by a factor of 5, because the ratio Y/X equals k regardless of magnitude. This uniform scaling implies predictability across all input ranges.
+
+In quadratic proportionality, the rule is Y = k · X^n where typically n = 2. The mechanism raises the input to a power before scaling. Since Y depends on X squared, changes in X compound rather than scale linearly. Doubling X produces a quadrupling of Y because 2^2 = 4. Tripling X produces a nine-fold increase because 3^2 = 9. The ratio Y/X^2 equals k, which confirms the quadratic form.
+
+To identify proportionality type, one tests which combination remains constant. For linear: check Y/X. For inverse: check X · Y. For quadratic: check Y/X^2. Because each type preserves a different invariant, systematic testing reveals the governing relationship, therefore enabling classification from observed data.
+
+OBSERVABLE CONSEQUENCE:
+Inverse proportionality produces a hyperbolic curve where Y diminishes as X grows, consequently making Y very large when X is small and very small when X is large. Linear proportionality produces a straight line through the origin, because the rate of change is constant at all scales. Quadratic proportionality produces a parabolic curve that accelerates upward, which implies that large inputs dominate the output. These visual signatures differ markedly, therefore enabling identification through graphical analysis. The shape of the curve reveals the transformation mechanism, which leads to classification without requiring knowledge of the constant k.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 60/X. Current state: X = 12, Y = 5. Intervene to set X = 6 (halve). Prediction: given that this is inverse proportionality, Y must double to 10. Verification: 60 / 6 = 10.
+
+Intervention example 2: System Y = 0.5X^2. Current state: X = 6, Y = 18. Intervene to set X = 12 (double). Prediction: since this is quadratic, Y quadruples to 72. Verification: 0.5 × 144 = 72.
+
+Intervention example 3: System Y = 9X. Current state: X = 7, Y = 63. Intervene to set X = 21 (triple). Prediction: because this is linear, Y triples to 189. Verification: 9 × 21 = 189.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Inverse scaling. Rule: Y = 50/X. At X = 5, Y = 10. At X = 10, Y = 5. At X = 25, Y = 2. Check product: 5 × 10 = 50, 10 × 5 = 50, 25 × 2 = 50. The product is invariant, therefore this is inverse proportionality.
+
+Example 2: Quadratic scaling. Rule: Y = 4X^2. At X = 1, Y = 4. At X = 3, Y = 36. At X = 5, Y = 100. Check ratio: 4/1 = 4, 36/9 = 4, 100/25 = 4. The ratio Y/X^2 is constant, consequently confirming quadratic form.
+
+Example 3: Linear scaling. Rule: Y = 12X. At X = 2, Y = 24. At X = 6, Y = 72. At X = 10, Y = 120. Check ratio: 24/2 = 12, 72/6 = 12, 120/10 = 12. The ratio Y/X is constant, which confirms linearity.
+
+Example 4: Classification task. Data: (X = 4, Y = 8), (X = 8, Y = 4), (X = 16, Y = 2). Test linear: Y/X = 2, 0.5, 0.125 — not constant. Test inverse: X · Y = 32, 32, 32 — constant. Therefore Y = 32/X.
+
+Example 5: Another classification. Data: (X = 2, Y = 20), (X = 5, Y = 50), (X = 10, Y = 100). Test Y/X: 10, 10, 10 — constant. Therefore Y = 10X, which is linear.
+
+COUNTERFACTUAL:
+If all systems were modeled as linear, predictions for inverse and quadratic systems would diverge dramatically. An inverse system where Y = 100/X would be incorrectly modeled as Y = kX, leading to predictions that Y grows with X rather than shrinks, consequently reversing the actual relationship. A quadratic system where Y = X^2 would be modeled as Y = kX, which underestimates Y massively at large X — for X = 100, the linear model might predict Y = 200, whereas the true value is 10,000. Without proportionality type classification, extrapolation fails because the assumed scaling rule does not match the actual transformation mechanism, therefore rendering predictions useless outside the training range.
+
+CONNECTIONS UPWARD:
+Subsequent layers build on proportionality to construct multi-variable relationships and dynamic models. Without distinguishing scaling types, it becomes impossible to determine whether systems exhibit uniform scaling, diminishing returns, or accelerating effects. This classification provides the vocabulary to describe functional forms, which enables precise mathematical modeling of observed relationships, therefore supporting prediction and control in complex systems.
+
+===== END VARIANT_02 =====
+
+===== VARIANT_03 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+The relationship between two variables X and Y exhibits proportionality when a specific mathematical rule governs the transformation from input to output. Because the rule determines the scaling behavior, three fundamental types emerge.
+
+Quadratic proportionality follows the form Y = k · X^2, where k is a constant coefficient. The mechanism squares the input before scaling, which produces nonlinear amplification. When X doubles, Y increases by a factor of 4, because 2^2 = 4. When X triples, Y increases by a factor of 9, because 3^2 = 9. This compounding effect leads to explosive growth at large input values. The invariant quantity is Y/X^2 = k, therefore this ratio remains constant across all observations.
+
+Linear proportionality follows the form Y = k · X. The mechanism scales the input by a fixed multiplier. Since the output is directly proportional to the input, doubling X doubles Y, tripling X triples Y, and so forth. The invariant quantity is Y/X = k, which implies uniform scaling at all magnitudes. This produces predictable, additive effects where the relationship maintains the same rate throughout.
+
+Inverse proportionality follows the form Y = k / X. The mechanism divides a constant by the input, consequently producing reciprocal behavior. When X increases, Y decreases in exact compensation. Doubling X halves Y. Quadrupling X quarters Y. The invariant quantity is X · Y = k, therefore the product remains constant even as the individual values change.
+
+These three types are distinguished by testing which expression is invariant. If Y/X^2 is constant, the relationship is quadratic. If Y/X is constant, the relationship is linear. If X · Y is constant, the relationship is inverse. Because each type produces a unique signature, systematic calculation reveals the governing mechanism, which enables classification from empirical data.
+
+OBSERVABLE CONSEQUENCE:
+Quadratic systems display parabolic growth where outputs accelerate rapidly as inputs increase, because small changes at large scales trigger disproportionate effects. Linear systems display constant-rate growth where outputs scale uniformly, consequently producing straight-line graphs. Inverse systems display hyperbolic decay where increasing one variable diminishes the other, which leads to asymptotic behavior approaching zero at large X and diverging toward infinity as X approaches zero. These distinct patterns allow visual identification, therefore the proportionality type becomes apparent through observation of the curve shape.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 2X^2. Current state: X = 5, Y = 50. Intervene to set X = 10 (double). Prediction: because the system is quadratic, Y must quadruple to 200. Verification: 2 × 100 = 200.
+
+Intervention example 2: System Y = 8X. Current state: X = 3, Y = 24. Intervene to set X = 9 (triple). Prediction: since the system is linear, Y must triple to 72. Verification: 8 × 9 = 72.
+
+Intervention example 3: System Y = 200/X. Current state: X = 25, Y = 8. Intervene to set X = 50 (double). Prediction: given that the system is inverse, Y must halve to 4. Verification: 200 / 50 = 4.
+
+Intervention example 4: System Y = 0.25X^2. Current state: X = 8, Y = 16. Intervene to set X = 16 (double). Prediction: quadratic form implies Y quadruples to 64. Verification: 0.25 × 256 = 64.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Quadratic identification. Rule: Y = X^2. Test points: X = 4 gives Y = 16; X = 7 gives Y = 49; X = 10 gives Y = 100. Compute Y/X^2: 16/16 = 1, 49/49 = 1, 100/100 = 1. Constant ratio confirms quadratic, therefore Y = 1 · X^2.
+
+Example 2: Linear identification. Rule: Y = 6X. Test points: X = 5 gives Y = 30; X = 8 gives Y = 48; X = 12 gives Y = 72. Compute Y/X: 30/5 = 6, 48/8 = 6, 72/12 = 6. Constant ratio confirms linear, consequently Y = 6X.
+
+Example 3: Inverse identification. Rule: Y = 90/X. Test points: X = 9 gives Y = 10; X = 15 gives Y = 6; X = 30 gives Y = 3. Compute X · Y: 9 × 10 = 90, 15 × 6 = 90, 30 × 3 = 90. Constant product confirms inverse.
+
+Example 4: Classification from data. Given: (X = 3, Y = 27), (X = 6, Y = 108), (X = 9, Y = 243). Test Y/X: 9, 18, 27 — not constant. Test Y/X^2: 27/9 = 3, 108/36 = 3, 243/81 = 3 — constant. Therefore Y = 3X^2.
+
+COUNTERFACTUAL:
+If proportionality types could not be distinguished, all relationships would be treated as having the same scaling behavior, which leads to systematic prediction errors. For a quadratic system, assuming linear scaling would drastically underestimate outputs at large inputs — if Y = X^2 but we assume Y = 2X based on the point (X = 2, Y = 4), then at X = 100 we predict Y = 200 instead of the true value Y = 10,000. For an inverse system, assuming linear scaling would incorrectly predict that Y can grow arbitrarily large with X, whereas the true relationship causes Y to approach zero. Without type identification, the functional form remains obscured, consequently preventing accurate extrapolation beyond observed ranges.
+
+CONNECTIONS UPWARD:
+Higher-level concepts require proportionality to specify how variables interact quantitatively. Without distinguishing linear, inverse, and quadratic forms, models cannot capture whether effects amplify, diminish, or scale uniformly. This classification enables the mathematical representation of relationships, which provides the foundation for building accurate predictive models, therefore supporting systematic reasoning about complex multi-variable systems.
+
+===== END VARIANT_03 =====
+
+===== VARIANT_04 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two quantities X and Y are related by proportionality when a mathematical function specifies how X transforms into Y. Because different functional forms produce different scaling behaviors, three primary types exist.
+
+For linear proportionality, Y = k · X. The transformation multiplies input by a constant. Given that the scaling factor k remains fixed, any proportional change in X produces an identical proportional change in Y. If X increases by 40%, then Y increases by 40%, because the relationship preserves percentage changes. The ratio Y/X equals k at all points, which implies that the relative magnitudes remain constant. This uniformity leads to straight-line relationships and predictable additive effects.
+
+For inverse proportionality, Y = k / X. The transformation divides a constant by the input. Since Y varies inversely with X, increases in X trigger proportional decreases in Y. If X doubles, Y halves. If X is multiplied by any factor f, then Y is divided by f, because the product X · Y must remain constant at k. This creates a conservation-like property where gains in one variable necessitate losses in the other.
+
+For quadratic proportionality, Y = k · X^n where n = 2 is typical. The transformation raises input to a power. Because Y depends on X squared, changes in X have amplified effects on Y. Doubling X multiplies Y by 4. Tripling X multiplies Y by 9. Multiplying X by any factor f multiplies Y by f^2. The ratio Y/X^2 equals k, consequently remaining invariant across the domain.
+
+Classification proceeds by computing candidate invariants. For linear, test whether Y/X is constant. For inverse, test whether X · Y is constant. For quadratic, test whether Y/X^2 is constant. Because only one of these will be invariant for a given relationship, systematic testing reveals the proportionality type, therefore enabling identification from data.
+
+OBSERVABLE CONSEQUENCE:
+Linear relationships produce graphs that are straight lines through the origin, because the rate of change is constant. Inverse relationships produce hyperbolas where Y diminishes as X grows, consequently exhibiting asymptotic behavior at extremes. Quadratic relationships produce parabolas that curve upward, which implies accelerating growth at larger inputs. When graphed on logarithmic scales, linear relationships appear as straight lines with slope 1, inverse relationships as lines with slope -1, and quadratic relationships as lines with slope 2, therefore enabling identification through graphical methods.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 6X. Current state: X = 4, Y = 24. Intervene to multiply X by 5, setting X = 20. Prediction: given that this is linear, Y multiplies by 5 to become 120. Verification: 6 × 20 = 120.
+
+Intervention example 2: System Y = 144/X. Current state: X = 12, Y = 12. Intervene to multiply X by 3, setting X = 36. Prediction: since this is inverse, Y divides by 3 to become 4. Verification: 144 / 36 = 4.
+
+Intervention example 3: System Y = 3X^2. Current state: X = 4, Y = 48. Intervene to multiply X by 2, setting X = 8. Prediction: because this is quadratic, Y multiplies by 4 to become 192. Verification: 3 × 64 = 192.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear verification. Rule: Y = 11X. Points: (X = 2, Y = 22), (X = 5, Y = 55), (X = 9, Y = 99). Check Y/X: 22/2 = 11, 55/5 = 11, 99/9 = 11. Ratio is constant, therefore confirming linear form with k = 11.
+
+Example 2: Inverse verification. Rule: Y = 72/X. Points: (X = 6, Y = 12), (X = 9, Y = 8), (X = 12, Y = 6). Check X · Y: 6 × 12 = 72, 9 × 8 = 72, 12 × 6 = 72. Product is constant, which confirms inverse form with k = 72.
+
+Example 3: Quadratic verification. Rule: Y = 2X^2. Points: (X = 3, Y = 18), (X = 5, Y = 50), (X = 8, Y = 128). Check Y/X^2: 18/9 = 2, 50/25 = 2, 128/64 = 2. Ratio is constant, consequently confirming quadratic form with k = 2.
+
+Example 4: Type determination. Data: (X = 1, Y = 7), (X = 4, Y = 28), (X = 7, Y = 49). Test Y/X: 7, 7, 7 — constant. This implies linear proportionality, therefore Y = 7X.
+
+Example 5: Another determination. Data: (X = 5, Y = 6), (X = 10, Y = 3), (X = 15, Y = 2). Test X · Y: 30, 30, 30 — constant. This implies inverse proportionality, therefore Y = 30/X.
+
+Example 6: Complex determination. Data: (X = 2, Y = 16), (X = 4, Y = 64), (X = 5, Y = 100). Test Y/X: 8, 16, 20 — not constant. Test Y/X^2: 4, 4, 4 — constant. Therefore Y = 4X^2.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, prediction would fail systematically outside observed ranges. An inverse system would be incorrectly modeled as linear or quadratic, leading to predictions that Y grows with X rather than shrinks, consequently producing qualitatively wrong forecasts. A quadratic system modeled as linear would underpredict outputs by increasing margins as X grows — the error would itself grow quadratically, because the true quadratic term dominates at large scales. Without type classification, the shape of the relationship remains unknown, which prevents extrapolation and renders the model useless for prediction beyond the observed data range.
+
+CONNECTIONS UPWARD:
+Subsequent concepts depend on proportionality to describe how variables relate quantitatively. Without distinguishing linear, inverse, and quadratic forms, higher-level models cannot represent whether effects compound, attenuate, or scale uniformly. This classification provides the language to specify functional forms precisely, therefore enabling the construction of accurate mathematical models that capture the true scaling behavior of systems.
+
+===== END VARIANT_04 =====
+
+===== VARIANT_05 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality characterizes the mathematical relationship that maps an input quantity X to an output quantity Y. Because the form of this mapping determines how changes in X affect Y, three fundamental patterns exist.
+
+In the linear case, Y = k · X where k is a fixed coefficient. The mechanism performs simple scaling: every unit increase in X produces a constant increase of k units in Y. Since the relationship preserves ratios, doubling X necessitates doubling Y, halving X necessitates halving Y, and multiplying X by any factor f multiplies Y by the same factor f. The quantity Y/X remains at k regardless of scale, which implies that the transformation rate is uniform across all input values.
+
+In the inverse case, Y = k / X where k is a fixed constant. The mechanism creates reciprocal behavior: as X grows, Y shrinks proportionally. Because the product X · Y must equal k, doubling X requires halving Y, tripling X requires reducing Y to one-third, and multiplying X by any factor f requires dividing Y by f. This reciprocal relationship leads to complementary scaling where increases in one variable are precisely balanced by decreases in the other.
+
+In the quadratic case, Y = k · X^2 where k is a fixed coefficient. The mechanism amplifies changes by squaring the input. Since Y depends on X squared, doubling X multiplies Y by 4, tripling X multiplies Y by 9, and multiplying X by any factor f multiplies Y by f^2. The quantity Y/X^2 remains at k, consequently providing an invariant signature of the relationship.
+
+To identify the proportionality type, one examines which expression is constant. If Y/X is constant, linear proportionality governs. If X · Y is constant, inverse proportionality governs. If Y/X^2 is constant, quadratic proportionality governs. Because each form has a unique invariant, testing these expressions on observed data reveals the underlying mechanism, therefore enabling classification without prior knowledge of k.
+
+OBSERVABLE CONSEQUENCE:
+Linear proportionality produces a straight line through the origin when plotted, because the slope remains constant everywhere. Inverse proportionality produces a hyperbola that approaches but never reaches the axes, consequently exhibiting asymptotic behavior where Y becomes arbitrarily large as X approaches zero and Y approaches zero as X becomes arbitrarily large. Quadratic proportionality produces an upward-curving parabola where the steepness increases with X, which implies that small inputs produce modest outputs but large inputs produce dramatically amplified outputs. These geometric signatures differ visually, therefore allowing identification through graphical inspection of plotted data.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 10X. Current state: X = 7, Y = 70. Intervene to set X = 28 (multiply by 4). Prediction: since this is linear proportionality, Y multiplies by 4 to become 280. Verification: 10 × 28 = 280.
+
+Intervention example 2: System Y = 5X^2. Current state: X = 3, Y = 45. Intervene to set X = 6 (double). Prediction: because this is quadratic proportionality, Y multiplies by 4 to become 180. Verification: 5 × 36 = 180.
+
+Intervention example 3: System Y = 120/X. Current state: X = 15, Y = 8. Intervene to set X = 30 (double). Prediction: given that this is inverse proportionality, Y divides by 2 to become 4. Verification: 120 / 30 = 4.
+
+Intervention example 4: System Y = 0.4X^2. Current state: X = 10, Y = 40. Intervene to set X = 30 (triple). Prediction: quadratic relationship implies Y multiplies by 9 to become 360. Verification: 0.4 × 900 = 360.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear case. Rule: Y = 9X. At X = 4, Y = 36. At X = 11, Y = 99. At X = 20, Y = 180. Compute Y/X at each point: 36/4 = 9, 99/11 = 9, 180/20 = 9. The ratio is invariant, therefore confirming linear proportionality.
+
+Example 2: Inverse case. Rule: Y = 40/X. At X = 4, Y = 10. At X = 8, Y = 5. At X = 20, Y = 2. Compute X · Y at each point: 4 × 10 = 40, 8 × 5 = 40, 20 × 2 = 40. The product is invariant, which confirms inverse proportionality.
+
+Example 3: Quadratic case. Rule: Y = 5X^2. At X = 2, Y = 20. At X = 4, Y = 80. At X = 6, Y = 180. Compute Y/X^2: 20/4 = 5, 80/16 = 5, 180/36 = 5. The ratio is invariant, consequently confirming quadratic proportionality.
+
+Example 4: Classification exercise. Data: (X = 3, Y = 18), (X = 6, Y = 9), (X = 9, Y = 6). Test linear: Y/X gives 6, 1.5, 0.667 — not constant. Test inverse: X · Y gives 54, 54, 54 — constant. Therefore Y = 54/X.
+
+COUNTERFACTUAL:
+If proportionality types could not be distinguished, all relationships would be modeled uniformly, leading to failed predictions. A quadratic system Y = X^2 misidentified as linear might be modeled as Y = 10X based on the point (X = 10, Y = 100). Extrapolating to X = 50 would predict Y = 500, whereas the true value is Y = 2500, an error of 5-fold. An inverse system Y = 100/X misidentified as linear might be modeled as Y = 10X based on (X = 10, Y = 10), which incorrectly predicts Y grows with X. At X = 100, the linear model predicts Y = 1000, whereas the true value is Y = 1. Without type identification, the qualitative behavior — whether Y grows, shrinks, or accelerates — remains unknown, therefore making prediction impossible outside the observed range.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning requires proportionality to specify how quantities interact in mathematical models. Without classifying relationships as linear, inverse, or quadratic, it becomes impossible to determine whether systems exhibit constant scaling, reciprocal trade-offs, or accelerating effects. This classification provides the building blocks for complex models, which enables precise quantitative reasoning about multi-variable systems, therefore supporting both prediction and causal intervention.
+
+===== END VARIANT_05 =====
+
+===== VARIANT_06 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When two quantities are related by proportionality, a specific functional rule governs the transformation from input X to output Y, because the rule determines the scaling properties. Three fundamental types exist.
+
+Inverse proportionality has the form Y = k / X. The mechanism divides a fixed numerator by the input. As X increases, Y decreases reciprocally, which creates a trade-off dynamic. When X doubles, Y must halve because the product X · Y = k remains constant. When X triples, Y reduces to one-third, when X quadruples, Y reduces to one-quarter, and so forth. This reciprocal relationship implies that gains in one quantity come at the expense of the other, consequently producing a conservation-like invariant in the product.
+
+Linear proportionality has the form Y = k · X. The mechanism multiplies the input by a fixed factor. Changes in X propagate proportionally to Y, which causes uniform scaling. When X doubles, Y doubles. When X increases by 10%, Y increases by 10%. The ratio Y/X = k remains constant at all scales, therefore the relationship maintains a fixed proportional structure. This uniformity leads to predictable, additive effects where the marginal impact of X on Y is constant.
+
+Quadratic proportionality has the form Y = k · X^n, typically with n = 2. The mechanism raises the input to a power before scaling. Since Y depends on X squared, changes in X have compounded effects on Y. When X doubles, Y quadruples because 2^2 = 4. When X triples, Y multiplies by 9 because 3^2 = 9. The ratio Y/X^2 = k remains constant, which provides the invariant signature. This compounding leads to explosive growth where large inputs dominate outputs.
+
+Identification proceeds by testing invariants. For linear: compute Y/X at multiple points. For inverse: compute X · Y. For quadratic: compute Y/X^2. Because each type produces a unique constant expression, systematic calculation reveals which form applies, therefore enabling classification from empirical observations.
+
+OBSERVABLE CONSEQUENCE:
+Inverse relationships display hyperbolic curves where Y decreases as X increases, consequently creating pronounced curvature. As X approaches zero, Y diverges toward infinity; as X grows large, Y approaches zero. Linear relationships display straight lines through the origin, because the rate of change is uniform. Quadratic relationships display parabolic curves that steepen dramatically at high X, which implies sensitivity to scale. These shapes are visually distinct, therefore allowing classification by plotting data and examining the curve geometry.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 75/X. Current state: X = 15, Y = 5. Intervene to set X = 5 (divide by 3). Prediction: because this is inverse proportionality, Y multiplies by 3 to become 15. Verification: 75 / 5 = 15.
+
+Intervention example 2: System Y = 7X. Current state: X = 6, Y = 42. Intervene to set X = 18 (triple). Prediction: given that this is linear proportionality, Y triples to 126. Verification: 7 × 18 = 126.
+
+Intervention example 3: System Y = 1.5X^2. Current state: X = 4, Y = 24. Intervene to set X = 8 (double). Prediction: since this is quadratic proportionality, Y quadruples to 96. Verification: 1.5 × 64 = 96.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Inverse identification. Rule: Y = 100/X. Points: (X = 10, Y = 10), (X = 20, Y = 5), (X = 50, Y = 2). Check product: 10 × 10 = 100, 20 × 5 = 100, 50 × 2 = 100. Constant product confirms inverse form, therefore Y = 100/X.
+
+Example 2: Linear identification. Rule: Y = 8X. Points: (X = 3, Y = 24), (X = 7, Y = 56), (X = 12, Y = 96). Check ratio: 24/3 = 8, 56/7 = 8, 96/12 = 8. Constant ratio confirms linear form, consequently Y = 8X.
+
+Example 3: Quadratic identification. Rule: Y = 6X^2. Points: (X = 2, Y = 24), (X = 3, Y = 54), (X = 5, Y = 150). Check Y/X^2: 24/4 = 6, 54/9 = 6, 150/25 = 6. Constant ratio confirms quadratic form.
+
+Example 4: Classification from data. Given: (X = 5, Y = 100), (X = 10, Y = 400), (X = 15, Y = 900). Test Y/X: 20, 40, 60 — not constant. Test Y/X^2: 100/25 = 4, 400/100 = 4, 900/225 = 4 — constant. Therefore Y = 4X^2.
+
+Example 5: Another classification. Given: (X = 2, Y = 30), (X = 5, Y = 12), (X = 6, Y = 10). Test X · Y: 60, 60, 60 — constant. Therefore Y = 60/X.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, extrapolation would fail catastrophically. An inverse system where Y = 50/X would be misidentified as linear, leading to predictions that Y can equal zero or become negative when X is large, which contradicts the true asymptotic behavior where Y approaches but never reaches zero. A quadratic system where Y = 2X^2 would be misidentified as linear, causing massive underestimation at large X — if the linear model is Y = 20X based on (X = 10, Y = 200), then at X = 100 the prediction would be Y = 2000, whereas the true value is Y = 20,000. Without type classification, the scaling behavior remains obscured, consequently preventing any reliable prediction outside the observed domain.
+
+CONNECTIONS UPWARD:
+Subsequent layers require proportionality to construct quantitative models of relationships. Without distinguishing linear, inverse, and quadratic forms, higher-level concepts cannot represent whether effects scale uniformly, diminish reciprocally, or amplify quadratically. This classification enables precise specification of functional forms, which provides the foundation for mathematical modeling and prediction, therefore supporting systematic reasoning about complex systems where multiple variables interact.
+
+===== END VARIANT_06 =====
+
+===== VARIANT_07 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality describes how one variable transforms into another through a mathematical rule. Because the structure of this rule determines scaling behavior, three primary forms emerge.
+
+The quadratic form follows Y = k · X^n where n = 2. The mechanism squares the input before applying a constant multiplier. Since the output depends on X squared, changes in X compound dramatically. Doubling X causes Y to increase by a factor of 4, because 2^2 = 4. Tripling X causes Y to increase by a factor of 9, because 3^2 = 9. Multiplying X by any factor f multiplies Y by f^2, which produces accelerating effects. The invariant is Y/X^2 = k, therefore this ratio remains constant while X and Y vary individually.
+
+The inverse form follows Y = k / X. The mechanism divides a constant by the input, consequently creating reciprocal dynamics. As X grows, Y shrinks proportionally, which leads to a trade-off pattern. When X doubles, Y halves. When X is multiplied by f, Y is divided by f, because the product X · Y must equal k. This invariant product implies that the two variables are locked in reciprocal relationship where increases in one necessitate decreases in the other.
+
+The linear form follows Y = k · X. The mechanism multiplies the input by a constant factor. Since the transformation is proportional, changes in X map directly to proportional changes in Y. Doubling X doubles Y. Increasing X by any factor f increases Y by the same factor f. The invariant is Y/X = k, which remains constant across all scales, therefore the relationship maintains uniform scaling throughout its domain.
+
+To classify a relationship, one tests which expression is invariant. For quadratic: check Y/X^2. For inverse: check X · Y. For linear: check Y/X. Because only the correct type will yield a constant value, systematic testing reveals the proportionality form, which enables identification from observed data points.
+
+OBSERVABLE CONSEQUENCE:
+Quadratic relationships produce parabolic curves that accelerate upward, consequently showing dramatic growth at large inputs. Linear relationships produce straight lines through the origin, because the rate remains constant. Inverse relationships produce hyperbolic curves that approach asymptotes, which implies that Y diminishes toward zero as X grows and diverges as X approaches zero. These visual signatures are distinct, therefore enabling classification through graphical analysis. The shape of the curve reveals the transformation mechanism, which leads to identification without requiring numerical calculation.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 3X^2. Current state: X = 5, Y = 75. Intervene to set X = 10 (double). Prediction: since this is quadratic, Y quadruples to 300. Verification: 3 × 100 = 300.
+
+Intervention example 2: System Y = 150/X. Current state: X = 30, Y = 5. Intervene to set X = 10 (divide by 3). Prediction: because this is inverse, Y multiplies by 3 to become 15. Verification: 150 / 10 = 15.
+
+Intervention example 3: System Y = 13X. Current state: X = 4, Y = 52. Intervene to set X = 12 (triple). Prediction: given that this is linear, Y triples to 156. Verification: 13 × 12 = 156.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Quadratic analysis. Rule: Y = 7X^2. Points: (X = 1, Y = 7), (X = 2, Y = 28), (X = 4, Y = 112). Compute Y/X^2: 7/1 = 7, 28/4 = 7, 112/16 = 7. Constant ratio confirms quadratic with k = 7.
+
+Example 2: Inverse analysis. Rule: Y = 84/X. Points: (X = 7, Y = 12), (X = 12, Y = 7), (X = 21, Y = 4). Compute X · Y: 7 × 12 = 84, 12 × 7 = 84, 21 × 4 = 84. Constant product confirms inverse with k = 84.
+
+Example 3: Linear analysis. Rule: Y = 15X. Points: (X = 2, Y = 30), (X = 5, Y = 75), (X = 8, Y = 120). Compute Y/X: 30/2 = 15, 75/5 = 15, 120/8 = 15. Constant ratio confirms linear with k = 15.
+
+Example 4: Type determination. Data: (X = 4, Y = 2), (X = 8, Y = 1), (X = 16, Y = 0.5). Test Y/X: 0.5, 0.125, 0.03125 — not constant. Test X · Y: 8, 8, 8 — constant. Therefore Y = 8/X, which is inverse.
+
+Example 5: Another determination. Data: (X = 3, Y = 45), (X = 5, Y = 125), (X = 7, Y = 245). Test Y/X: 15, 25, 35 — not constant. Test Y/X^2: 45/9 = 5, 125/25 = 5, 245/49 = 5 — constant. Therefore Y = 5X^2.
+
+Example 6: Linear determination. Data: (X = 6, Y = 42), (X = 9, Y = 63), (X = 15, Y = 105). Test Y/X: 7, 7, 7 — constant. Therefore Y = 7X.
+
+COUNTERFACTUAL:
+If proportionality types could not be classified, prediction beyond observed ranges would be unreliable. A quadratic system would be mistaken for linear, leading to severe underestimation at large scales — for Y = X^2, observing (X = 5, Y = 25) and (X = 10, Y = 100) might suggest Y = 10X, which predicts Y = 500 at X = 50, whereas the true value is Y = 2500. An inverse system would be mistaken for linear or quadratic, incorrectly predicting that Y grows with X rather than shrinks, consequently reversing the qualitative behavior. Without type classification, the functional form remains ambiguous, which prevents extrapolation and renders models useless for prediction outside the training domain.
+
+CONNECTIONS UPWARD:
+Higher-level concepts build on proportionality to model complex relationships. Without distinguishing linear, inverse, and quadratic forms, it becomes impossible to specify whether effects scale uniformly, trade off reciprocally, or amplify exponentially. This classification provides the vocabulary for precise functional descriptions, which enables accurate mathematical modeling of observed systems, therefore supporting prediction, explanation, and intervention in quantitative domains.
+
+===== END VARIANT_07 =====
+
+===== VARIANT_08 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two variables X and Y exhibit proportionality when their relationship follows a specific mathematical form. Because the form governs how changes propagate, three distinct types exist.
+
+For linear proportionality, the rule is Y = k · X. The transformation scales the input by a fixed constant k. Since each unit of X contributes k units to Y, the relationship is additive and uniform. Doubling X doubles Y because the contribution per unit remains constant. Tripling X triples Y. Multiplying X by any factor f multiplies Y by f, which implies that percentage changes in X produce identical percentage changes in Y. The ratio Y/X equals k at all points, therefore remaining invariant. This constancy leads to predictable scaling where effects neither amplify nor diminish with magnitude.
+
+For inverse proportionality, the rule is Y = k / X. The transformation divides a fixed constant by the input. As X increases, Y decreases in exact inverse proportion, which creates complementary scaling. When X doubles, Y halves because the product X · Y must remain constant at k. When X is multiplied by f, Y is divided by f. This reciprocal relationship implies that the two variables are inversely linked, consequently producing trade-offs where increasing one variable reduces the other.
+
+For quadratic proportionality, the rule is Y = k · X^2. The transformation squares the input before scaling. Because Y depends on X squared, changes in X have compounded effects. Doubling X multiplies Y by 4, since 2^2 = 4. Tripling X multiplies Y by 9, since 3^2 = 9. Multiplying X by f multiplies Y by f^2, which leads to accelerating effects at large scales. The ratio Y/X^2 equals k, therefore remaining constant even as individual values change dramatically.
+
+Classification requires identifying which expression is invariant. For linear, test Y/X. For inverse, test X · Y. For quadratic, test Y/X^2. Because each type has a unique invariant, computing these expressions on empirical data reveals the proportionality form, which enables systematic identification.
+
+OBSERVABLE CONSEQUENCE:
+Linear systems graph as straight lines through the origin, because the slope is constant. Inverse systems graph as hyperbolas approaching but never touching the axes, consequently exhibiting asymptotic behavior where one variable grows unboundedly as the other approaches zero. Quadratic systems graph as parabolas that curve increasingly steeply, which implies that outputs accelerate with inputs. These geometric signatures differ markedly, therefore allowing visual classification. The curve shape reveals the underlying transformation rule, which leads to identification through graphical inspection.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 12X. Current state: X = 8, Y = 96. Intervene to set X = 24 (triple). Prediction: because this is linear, Y triples to 288. Verification: 12 × 24 = 288.
+
+Intervention example 2: System Y = 96/X. Current state: X = 16, Y = 6. Intervene to set X = 32 (double). Prediction: since this is inverse, Y halves to 3. Verification: 96 / 32 = 3.
+
+Intervention example 3: System Y = 4X^2. Current state: X = 3, Y = 36. Intervene to set X = 6 (double). Prediction: given that this is quadratic, Y quadruples to 144. Verification: 4 × 36 = 144.
+
+Intervention example 4: System Y = 0.8X^2. Current state: X = 5, Y = 20. Intervene to set X = 15 (triple). Prediction: quadratic form implies Y multiplies by 9 to become 180. Verification: 0.8 × 225 = 180.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear case. Rule: Y = 14X. Test points: (X = 2, Y = 28), (X = 6, Y = 84), (X = 10, Y = 140). Ratio Y/X: 28/2 = 14, 84/6 = 14, 140/10 = 14. Invariant ratio confirms linear, therefore Y = 14X.
+
+Example 2: Inverse case. Rule: Y = 60/X. Test points: (X = 5, Y = 12), (X = 10, Y = 6), (X = 15, Y = 4). Product X · Y: 5 × 12 = 60, 10 × 6 = 60, 15 × 4 = 60. Invariant product confirms inverse, consequently Y = 60/X.
+
+Example 3: Quadratic case. Rule: Y = 9X^2. Test points: (X = 1, Y = 9), (X = 3, Y = 81), (X = 5, Y = 225). Ratio Y/X^2: 9/1 = 9, 81/9 = 9, 225/25 = 9. Invariant ratio confirms quadratic.
+
+Example 4: Classification task. Data: (X = 7, Y = 91), (X = 11, Y = 143), (X = 13, Y = 169). Test Y/X: 13, 13, 13 — constant. Therefore Y = 13X, which is linear.
+
+Example 5: Another task. Data: (X = 4, Y = 64), (X = 6, Y = 144), (X = 8, Y = 256). Test Y/X: 16, 24, 32 — not constant. Test Y/X^2: 64/16 = 4, 144/36 = 4, 256/64 = 4 — constant. Therefore Y = 4X^2.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, extrapolation would fail systematically. A quadratic system Y = 3X^2 might be observed at (X = 2, Y = 12) and (X = 4, Y = 48), leading to an incorrect linear model Y = 12X based on the first point. Extrapolating to X = 20 would predict Y = 240, whereas the true value is Y = 1200, an underestimate by a factor of 5. An inverse system Y = 200/X might be observed at (X = 10, Y = 20) and (X = 20, Y = 10), leading to an incorrect linear model predicting that Y can become zero or negative, which contradicts the true asymptotic behavior. Without type classification, the scaling pattern remains hidden, consequently causing prediction failures outside the observed range.
+
+CONNECTIONS UPWARD:
+Subsequent concepts require proportionality to specify functional relationships quantitatively. Without distinguishing linear, inverse, and quadratic forms, higher-level models cannot represent whether effects scale uniformly, diminish reciprocally, or compound. This classification provides the foundation for mathematical modeling, which enables precise prediction and intervention, therefore supporting systematic reasoning about complex multi-variable systems.
+
+===== END VARIANT_08 =====
+
+===== VARIANT_09 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When two quantities are proportionally related, a mathematical function specifies the transformation from input X to output Y. Because the function's structure determines scaling properties, three fundamental forms exist.
+
+Linear proportionality follows Y = k · X. The mechanism multiplies input by a constant. Since the scaling factor k is fixed, proportional changes in X produce identical proportional changes in Y. A 50% increase in X triggers a 50% increase in Y. A reduction of X by any factor f reduces Y by the same factor f, because the ratio Y/X = k remains constant. This constancy implies uniform scaling where the marginal effect is the same at all magnitudes, consequently producing additive behavior.
+
+Quadratic proportionality follows Y = k · X^2. The mechanism squares the input before multiplying by a constant. Since Y varies with X squared, changes in X have amplified consequences. Doubling X quadruples Y because 2^2 = 4. Tripling X multiplies Y by 9 because 3^2 = 9. The ratio Y/X^2 = k remains constant, which provides the invariant signature, therefore enabling identification through calculation of this ratio.
+
+Inverse proportionality follows Y = k / X. The mechanism divides a constant by the input. As X increases, Y decreases reciprocally, which creates a balancing relationship. Doubling X halves Y. Multiplying X by any factor f divides Y by f, because the product X · Y = k must remain constant. This reciprocal scaling implies that gains in one variable come at the cost of reductions in the other, consequently producing trade-off dynamics.
+
+To determine proportionality type, one tests candidate invariants. For linear: compute Y/X at several points. For quadratic: compute Y/X^2. For inverse: compute X · Y. Because each form yields a unique constant expression, systematic computation reveals the relationship type, which enables classification from data.
+
+OBSERVABLE CONSEQUENCE:
+Linear relationships produce straight-line graphs through the origin with constant slope, because the transformation rate is uniform. Quadratic relationships produce upward-curving parabolas where steepness increases with X, consequently showing accelerating growth at larger scales. Inverse relationships produce downward-curving hyperbolas that approach zero as X grows, which implies asymptotic behavior. These shapes are visually distinguishable, therefore allowing classification through graphical methods. The curve geometry reflects the underlying transformation mechanism, which leads to identification without explicit calculation.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 11X. Current state: X = 5, Y = 55. Intervene to set X = 20 (multiply by 4). Prediction: since this is linear, Y multiplies by 4 to become 220. Verification: 11 × 20 = 220.
+
+Intervention example 2: System Y = 6X^2. Current state: X = 2, Y = 24. Intervene to set X = 4 (double). Prediction: because this is quadratic, Y quadruples to 96. Verification: 6 × 16 = 96.
+
+Intervention example 3: System Y = 180/X. Current state: X = 20, Y = 9. Intervene to set X = 60 (triple). Prediction: given that this is inverse, Y divides by 3 to become 3. Verification: 180 / 60 = 3.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear verification. Rule: Y = 16X. Points: (X = 3, Y = 48), (X = 7, Y = 112), (X = 11, Y = 176). Check Y/X: 48/3 = 16, 112/7 = 16, 176/11 = 16. Constant ratio confirms linear form.
+
+Example 2: Quadratic verification. Rule: Y = 8X^2. Points: (X = 2, Y = 32), (X = 4, Y = 128), (X = 6, Y = 288). Check Y/X^2: 32/4 = 8, 128/16 = 8, 288/36 = 8. Constant ratio confirms quadratic form, therefore Y = 8X^2.
+
+Example 3: Inverse verification. Rule: Y = 144/X. Points: (X = 12, Y = 12), (X = 16, Y = 9), (X = 24, Y = 6). Check X · Y: 12 × 12 = 144, 16 × 9 = 144, 24 × 6 = 144. Constant product confirms inverse form.
+
+Example 4: Classification. Data: (X = 5, Y = 4), (X = 10, Y = 2), (X = 20, Y = 1). Test Y/X: 0.8, 0.2, 0.05 — not constant. Test X · Y: 20, 20, 20 — constant. Therefore Y = 20/X.
+
+Example 5: Another classification. Data: (X = 3, Y = 27), (X = 5, Y = 75), (X = 8, Y = 192). Test Y/X: 9, 15, 24 — not constant. Test Y/X^2: 27/9 = 3, 75/25 = 3, 192/64 = 3 — constant. Therefore Y = 3X^2.
+
+Example 6: Linear classification. Data: (X = 4, Y = 36), (X = 9, Y = 81), (X = 12, Y = 108). Test Y/X: 9, 9, 9 — constant. Therefore Y = 9X.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, models would fail to capture scaling behavior. A quadratic system Y = X^2 observed at small X might be fit with a linear model Y = 5X based on the point (X = 5, Y = 25). Extrapolating to X = 100 predicts Y = 500, whereas the true value is Y = 10,000 — an error of 20-fold. An inverse system Y = 100/X might be fit as Y = 10X based on (X = 10, Y = 10), incorrectly predicting growth rather than decline. At X = 100, the linear model predicts Y = 1000, whereas the true value is Y = 1. Without type classification, qualitative behavior — growth, decline, acceleration — remains unknown, consequently rendering extrapolation unreliable and potentially inverting the true relationship.
+
+CONNECTIONS UPWARD:
+Subsequent concepts depend on proportionality to model quantitative relationships. Without distinguishing linear, inverse, and quadratic forms, higher-level reasoning cannot represent whether effects scale uniformly, trade off reciprocally, or compound. This classification enables precise functional specification, which provides the foundation for accurate prediction and intervention, therefore supporting systematic analysis of complex systems where multiple variables interact.
+
+===== END VARIANT_09 =====
+
+===== VARIANT_10 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality characterizes the mathematical relationship between input X and output Y through a specific functional form. Because this form determines how variations in X propagate to Y, three primary types exist.
+
+Inverse proportionality follows Y = k / X where k is constant. The transformation divides a fixed value by the input, consequently producing reciprocal behavior. As X grows, Y shrinks proportionally. Doubling X halves Y because the product X · Y must equal k. Multiplying X by 3 divides Y by 3. Multiplying X by any factor f divides Y by f, which leads to complementary scaling. The invariant X · Y = k remains constant regardless of individual values, therefore this product serves as the signature of inverse proportionality.
+
+Quadratic proportionality follows Y = k · X^2 where k is constant. The transformation squares the input before scaling. Since Y depends on X squared, changes in X amplify dramatically. Doubling X multiplies Y by 4, because 2^2 = 4. Tripling X multiplies Y by 9, because 3^2 = 9. Multiplying X by f multiplies Y by f^2, which produces compounding effects. The invariant Y/X^2 = k remains constant, consequently providing the signature of quadratic proportionality.
+
+Linear proportionality follows Y = k · X where k is constant. The transformation scales the input by a fixed multiplier. Changes in X propagate proportionally to Y, which creates uniform scaling. Doubling X doubles Y. Multiplying X by any factor f multiplies Y by the same factor f, because the ratio Y/X = k remains constant. This constancy implies that the relationship maintains the same rate across all scales, therefore producing predictable additive behavior.
+
+Classification proceeds by testing which expression is invariant. For inverse, compute X · Y. For quadratic, compute Y/X^2. For linear, compute Y/X. Because each type yields a unique constant, systematic evaluation reveals the proportionality form, which enables identification from observed data.
+
+OBSERVABLE CONSEQUENCE:
+Inverse relationships produce hyperbolic graphs where Y approaches infinity as X approaches zero and approaches zero as X grows large, because the reciprocal relationship creates asymptotic behavior at both extremes. Quadratic relationships produce parabolic graphs that curve upward with increasing steepness, consequently showing sensitivity to scale where large inputs dominate. Linear relationships produce straight lines through the origin, because the rate of change is constant. These geometric patterns are visually distinct, therefore enabling classification by examining plotted data. The curve shape reveals the transformation structure, which leads to identification through graphical inspection.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 200/X. Current state: X = 40, Y = 5. Intervene to set X = 10 (divide by 4). Prediction: because this is inverse, Y multiplies by 4 to become 20. Verification: 200 / 10 = 20.
+
+Intervention example 2: System Y = 7X^2. Current state: X = 3, Y = 63. Intervene to set X = 6 (double). Prediction: since this is quadratic, Y quadruples to 252. Verification: 7 × 36 = 252.
+
+Intervention example 3: System Y = 5X. Current state: X = 9, Y = 45. Intervene to set X = 27 (triple). Prediction: given that this is linear, Y triples to 135. Verification: 5 × 27 = 135.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Inverse analysis. Rule: Y = 150/X. Points: (X = 10, Y = 15), (X = 25, Y = 6), (X = 50, Y = 3). Compute X · Y: 10 × 15 = 150, 25 × 6 = 150, 50 × 3 = 150. Invariant product confirms inverse proportionality.
+
+Example 2: Quadratic analysis. Rule: Y = 10X^2. Points: (X = 2, Y = 40), (X = 5, Y = 250), (X = 7, Y = 490). Compute Y/X^2: 40/4 = 10, 250/25 = 10, 490/49 = 10. Invariant ratio confirms quadratic proportionality, therefore Y = 10X^2.
+
+Example 3: Linear analysis. Rule: Y = 18X. Points: (X = 4, Y = 72), (X = 8, Y = 144), (X = 12, Y = 216). Compute Y/X: 72/4 = 18, 144/8 = 18, 216/12 = 18. Invariant ratio confirms linear proportionality.
+
+Example 4: Type determination. Data: (X = 6, Y = 8), (X = 12, Y = 4), (X = 24, Y = 2). Test Y/X: 1.33, 0.33, 0.083 — not constant. Test X · Y: 48, 48, 48 — constant. Therefore Y = 48/X, which is inverse.
+
+Example 5: Another determination. Data: (X = 4, Y = 80), (X = 6, Y = 180), (X = 10, Y = 500). Test Y/X: 20, 30, 50 — not constant. Test Y/X^2: 80/16 = 5, 180/36 = 5, 500/100 = 5 — constant. Therefore Y = 5X^2.
+
+COUNTERFACTUAL:
+If proportionality types could not be identified, prediction would fail outside observed ranges. An inverse system Y = 80/X might be fitted as linear Y = 8X based on the point (X = 10, Y = 8), which incorrectly predicts growth. At X = 80, the linear model predicts Y = 640, whereas the true value is Y = 1 — an error of 640-fold. A quadratic system Y = 4X^2 might be fitted as linear Y = 40X based on (X = 10, Y = 400), which underestimates at large scales. At X = 50, the linear model predicts Y = 2000, whereas the true value is Y = 10,000. Without type classification, the functional form remains ambiguous, consequently preventing reliable extrapolation and causing qualitative prediction failures where even the direction of change is wrong.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning requires proportionality to construct quantitative models. Without distinguishing linear, inverse, and quadratic forms, it becomes impossible to specify whether effects scale uniformly, trade off reciprocally, or amplify quadratically. This classification provides the language for precise functional description, which enables accurate modeling and prediction, therefore supporting systematic analysis of complex multi-variable systems.
+
+===== END VARIANT_10 =====
+
+===== VARIANT_11 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality describes the functional relationship mapping input X to output Y. Because the mathematical form determines scaling behavior, three fundamental types exist.
+
+For quadratic proportionality, Y = k · X^2 where k is a fixed coefficient. The mechanism squares the input value before scaling. Since Y depends on X raised to the second power, changes in X have compounded effects on Y. When X doubles, Y increases by a factor of 4, because 2^2 = 4. When X triples, Y increases by a factor of 9, because 3^2 = 9. Multiplying X by any factor f multiplies Y by f^2, which leads to accelerating growth. The ratio Y/X^2 equals k and remains constant, therefore serving as the invariant signature that identifies this form.
+
+For inverse proportionality, Y = k / X where k is a fixed constant. The mechanism divides a constant by the input value. As X grows, Y diminishes in exact reciprocal proportion, consequently creating trade-off dynamics. When X doubles, Y halves. When X quadruples, Y quarters. Multiplying X by f divides Y by f, because the product X · Y must equal k. This invariant product serves as the signature, therefore remaining constant while individual values vary.
+
+For linear proportionality, Y = k · X where k is a fixed multiplier. The mechanism scales the input by a constant factor. Changes in X propagate uniformly to Y, which produces consistent scaling. When X doubles, Y doubles. When X increases by any factor f, Y increases by the same factor f, because the ratio Y/X equals k. This constant ratio implies uniform transformation rate, consequently producing additive effects where the marginal contribution is scale-independent.
+
+Identification requires testing which expression is constant. For quadratic: evaluate Y/X^2 at multiple points. For inverse: evaluate X · Y. For linear: evaluate Y/X. Because each type has a unique invariant, systematic calculation reveals the proportionality form, which enables classification from empirical observations.
+
+OBSERVABLE CONSEQUENCE:
+Quadratic systems display parabolic growth with increasing steepness, because large inputs produce disproportionately large outputs. Inverse systems display hyperbolic decay where Y diminishes as X grows, consequently exhibiting asymptotic behavior approaching but never reaching zero. Linear systems display straight-line growth with constant slope, because the transformation rate is uniform. These patterns are geometrically distinct when graphed, therefore allowing visual identification. The shape of the plotted relationship reveals the underlying mechanism, which leads to classification without numerical analysis.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 9X^2. Current state: X = 4, Y = 144. Intervene to set X = 8 (double). Prediction: because this is quadratic, Y quadruples to 576. Verification: 9 × 64 = 576.
+
+Intervention example 2: System Y = 240/X. Current state: X = 40, Y = 6. Intervene to set X = 80 (double). Prediction: since this is inverse, Y halves to 3. Verification: 240 / 80 = 3.
+
+Intervention example 3: System Y = 17X. Current state: X = 5, Y = 85. Intervene to set X = 15 (triple). Prediction: given that this is linear, Y triples to 255. Verification: 17 × 15 = 255.
+
+Intervention example 4: System Y = 1.2X^2. Current state: X = 10, Y = 120. Intervene to set X = 20 (double). Prediction: quadratic form implies Y quadruples to 480. Verification: 1.2 × 400 = 480.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Quadratic case. Rule: Y = 11X^2. Points: (X = 2, Y = 44), (X = 3, Y = 99), (X = 5, Y = 275). Check Y/X^2: 44/4 = 11, 99/9 = 11, 275/25 = 11. Constant ratio confirms quadratic with k = 11.
+
+Example 2: Inverse case. Rule: Y = 120/X. Points: (X = 8, Y = 15), (X = 15, Y = 8), (X = 30, Y = 4). Check X · Y: 8 × 15 = 120, 15 × 8 = 120, 30 × 4 = 120. Constant product confirms inverse with k = 120.
+
+Example 3: Linear case. Rule: Y = 19X. Points: (X = 3, Y = 57), (X = 6, Y = 114), (X = 10, Y = 190). Check Y/X: 57/3 = 19, 114/6 = 19, 190/10 = 19. Constant ratio confirms linear with k = 19.
+
+Example 4: Classification. Data: (X = 2, Y = 24), (X = 4, Y = 96), (X = 8, Y = 384). Test Y/X: 12, 24, 48 — not constant. Test Y/X^2: 24/4 = 6, 96/16 = 6, 384/64 = 6 — constant. Therefore Y = 6X^2.
+
+Example 5: Another classification. Data: (X = 3, Y = 20), (X = 5, Y = 12), (X = 10, Y = 6). Test Y/X: 6.67, 2.4, 0.6 — not constant. Test X · Y: 60, 60, 60 — constant. Therefore Y = 60/X.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, extrapolation would produce large errors. A quadratic system Y = 5X^2 observed at (X = 4, Y = 80) and (X = 6, Y = 180) might be fitted incorrectly as linear Y = 20X. Extrapolating to X = 20 would predict Y = 400, whereas the true value is Y = 2000 — a 5-fold underestimate. An inverse system Y = 120/X observed at (X = 10, Y = 12) might be fitted as linear Y = 1.2X, incorrectly predicting growth. At X = 60, the linear model predicts Y = 72, whereas the true value is Y = 2. Without type classification, scaling behavior remains hidden, consequently preventing accurate prediction outside the observed domain and potentially inverting qualitative relationships.
+
+CONNECTIONS UPWARD:
+Subsequent layers depend on proportionality to specify quantitative relationships. Without distinguishing linear, inverse, and quadratic forms, higher-level models cannot represent whether effects scale uniformly, diminish reciprocally, or compound. This classification provides the foundation for precise functional specification, which enables accurate prediction and intervention, therefore supporting systematic reasoning about complex systems.
+
+===== END VARIANT_11 =====
+
+===== VARIANT_12 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When two quantities X and Y are related by proportionality, a mathematical rule governs the transformation. Because the rule's structure determines how changes propagate, three distinct forms emerge.
+
+The linear form is Y = k · X. The mechanism multiplies the input by a constant factor k. Since the transformation is directly proportional, changes in X map to identical proportional changes in Y. If X increases by 25%, Y increases by 25%. If X decreases by any factor f, Y decreases by the same factor f, because the ratio Y/X remains constant at k. This uniform scaling implies that the transformation rate is the same at all magnitudes, consequently producing predictable additive effects.
+
+The inverse form is Y = k / X. The mechanism divides a constant by the input. As X increases, Y decreases reciprocally, which creates complementary variation. If X doubles, Y halves. If X triples, Y reduces to one-third. If X multiplies by f, Y divides by f, because the product X · Y must equal k. This invariant product implies a conservation-like property where increases in one variable are exactly balanced by decreases in the other, therefore creating trade-off dynamics.
+
+The quadratic form is Y = k · X^2. The mechanism squares the input before scaling. Since Y depends on X squared, changes in X compound dramatically. If X doubles, Y quadruples, because 2^2 = 4. If X triples, Y multiplies by 9, because 3^2 = 9. If X multiplies by f, Y multiplies by f^2, which leads to accelerating effects at large scales. The ratio Y/X^2 remains constant at k, consequently providing the invariant signature of this form.
+
+To identify proportionality type, one tests candidate invariants. For linear, check if Y/X is constant. For inverse, check if X · Y is constant. For quadratic, check if Y/X^2 is constant. Because only one of these will remain constant for a given relationship, systematic testing reveals the form, which enables classification from data.
+
+OBSERVABLE CONSEQUENCE:
+Linear relationships produce straight-line graphs through the origin with constant slope, because the rate of change is uniform across all scales. Inverse relationships produce hyperbolic curves that approach asymptotes, consequently showing Y increasing toward infinity as X approaches zero and decreasing toward zero as X grows large. Quadratic relationships produce parabolic curves with increasing steepness, which implies that outputs grow dramatically at large inputs. These shapes are visually distinguishable, therefore allowing classification through graphical methods. The geometry of the curve reflects the transformation mechanism, which leads to identification by visual inspection.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 20X. Current state: X = 3, Y = 60. Intervene to set X = 12 (multiply by 4). Prediction: since this is linear, Y multiplies by 4 to become 240. Verification: 20 × 12 = 240.
+
+Intervention example 2: System Y = 12X^2. Current state: X = 2, Y = 48. Intervene to set X = 4 (double). Prediction: because this is quadratic, Y quadruples to 192. Verification: 12 × 16 = 192.
+
+Intervention example 3: System Y = 300/X. Current state: X = 50, Y = 6. Intervene to set X = 25 (halve). Prediction: given that this is inverse, Y doubles to 12. Verification: 300 / 25 = 12.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear verification. Rule: Y = 22X. Points: (X = 2, Y = 44), (X = 5, Y = 110), (X = 9, Y = 198). Ratio Y/X: 44/2 = 22, 110/5 = 22, 198/9 = 22. Constant ratio confirms linear form, therefore Y = 22X.
+
+Example 2: Inverse verification. Rule: Y = 210/X. Points: (X = 14, Y = 15), (X = 21, Y = 10), (X = 42, Y = 5). Product X · Y: 14 × 15 = 210, 21 × 10 = 210, 42 × 5 = 210. Constant product confirms inverse form.
+
+Example 3: Quadratic verification. Rule: Y = 13X^2. Points: (X = 1, Y = 13), (X = 3, Y = 117), (X = 4, Y = 208). Ratio Y/X^2: 13/1 = 13, 117/9 = 13, 208/16 = 13. Constant ratio confirms quadratic form, consequently Y = 13X^2.
+
+Example 4: Classification task. Data: (X = 5, Y = 125), (X = 8, Y = 320), (X = 10, Y = 500). Test Y/X: 25, 40, 50 — not constant. Test Y/X^2: 125/25 = 5, 320/64 = 5, 500/100 = 5 — constant. Therefore Y = 5X^2.
+
+Example 5: Another classification. Data: (X = 6, Y = 10), (X = 12, Y = 5), (X = 20, Y = 3). Test X · Y: 60, 60, 60 — constant. Therefore Y = 60/X.
+
+Example 6: Linear classification. Data: (X = 7, Y = 84), (X = 11, Y = 132), (X = 15, Y = 180). Test Y/X: 12, 12, 12 — constant. Therefore Y = 12X.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, models would fail to capture true scaling behavior. A quadratic system Y = 2X^2 might be observed at (X = 10, Y = 200) and fitted incorrectly as linear Y = 20X. Extrapolating to X = 100 would predict Y = 2000, whereas the true value is Y = 20,000 — a 10-fold underestimate. An inverse system Y = 150/X might be observed at (X = 10, Y = 15) and fitted as linear Y = 1.5X. Extrapolating to X = 100 would predict Y = 150, whereas the true value is Y = 1.5 — an error of 100-fold. Without type classification, the functional form remains ambiguous, which prevents reliable extrapolation and causes systematic prediction failures outside observed ranges.
+
+CONNECTIONS UPWARD:
+Higher-level concepts build on proportionality to model quantitative relationships. Without distinguishing linear, inverse, and quadratic forms, it becomes impossible to specify whether effects scale uniformly, trade off reciprocally, or amplify quadratically. This classification provides the vocabulary for precise functional description, which enables accurate mathematical modeling, therefore supporting prediction and intervention in complex multi-variable systems.
+
+===== END VARIANT_12 =====
+
+===== VARIANT_13 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Two variables exhibit proportionality when their relationship follows a specific mathematical form. Because the form governs how variations in input X propagate to output Y, three primary types exist.
+
+In inverse proportionality, Y = k / X where k is constant. The mechanism divides a fixed value by the input, consequently producing reciprocal scaling. When X increases, Y decreases proportionally. Doubling X halves Y, tripling X reduces Y to one-third, multiplying X by any factor f divides Y by f, because the product X · Y must remain constant at k. This invariant product implies that the two variables are locked in reciprocal relationship, therefore changes in one variable necessitate compensating changes in the other.
+
+In linear proportionality, Y = k · X where k is constant. The mechanism scales the input by a fixed multiplier, which produces uniform transformation. Changes in X propagate identically to Y. Doubling X doubles Y, tripling X triples Y, multiplying X by f multiplies Y by f, because the ratio Y/X equals k. This constant ratio implies that the relationship maintains the same rate everywhere, consequently producing predictable scaling without amplification or attenuation.
+
+In quadratic proportionality, Y = k · X^2 where k is constant. The mechanism squares the input before scaling, which produces compounding effects. Changes in X have amplified consequences for Y. Doubling X quadruples Y because 2^2 = 4, tripling X multiplies Y by 9 because 3^2 = 9, multiplying X by f multiplies Y by f^2. The ratio Y/X^2 equals k and remains constant, therefore serving as the invariant signature of quadratic form.
+
+Classification requires testing which expression is invariant. For inverse: compute X · Y across data points. For linear: compute Y/X. For quadratic: compute Y/X^2. Because each type produces a unique constant, systematic evaluation reveals the proportionality form, which enables identification from observations.
+
+OBSERVABLE CONSEQUENCE:
+Inverse relationships graph as hyperbolas where Y declines as X grows, consequently approaching zero at large X and diverging toward infinity as X approaches zero. Linear relationships graph as straight lines through the origin, because the slope is constant. Quadratic relationships graph as upward-curving parabolas, which implies accelerating growth where large inputs produce disproportionate outputs. These geometric signatures are distinct, therefore allowing visual classification. The shape reveals the transformation rule, which leads to identification through graphical inspection.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 280/X. Current state: X = 28, Y = 10. Intervene to set X = 14 (halve). Prediction: because this is inverse, Y doubles to 20. Verification: 280 / 14 = 20.
+
+Intervention example 2: System Y = 23X. Current state: X = 4, Y = 92. Intervene to set X = 12 (triple). Prediction: since this is linear, Y triples to 276. Verification: 23 × 12 = 276.
+
+Intervention example 3: System Y = 15X^2. Current state: X = 2, Y = 60. Intervene to set X = 4 (double). Prediction: given that this is quadratic, Y quadruples to 240. Verification: 15 × 16 = 240.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Inverse case. Rule: Y = 180/X. Points: (X = 12, Y = 15), (X = 20, Y = 9), (X = 36, Y = 5). Product X · Y: 12 × 15 = 180, 20 × 9 = 180, 36 × 5 = 180. Invariant product confirms inverse form, therefore Y = 180/X.
+
+Example 2: Linear case. Rule: Y = 21X. Points: (X = 4, Y = 84), (X = 7, Y = 147), (X = 10, Y = 210). Ratio Y/X: 84/4 = 21, 147/7 = 21, 210/10 = 21. Invariant ratio confirms linear form.
+
+Example 3: Quadratic case. Rule: Y = 14X^2. Points: (X = 2, Y = 56), (X = 3, Y = 126), (X = 5, Y = 350). Ratio Y/X^2: 56/4 = 14, 126/9 = 14, 350/25 = 14. Invariant ratio confirms quadratic form, consequently Y = 14X^2.
+
+Example 4: Type determination. Data: (X = 4, Y = 6), (X = 8, Y = 3), (X = 12, Y = 2). Test Y/X: 1.5, 0.375, 0.167 — not constant. Test X · Y: 24, 24, 24 — constant. Therefore Y = 24/X.
+
+Example 5: Another determination. Data: (X = 3, Y = 54), (X = 6, Y = 216), (X = 9, Y = 486). Test Y/X: 18, 36, 54 — not constant. Test Y/X^2: 54/9 = 6, 216/36 = 6, 486/81 = 6 — constant. Therefore Y = 6X^2.
+
+Example 6: Linear determination. Data: (X = 5, Y = 65), (X = 8, Y = 104), (X = 13, Y = 169). Test Y/X: 13, 13, 13 — constant. Therefore Y = 13X.
+
+COUNTERFACTUAL:
+If proportionality types could not be classified, prediction would fail systematically. A quadratic system Y = 7X^2 observed at small scales might be modeled incorrectly as linear Y = 28X based on the point (X = 4, Y = 112). Extrapolating to X = 20 predicts Y = 560, whereas the true value is Y = 2800 — a 5-fold error. An inverse system Y = 200/X might be modeled as linear Y = 20X based on (X = 10, Y = 20), which reverses the qualitative relationship. At X = 50, the linear model predicts Y = 1000, whereas the true value is Y = 4. Without type classification, the scaling pattern remains hidden, consequently preventing accurate extrapolation and causing qualitative prediction failures where the direction of change is inverted.
+
+CONNECTIONS UPWARD:
+Subsequent concepts depend on proportionality to specify functional forms in quantitative models. Without distinguishing linear, inverse, and quadratic types, higher-level reasoning cannot represent whether effects scale uniformly, diminish reciprocally, or compound. This classification provides the foundation for precise mathematical modeling, which enables accurate prediction and intervention, therefore supporting systematic analysis of complex multi-variable systems.
+
+===== END VARIANT_13 =====
+
+===== VARIANT_14 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+Proportionality specifies the mathematical relationship between two quantities, input X and output Y. Because the functional form determines how changes in X affect Y, three fundamental types exist.
+
+Quadratic proportionality follows Y = k · X^2. The mechanism squares the input before applying a constant multiplier k. Since Y varies with X squared, changes in X produce amplified effects. When X doubles, Y increases by a factor of 4, because 2^2 = 4. When X triples, Y increases by a factor of 9, because 3^2 = 9. When X is multiplied by any factor f, Y is multiplied by f^2, which leads to compounding behavior. The invariant quantity is Y/X^2 = k, consequently this ratio remains constant even as X and Y vary individually.
+
+Linear proportionality follows Y = k · X. The mechanism multiplies the input by a constant factor k. Since the transformation is directly proportional, changes in X produce proportional changes in Y. When X doubles, Y doubles. When X is multiplied by any factor f, Y is multiplied by the same factor f, because the ratio Y/X = k remains constant. This uniform scaling implies that the marginal effect is scale-independent, therefore producing consistent additive behavior across all magnitudes.
+
+Inverse proportionality follows Y = k / X. The mechanism divides a constant by the input, consequently creating reciprocal behavior. As X increases, Y decreases in exact inverse proportion. When X doubles, Y halves. When X is multiplied by any factor f, Y is divided by f, because the product X · Y must equal k. This invariant product implies complementary variation where gains in one variable necessitate losses in the other.
+
+To determine proportionality type, one tests which expression remains invariant. For quadratic, evaluate Y/X^2. For linear, evaluate Y/X. For inverse, evaluate X · Y. Because each type has a unique invariant, systematic calculation reveals the form, which enables classification from empirical data.
+
+OBSERVABLE CONSEQUENCE:
+Quadratic systems produce parabolic graphs that curve upward with increasing steepness, because large inputs produce disproportionately large outputs. Linear systems produce straight-line graphs through the origin, because the rate of change is constant. Inverse systems produce hyperbolic graphs that decline toward zero, consequently exhibiting asymptotic behavior where Y approaches infinity as X approaches zero and approaches zero as X grows large. These geometric patterns are visually distinguishable, therefore allowing identification through graphical methods. The shape of the curve reveals the underlying transformation, which leads to classification without numerical analysis.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 16X^2. Current state: X = 3, Y = 144. Intervene to set X = 6 (double). Prediction: because this is quadratic, Y quadruples to 576. Verification: 16 × 36 = 576.
+
+Intervention example 2: System Y = 25X. Current state: X = 6, Y = 150. Intervene to set X = 18 (triple). Prediction: since this is linear, Y triples to 450. Verification: 25 × 18 = 450.
+
+Intervention example 3: System Y = 320/X. Current state: X = 40, Y = 8. Intervene to set X = 80 (double). Prediction: given that this is inverse, Y halves to 4. Verification: 320 / 80 = 4.
+
+Intervention example 4: System Y = 2.5X^2. Current state: X = 6, Y = 90. Intervene to set X = 12 (double). Prediction: quadratic form implies Y quadruples to 360. Verification: 2.5 × 144 = 360.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Quadratic analysis. Rule: Y = 17X^2. Points: (X = 2, Y = 68), (X = 4, Y = 272), (X = 5, Y = 425). Check Y/X^2: 68/4 = 17, 272/16 = 17, 425/25 = 17. Constant ratio confirms quadratic with k = 17.
+
+Example 2: Linear analysis. Rule: Y = 24X. Points: (X = 3, Y = 72), (X = 7, Y = 168), (X = 11, Y = 264). Check Y/X: 72/3 = 24, 168/7 = 24, 264/11 = 24. Constant ratio confirms linear with k = 24.
+
+Example 3: Inverse analysis. Rule: Y = 252/X. Points: (X = 9, Y = 28), (X = 14, Y = 18), (X = 28, Y = 9). Check X · Y: 9 × 28 = 252, 14 × 18 = 252, 28 × 9 = 252. Constant product confirms inverse with k = 252.
+
+Example 4: Classification. Data: (X = 5, Y = 175), (X = 7, Y = 343), (X = 10, Y = 700). Test Y/X: 35, 49, 70 — not constant. Test Y/X^2: 175/25 = 7, 343/49 = 7, 700/100 = 7 — constant. Therefore Y = 7X^2.
+
+Example 5: Another classification. Data: (X = 8, Y = 9), (X = 12, Y = 6), (X = 18, Y = 4). Test Y/X: 1.125, 0.5, 0.222 — not constant. Test X · Y: 72, 72, 72 — constant. Therefore Y = 72/X.
+
+COUNTERFACTUAL:
+If proportionality types were indistinguishable, extrapolation would produce systematic errors. A quadratic system Y = 6X^2 observed at (X = 3, Y = 54) and (X = 5, Y = 150) might be fitted incorrectly as linear Y = 18X based on the first point. Extrapolating to X = 30 would predict Y = 540, whereas the true value is Y = 5400 — a 10-fold underestimate. An inverse system Y = 180/X observed at (X = 12, Y = 15) might be fitted as linear Y = 1.25X. Extrapolating to X = 90 would predict Y = 112.5, whereas the true value is Y = 2. Without type classification, the functional form remains hidden, consequently preventing reliable prediction and causing failures that worsen with distance from observed data.
+
+CONNECTIONS UPWARD:
+Higher-level reasoning depends on proportionality to model quantitative relationships. Without distinguishing linear, inverse, and quadratic forms, subsequent concepts cannot represent whether effects scale uniformly, diminish reciprocally, or compound. This classification provides the language for precise functional specification, which enables accurate mathematical modeling, therefore supporting prediction and intervention in complex multi-variable systems.
+
+===== END VARIANT_14 =====
+
+===== VARIANT_15 =====
+CONCEPT: L0.8 — Proportionality (linear, inverse, quadratic)
+
+GROUNDING LINK: Primitive — no lower dependency
+
+MECHANISM:
+When two quantities X and Y are related by proportionality, a specific mathematical function governs the transformation. Because this function determines scaling behavior, three fundamental forms exist.
+
+Linear proportionality follows Y = k · X. The transformation multiplies input by a fixed constant. Since the scaling factor k is invariant, proportional changes in X produce identical proportional changes in Y. Doubling X doubles Y, halving X halves Y, multiplying X by any factor f multiplies Y by the same factor f, because the ratio Y/X = k remains constant. This constancy implies uniform transformation across all scales, consequently producing predictable additive behavior where the marginal effect of X on Y is scale-independent.
+
+Inverse proportionality follows Y = k / X. The transformation divides a constant by the input, which creates reciprocal dynamics. As X increases, Y decreases proportionally. Doubling X halves Y, tripling X reduces Y to one-third, multiplying X by f divides Y by f, because the product X · Y must equal k. This invariant product implies complementary scaling where increases in one variable necessitate decreases in the other, therefore creating trade-off patterns.
+
+Quadratic proportionality follows Y = k · X^2. The transformation squares the input before scaling, which produces nonlinear amplification. Since Y depends on X squared, changes in X compound dramatically. Doubling X quadruples Y because 2^2 = 4, tripling X multiplies Y by 9 because 3^2 = 9, multiplying X by f multiplies Y by f^2. The ratio Y/X^2 = k remains constant, consequently providing the invariant signature. This compounding leads to explosive growth where large inputs dominate outputs.
+
+Classification proceeds by testing which expression is constant. For linear, compute Y/X at multiple points. For inverse, compute X · Y. For quadratic, compute Y/X^2. Because each form yields a unique invariant, systematic testing reveals the proportionality type, which enables identification from data.
+
+OBSERVABLE CONSEQUENCE:
+Linear relationships produce straight lines through the origin with constant slope, because the transformation rate is uniform everywhere. Inverse relationships produce hyperbolic curves approaching asymptotes, consequently showing Y increasing unboundedly as X approaches zero and decreasing toward zero as X grows large. Quadratic relationships produce parabolic curves with accelerating steepness, which implies sensitivity to scale where outputs grow dramatically at large inputs. These geometric signatures are visually distinct, therefore enabling classification through graphical analysis. The curve shape reflects the transformation mechanism, which leads to identification by visual inspection.
+
+INTERVENTION TEST:
+Intervention example 1: System Y = 26X. Current state: X = 5, Y = 130. Intervene to set X = 20 (multiply by 4). Prediction: because this is linear, Y multiplies by 4 to become 520. Verification: 26 × 20 = 520.
+
+Intervention example 2: System Y = 360/X. Current state: X = 45, Y = 8. Intervene to set X = 90 (double). Prediction: since this is inverse, Y halves to 4. Verification: 360 / 90 = 4.
+
+Intervention example 3: System Y = 18X^2. Current state: X = 2, Y = 72. Intervene to set X = 4 (double). Prediction: given that this is quadratic, Y quadruples to 288. Verification: 18 × 16 = 288.
+
+THIS IS CALLED: Proportionality (linear, inverse, quadratic)
+
+WORKED EXAMPLES:
+Example 1: Linear verification. Rule: Y = 27X. Points: (X = 3, Y = 81), (X = 6, Y = 162), (X = 9, Y = 243). Check Y/X: 81/3 = 27, 162/6 = 27, 243/9 = 27. Constant ratio confirms linear form, therefore Y = 27X.
+
+Example 2: Inverse verification. Rule: Y = 300/X. Points: (X = 15, Y = 20), (X = 25, Y = 12), (X = 50, Y = 6). Check X · Y: 15 × 20 = 300, 25 × 12 = 300, 50 × 6 = 300. Constant product confirms inverse form.
+
+Example 3: Quadratic verification. Rule: Y = 20X^2. Points: (X = 2, Y = 80), (X = 4, Y = 320), (X = 6, Y = 720). Check Y/X^2: 80/4 = 20, 320/16 = 20, 720/36 = 20. Constant ratio confirms quadratic form, consequently Y = 20X^2.
+
+Example 4: Classification. Data: (X = 6, Y = 144), (X = 9, Y = 324), (X = 12, Y = 576). Test Y/X: 24, 36, 48 — not constant. Test Y/X^2: 144/36 = 4, 324/81 = 4, 576/144 = 4 — constant. Therefore Y = 4X^2.
+
+Example 5: Another classification. Data: (X = 4, Y = 18), (X = 9, Y = 8), (X = 12, Y = 6). Test Y/X: 4.5, 0.889, 0.5 — not constant. Test X · Y: 72, 72, 72 — constant. Therefore Y = 72/X.
+
+Example 6: Linear classification. Data: (X = 5, Y = 80), (X = 10, Y = 160), (X = 15, Y = 240). Test Y/X: 16, 16, 16 — constant. Therefore Y = 16X.
+
+COUNTERFACTUAL:
+If proportionality types could not be distinguished, models would systematically fail outside observed ranges. A quadratic system Y = 8X^2 observed at small X might be fitted incorrectly as linear Y = 32X based on (X = 4, Y = 128). Extrapolating to X = 25 would predict Y = 800, whereas the true value is Y = 5000 — a severe underestimate. An inverse system Y = 240/X might be fitted as linear Y = 24X based on (X = 10, Y = 24), which incorrectly predicts growth rather than decay. At X = 60, the linear model predicts Y = 1440, whereas the true value is Y = 4. Without type classification, scaling behavior remains obscured, consequently preventing extrapolation and causing qualitative failures where predictions invert the actual relationship.
+
+CONNECTIONS UPWARD:
+Subsequent layers require proportionality to construct quantitative models. Without distinguishing linear, inverse, and quadratic forms, higher-level reasoning cannot specify whether effects scale uniformly, trade off reciprocally, or amplify quadratically. This classification provides the foundation for precise functional modeling, which enables accurate prediction and intervention, therefore supporting systematic analysis of complex multi-variable systems.
+
+===== END VARIANT_15 =====
