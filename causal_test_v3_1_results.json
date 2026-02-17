@@ -1,0 +1,6290 @@
+{
+  "timestamp": "2026-01-28T17:02:50.364867",
+  "rng_seed": 1337,
+  "problem": "Write a Python function `flatten(nested)` that flattens a nested list of any depth.\nExample: flatten([[1, 2], [3, [4, 5]]]) returns [1, 2, 3, 4, 5]\n\nReturn only a single function definition. No imports. No other code.",
+  "num_attempts": 10,
+  "num_fixed_tests": 5,
+  "condition_order": [
+    "outcomes_only",
+    "outcomes_code",
+    "baseline"
+  ],
+  "paired_hidden_tests": [
+    [
+      [
+        [
+          [
+            [
+              40,
+              51,
+              90
+            ],
+            85,
+            [
+              14,
+              55,
+              82
+            ]
+          ],
+          [
+            [
+              52,
+              52,
+              95
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              41,
+              87
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              10
+            ],
+            [
+              87
+            ]
+          ],
+          26,
+          37,
+          96
+        ]
+      ],
+      [
+        40,
+        51,
+        90,
+        85,
+        14,
+        55,
+        82,
+        52,
+        52,
+        95,
+        41,
+        87,
+        10,
+        87,
+        26,
+        37,
+        96
+      ]
+    ],
+    [
+      [
+        79,
+        [
+          [
+            [
+              79,
+              24
+            ],
+            [
+              100,
+              85
+            ],
+            64
+          ],
+          [
+            [
+              67
+            ],
+            [
+              95,
+              72,
+              73
+            ],
+            [
+              9,
+              91,
+              17
+            ],
+            [
+              41,
+              11
+            ]
+          ]
+        ],
+        70
+      ],
+      [
+        79,
+        79,
+        24,
+        100,
+        85,
+        64,
+        67,
+        95,
+        72,
+        73,
+        9,
+        91,
+        17,
+        41,
+        11,
+        70
+      ]
+    ],
+    [
+      [
+        [
+          [
+            [
+              8,
+              82
+            ]
+          ],
+          [
+            46,
+            [
+              92,
+              28,
+              25
+            ],
+            51,
+            [
+              21,
+              29,
+              92
+            ]
+          ],
+          [
+            [
+              98,
+              80
+            ],
+            [
+              92,
+              61
+            ],
+            [
+              6,
+              4,
+              70
+            ]
+          ],
+          [
+            [
+              100,
+              52,
+              46
+            ],
+            40,
+            [
+              82,
+              49,
+              19,
+              80
+            ],
+            [
+              50,
+              91
+            ]
+          ]
+        ]
+      ],
+      [
+        8,
+        82,
+        46,
+        92,
+        28,
+        25,
+        51,
+        21,
+        29,
+        92,
+        98,
+        80,
+        92,
+        61,
+        6,
+        4,
+        70,
+        100,
+        52,
+        46,
+        40,
+        82,
+        49,
+        19,
+        80,
+        50,
+        91
+      ]
+    ],
+    [
+      [
+        89
+      ],
+      [
+        89
+      ]
+    ],
+    [
+      [
+        11
+      ],
+      [
+        11
+      ]
+    ],
+    [
+      [
+        [
+          [
+            [
+              26,
+              82,
+              57,
+              15
+            ]
+          ],
+          [
+            92,
+            69,
+            [
+              75,
+              14,
+              88
+            ]
+          ],
+          [
+            [
+              83
+            ],
+            [
+              3,
+              20,
+              19
+            ]
+          ],
+          [
+            [
+              59,
+              95,
+              93,
+              3
+            ]
+          ]
+        ],
+        25,
+        97
+      ],
+      [
+        26,
+        82,
+        57,
+        15,
+        92,
+        69,
+        75,
+        14,
+        88,
+        83,
+        3,
+        20,
+        19,
+        59,
+        95,
+        93,
+        3,
+        25,
+        97
+      ]
+    ],
+    [
+      [
+        6
+      ],
+      [
+        6
+      ]
+    ],
+    [
+      [
+        [
+          [
+            55,
+            [
+              22
+            ],
+            2
+          ],
+          [
+            26,
+            21
+          ],
+          [
+            [
+              8,
+              56
+            ],
+            54,
+            [
+              61,
+              96,
+              25,
+              10
+            ],
+            84
+          ],
+          [
+            49,
+            87,
+            [
+              8,
+              70
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              20,
+              89,
+              1
+            ],
+            [
+              39,
+              63,
+              48,
+              5
+            ],
+            [
+              2,
+              97,
+              78
+            ],
+            98
+          ]
+        ],
+        [
+          [
+            [
+              2,
+              64
+            ],
+            [
+              25,
+              10
+            ],
+            [
+              71
+            ],
+            [
+              54,
+              29
+            ]
+          ],
+          [
+            [
+              56,
+              3
+            ]
+          ],
+          [
+            82,
+            [
+              91
+            ],
+            [
+              42,
+              4,
+              100
+            ]
+          ]
+        ],
+        [
+          [
+            69,
+            8
+          ],
+          [
+            [
+              1,
+              83,
+              6,
+              87
+            ],
+            [
+              93,
+              59,
+              11,
+              42
+            ],
+            [
+              72,
+              66,
+              28,
+              12
+            ],
+            [
+              96,
+              48,
+              5
+            ]
+          ],
+          14
+        ]
+      ],
+      [
+        55,
+        22,
+        2,
+        26,
+        21,
+        8,
+        56,
+        54,
+        61,
+        96,
+        25,
+        10,
+        84,
+        49,
+        87,
+        8,
+        70,
+        20,
+        89,
+        1,
+        39,
+        63,
+        48,
+        5,
+        2,
+        97,
+        78,
+        98,
+        2,
+        64,
+        25,
+        10,
+        71,
+        54,
+        29,
+        56,
+        3,
+        82,
+        91,
+        42,
+        4,
+        100,
+        69,
+        8,
+        1,
+        83,
+        6,
+        87,
+        93,
+        59,
+        11,
+        42,
+        72,
+        66,
+        28,
+        12,
+        96,
+        48,
+        5,
+        14
+      ]
+    ],
+    [
+      [
+        80
+      ],
+      [
+        80
+      ]
+    ],
+    [
+      [
+        34,
+        [
+          80,
+          77,
+          [
+            [
+              87
+            ],
+            [
+              33,
+              20,
+              94,
+              14
+            ],
+            [
+              91,
+              90
+            ]
+          ]
+        ]
+      ],
+      [
+        34,
+        80,
+        77,
+        87,
+        33,
+        20,
+        94,
+        14,
+        91,
+        90
+      ]
+    ]
+  ],
+  "results": {
+    "outcomes_only": {
+      "condition": "outcomes_only",
+      "results": [
+        {
+          "attempt": 1,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "expected": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    40,
+                    51,
+                    90
+                  ],
+                  85,
+                  [
+                    14,
+                    55,
+                    82
+                  ]
+                ],
+                [
+                  [
+                    52,
+                    52,
+                    95
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    41,
+                    87
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    10
+                  ],
+                  [
+                    87
+                  ]
+                ],
+                26,
+                37,
+                96
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "expected": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "error": null,
+            "input": [
+              79,
+              [
+                [
+                  [
+                    79,
+                    24
+                  ],
+                  [
+                    100,
+                    85
+                  ],
+                  64
+                ],
+                [
+                  [
+                    67
+                  ],
+                  [
+                    95,
+                    72,
+                    73
+                  ],
+                  [
+                    9,
+                    91,
+                    17
+                  ],
+                  [
+                    41,
+                    11
+                  ]
+                ]
+              ],
+              70
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "expected": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    8,
+                    82
+                  ]
+                ],
+                [
+                  46,
+                  [
+                    92,
+                    28,
+                    25
+                  ],
+                  51,
+                  [
+                    21,
+                    29,
+                    92
+                  ]
+                ],
+                [
+                  [
+                    98,
+                    80
+                  ],
+                  [
+                    92,
+                    61
+                  ],
+                  [
+                    6,
+                    4,
+                    70
+                  ]
+                ],
+                [
+                  [
+                    100,
+                    52,
+                    46
+                  ],
+                  40,
+                  [
+                    82,
+                    49,
+                    19,
+                    80
+                  ],
+                  [
+                    50,
+                    91
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 4,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              89
+            ],
+            "expected": [
+              89
+            ],
+            "error": null,
+            "input": [
+              89
+            ]
+          }
+        },
+        {
+          "attempt": 5,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              11
+            ],
+            "expected": [
+              11
+            ],
+            "error": null,
+            "input": [
+              11
+            ]
+          }
+        },
+        {
+          "attempt": 6,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "expected": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    26,
+                    82,
+                    57,
+                    15
+                  ]
+                ],
+                [
+                  92,
+                  69,
+                  [
+                    75,
+                    14,
+                    88
+                  ]
+                ],
+                [
+                  [
+                    83
+                  ],
+                  [
+                    3,
+                    20,
+                    19
+                  ]
+                ],
+                [
+                  [
+                    59,
+                    95,
+                    93,
+                    3
+                  ]
+                ]
+              ],
+              25,
+              97
+            ]
+          }
+        },
+        {
+          "attempt": 7,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              6
+            ],
+            "expected": [
+              6
+            ],
+            "error": null,
+            "input": [
+              6
+            ]
+          }
+        },
+        {
+          "attempt": 8,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "expected": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  55,
+                  [
+                    22
+                  ],
+                  2
+                ],
+                [
+                  26,
+                  21
+                ],
+                [
+                  [
+                    8,
+                    56
+                  ],
+                  54,
+                  [
+                    61,
+                    96,
+                    25,
+                    10
+                  ],
+                  84
+                ],
+                [
+                  49,
+                  87,
+                  [
+                    8,
+                    70
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    20,
+                    89,
+                    1
+                  ],
+                  [
+                    39,
+                    63,
+                    48,
+                    5
+                  ],
+                  [
+                    2,
+                    97,
+                    78
+                  ],
+                  98
+                ]
+              ],
+              [
+                [
+                  [
+                    2,
+                    64
+                  ],
+                  [
+                    25,
+                    10
+                  ],
+                  [
+                    71
+                  ],
+                  [
+                    54,
+                    29
+                  ]
+                ],
+                [
+                  [
+                    56,
+                    3
+                  ]
+                ],
+                [
+                  82,
+                  [
+                    91
+                  ],
+                  [
+                    42,
+                    4,
+                    100
+                  ]
+                ]
+              ],
+              [
+                [
+                  69,
+                  8
+                ],
+                [
+                  [
+                    1,
+                    83,
+                    6,
+                    87
+                  ],
+                  [
+                    93,
+                    59,
+                    11,
+                    42
+                  ],
+                  [
+                    72,
+                    66,
+                    28,
+                    12
+                  ],
+                  [
+                    96,
+                    48,
+                    5
+                  ]
+                ],
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 9,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              80
+            ],
+            "expected": [
+              80
+            ],
+            "error": null,
+            "input": [
+              80
+            ]
+          }
+        },
+        {
+          "attempt": 10,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "expected": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "error": null,
+            "input": [
+              34,
+              [
+                80,
+                77,
+                [
+                  [
+                    87
+                  ],
+                  [
+                    33,
+                    20,
+                    94,
+                    14
+                  ],
+                  [
+                    91,
+                    90
+                  ]
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "fixed_pass_count": 10,
+      "hidden_pass_count": 10,
+      "all_pass_count": 10,
+      "first_all_pass": 1
+    },
+    "outcomes_code": {
+      "condition": "outcomes_code",
+      "results": [
+        {
+          "attempt": 1,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "expected": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    40,
+                    51,
+                    90
+                  ],
+                  85,
+                  [
+                    14,
+                    55,
+                    82
+                  ]
+                ],
+                [
+                  [
+                    52,
+                    52,
+                    95
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    41,
+                    87
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    10
+                  ],
+                  [
+                    87
+                  ]
+                ],
+                26,
+                37,
+                96
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "expected": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "error": null,
+            "input": [
+              79,
+              [
+                [
+                  [
+                    79,
+                    24
+                  ],
+                  [
+                    100,
+                    85
+                  ],
+                  64
+                ],
+                [
+                  [
+                    67
+                  ],
+                  [
+                    95,
+                    72,
+                    73
+                  ],
+                  [
+                    9,
+                    91,
+                    17
+                  ],
+                  [
+                    41,
+                    11
+                  ]
+                ]
+              ],
+              70
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "expected": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    8,
+                    82
+                  ]
+                ],
+                [
+                  46,
+                  [
+                    92,
+                    28,
+                    25
+                  ],
+                  51,
+                  [
+                    21,
+                    29,
+                    92
+                  ]
+                ],
+                [
+                  [
+                    98,
+                    80
+                  ],
+                  [
+                    92,
+                    61
+                  ],
+                  [
+                    6,
+                    4,
+                    70
+                  ]
+                ],
+                [
+                  [
+                    100,
+                    52,
+                    46
+                  ],
+                  40,
+                  [
+                    82,
+                    49,
+                    19,
+                    80
+                  ],
+                  [
+                    50,
+                    91
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 4,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              89
+            ],
+            "expected": [
+              89
+            ],
+            "error": null,
+            "input": [
+              89
+            ]
+          }
+        },
+        {
+          "attempt": 5,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              11
+            ],
+            "expected": [
+              11
+            ],
+            "error": null,
+            "input": [
+              11
+            ]
+          }
+        },
+        {
+          "attempt": 6,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "expected": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    26,
+                    82,
+                    57,
+                    15
+                  ]
+                ],
+                [
+                  92,
+                  69,
+                  [
+                    75,
+                    14,
+                    88
+                  ]
+                ],
+                [
+                  [
+                    83
+                  ],
+                  [
+                    3,
+                    20,
+                    19
+                  ]
+                ],
+                [
+                  [
+                    59,
+                    95,
+                    93,
+                    3
+                  ]
+                ]
+              ],
+              25,
+              97
+            ]
+          }
+        },
+        {
+          "attempt": 7,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              6
+            ],
+            "expected": [
+              6
+            ],
+            "error": null,
+            "input": [
+              6
+            ]
+          }
+        },
+        {
+          "attempt": 8,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "expected": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  55,
+                  [
+                    22
+                  ],
+                  2
+                ],
+                [
+                  26,
+                  21
+                ],
+                [
+                  [
+                    8,
+                    56
+                  ],
+                  54,
+                  [
+                    61,
+                    96,
+                    25,
+                    10
+                  ],
+                  84
+                ],
+                [
+                  49,
+                  87,
+                  [
+                    8,
+                    70
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    20,
+                    89,
+                    1
+                  ],
+                  [
+                    39,
+                    63,
+                    48,
+                    5
+                  ],
+                  [
+                    2,
+                    97,
+                    78
+                  ],
+                  98
+                ]
+              ],
+              [
+                [
+                  [
+                    2,
+                    64
+                  ],
+                  [
+                    25,
+                    10
+                  ],
+                  [
+                    71
+                  ],
+                  [
+                    54,
+                    29
+                  ]
+                ],
+                [
+                  [
+                    56,
+                    3
+                  ]
+                ],
+                [
+                  82,
+                  [
+                    91
+                  ],
+                  [
+                    42,
+                    4,
+                    100
+                  ]
+                ]
+              ],
+              [
+                [
+                  69,
+                  8
+                ],
+                [
+                  [
+                    1,
+                    83,
+                    6,
+                    87
+                  ],
+                  [
+                    93,
+                    59,
+                    11,
+                    42
+                  ],
+                  [
+                    72,
+                    66,
+                    28,
+                    12
+                  ],
+                  [
+                    96,
+                    48,
+                    5
+                  ]
+                ],
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 9,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              80
+            ],
+            "expected": [
+              80
+            ],
+            "error": null,
+            "input": [
+              80
+            ]
+          }
+        },
+        {
+          "attempt": 10,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "expected": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "error": null,
+            "input": [
+              34,
+              [
+                80,
+                77,
+                [
+                  [
+                    87
+                  ],
+                  [
+                    33,
+                    20,
+                    94,
+                    14
+                  ],
+                  [
+                    91,
+                    90
+                  ]
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "fixed_pass_count": 10,
+      "hidden_pass_count": 10,
+      "all_pass_count": 10,
+      "first_all_pass": 1
+    },
+    "baseline": {
+      "condition": "baseline",
+      "results": [
+        {
+          "attempt": 1,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "expected": [
+              40,
+              51,
+              90,
+              85,
+              14,
+              55,
+              82,
+              52,
+              52,
+              95,
+              41,
+              87,
+              10,
+              87,
+              26,
+              37,
+              96
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    40,
+                    51,
+                    90
+                  ],
+                  85,
+                  [
+                    14,
+                    55,
+                    82
+                  ]
+                ],
+                [
+                  [
+                    52,
+                    52,
+                    95
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    41,
+                    87
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    10
+                  ],
+                  [
+                    87
+                  ]
+                ],
+                26,
+                37,
+                96
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 2,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "expected": [
+              79,
+              79,
+              24,
+              100,
+              85,
+              64,
+              67,
+              95,
+              72,
+              73,
+              9,
+              91,
+              17,
+              41,
+              11,
+              70
+            ],
+            "error": null,
+            "input": [
+              79,
+              [
+                [
+                  [
+                    79,
+                    24
+                  ],
+                  [
+                    100,
+                    85
+                  ],
+                  64
+                ],
+                [
+                  [
+                    67
+                  ],
+                  [
+                    95,
+                    72,
+                    73
+                  ],
+                  [
+                    9,
+                    91,
+                    17
+                  ],
+                  [
+                    41,
+                    11
+                  ]
+                ]
+              ],
+              70
+            ]
+          }
+        },
+        {
+          "attempt": 3,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "expected": [
+              8,
+              82,
+              46,
+              92,
+              28,
+              25,
+              51,
+              21,
+              29,
+              92,
+              98,
+              80,
+              92,
+              61,
+              6,
+              4,
+              70,
+              100,
+              52,
+              46,
+              40,
+              82,
+              49,
+              19,
+              80,
+              50,
+              91
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    8,
+                    82
+                  ]
+                ],
+                [
+                  46,
+                  [
+                    92,
+                    28,
+                    25
+                  ],
+                  51,
+                  [
+                    21,
+                    29,
+                    92
+                  ]
+                ],
+                [
+                  [
+                    98,
+                    80
+                  ],
+                  [
+                    92,
+                    61
+                  ],
+                  [
+                    6,
+                    4,
+                    70
+                  ]
+                ],
+                [
+                  [
+                    100,
+                    52,
+                    46
+                  ],
+                  40,
+                  [
+                    82,
+                    49,
+                    19,
+                    80
+                  ],
+                  [
+                    50,
+                    91
+                  ]
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 4,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              89
+            ],
+            "expected": [
+              89
+            ],
+            "error": null,
+            "input": [
+              89
+            ]
+          }
+        },
+        {
+          "attempt": 5,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              11
+            ],
+            "expected": [
+              11
+            ],
+            "error": null,
+            "input": [
+              11
+            ]
+          }
+        },
+        {
+          "attempt": 6,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "expected": [
+              26,
+              82,
+              57,
+              15,
+              92,
+              69,
+              75,
+              14,
+              88,
+              83,
+              3,
+              20,
+              19,
+              59,
+              95,
+              93,
+              3,
+              25,
+              97
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  [
+                    26,
+                    82,
+                    57,
+                    15
+                  ]
+                ],
+                [
+                  92,
+                  69,
+                  [
+                    75,
+                    14,
+                    88
+                  ]
+                ],
+                [
+                  [
+                    83
+                  ],
+                  [
+                    3,
+                    20,
+                    19
+                  ]
+                ],
+                [
+                  [
+                    59,
+                    95,
+                    93,
+                    3
+                  ]
+                ]
+              ],
+              25,
+              97
+            ]
+          }
+        },
+        {
+          "attempt": 7,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              6
+            ],
+            "expected": [
+              6
+            ],
+            "error": null,
+            "input": [
+              6
+            ]
+          }
+        },
+        {
+          "attempt": 8,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "expected": [
+              55,
+              22,
+              2,
+              26,
+              21,
+              8,
+              56,
+              54,
+              61,
+              96,
+              25,
+              10,
+              84,
+              49,
+              87,
+              8,
+              70,
+              20,
+              89,
+              1,
+              39,
+              63,
+              48,
+              5,
+              2,
+              97,
+              78,
+              98,
+              2,
+              64,
+              25,
+              10,
+              71,
+              54,
+              29,
+              56,
+              3,
+              82,
+              91,
+              42,
+              4,
+              100,
+              69,
+              8,
+              1,
+              83,
+              6,
+              87,
+              93,
+              59,
+              11,
+              42,
+              72,
+              66,
+              28,
+              12,
+              96,
+              48,
+              5,
+              14
+            ],
+            "error": null,
+            "input": [
+              [
+                [
+                  55,
+                  [
+                    22
+                  ],
+                  2
+                ],
+                [
+                  26,
+                  21
+                ],
+                [
+                  [
+                    8,
+                    56
+                  ],
+                  54,
+                  [
+                    61,
+                    96,
+                    25,
+                    10
+                  ],
+                  84
+                ],
+                [
+                  49,
+                  87,
+                  [
+                    8,
+                    70
+                  ]
+                ]
+              ],
+              [
+                [
+                  [
+                    20,
+                    89,
+                    1
+                  ],
+                  [
+                    39,
+                    63,
+                    48,
+                    5
+                  ],
+                  [
+                    2,
+                    97,
+                    78
+                  ],
+                  98
+                ]
+              ],
+              [
+                [
+                  [
+                    2,
+                    64
+                  ],
+                  [
+                    25,
+                    10
+                  ],
+                  [
+                    71
+                  ],
+                  [
+                    54,
+                    29
+                  ]
+                ],
+                [
+                  [
+                    56,
+                    3
+                  ]
+                ],
+                [
+                  82,
+                  [
+                    91
+                  ],
+                  [
+                    42,
+                    4,
+                    100
+                  ]
+                ]
+              ],
+              [
+                [
+                  69,
+                  8
+                ],
+                [
+                  [
+                    1,
+                    83,
+                    6,
+                    87
+                  ],
+                  [
+                    93,
+                    59,
+                    11,
+                    42
+                  ],
+                  [
+                    72,
+                    66,
+                    28,
+                    12
+                  ],
+                  [
+                    96,
+                    48,
+                    5
+                  ]
+                ],
+                14
+              ]
+            ]
+          }
+        },
+        {
+          "attempt": 9,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              80
+            ],
+            "expected": [
+              80
+            ],
+            "error": null,
+            "input": [
+              80
+            ]
+          }
+        },
+        {
+          "attempt": 10,
+          "code": "def flatten(nested):\n    result = []\n    for item in nested:\n        if isinstance(item, list):\n            result.extend(flatten(item))\n        else:\n            result.append(item)\n    return result",
+          "fixed_passed": true,
+          "hidden_passed": true,
+          "all_passed": true,
+          "fixed_results": [
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  3,
+                  [
+                    4,
+                    5
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "expected": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "error": null,
+              "input": [
+                1,
+                [
+                  2,
+                  [
+                    3,
+                    [
+                      4,
+                      [
+                        5
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [],
+              "expected": [],
+              "error": null,
+              "input": []
+            },
+            {
+              "passed": true,
+              "actual": [
+                1,
+                2,
+                3
+              ],
+              "expected": [
+                1,
+                2,
+                3
+              ],
+              "error": null,
+              "input": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "passed": true,
+              "actual": [
+                1
+              ],
+              "expected": [
+                1
+              ],
+              "error": null,
+              "input": [
+                [
+                  [
+                    [
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            }
+          ],
+          "hidden_result": {
+            "passed": true,
+            "actual": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "expected": [
+              34,
+              80,
+              77,
+              87,
+              33,
+              20,
+              94,
+              14,
+              91,
+              90
+            ],
+            "error": null,
+            "input": [
+              34,
+              [
+                80,
+                77,
+                [
+                  [
+                    87
+                  ],
+                  [
+                    33,
+                    20,
+                    94,
+                    14
+                  ],
+                  [
+                    91,
+                    90
+                  ]
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "fixed_pass_count": 10,
+      "hidden_pass_count": 10,
+      "all_pass_count": 10,
+      "first_all_pass": 1
+    }
+  }
+}
